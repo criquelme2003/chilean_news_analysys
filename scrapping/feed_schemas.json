@@ -20,57 +20,72 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Marcelo Silva",
+      "author": "Carolina Mardones L.",
       "author_detail": {
-        "name": "Marcelo Silva"
+        "name": "Carolina Mardones L."
       },
       "authors": [
         {
-          "name": "Marcelo Silva"
+          "name": "Carolina Mardones L."
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1827987",
-      "link": "https://www.theclinic.cl/2026/11/27/estropean-con-su-presencia-denuncian-ingreso-clandestino-al-cerro-donde-se-ubica-el-monumento-arqueologico-gigante-de-tarapaca/",
+      "id": "https://www.theclinic.cl/?p=1828063",
+      "link": "https://www.theclinic.cl/2026/11/28/partido-nacional-libertario-respondio-duramente-a-dichos-del-cardenal-chomali-nos-permitimos-recordar-la-propia-doctrina-de-la-iglesia/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/11/27/estropean-con-su-presencia-denuncian-ingreso-clandestino-al-cerro-donde-se-ubica-el-monumento-arqueologico-gigante-de-tarapaca/"
+          "href": "https://www.theclinic.cl/2026/11/28/partido-nacional-libertario-respondio-duramente-a-dichos-del-cardenal-chomali-nos-permitimos-recordar-la-propia-doctrina-de-la-iglesia/"
         }
       ],
-      "published": "Sat, 28 Nov 2026 01:31:49 +0000",
+      "published": "Sat, 28 Nov 2026 19:54:42 +0000",
       "published_parsed": [
         2026,
         11,
         28,
-        1,
-        31,
-        49,
+        19,
+        54,
+        42,
         5,
         332,
         0
       ],
-      "summary": "<p>La Fiscalía de Tarapacá abrió una investigación judicial para determinar eventuales responsabilidades, instruyendo diligencias a la Bridema de la PDI. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/11/27/estropean-con-su-presencia-denuncian-ingreso-clandestino-al-cerro-donde-se-ubica-el-monumento-arqueologico-gigante-de-tarapaca/\">&#8220;Estropean con su presencia”: Denuncian ingreso clandestino al cerro donde se ubica el monumento arqueológico &#8216;Gigante de Tarapacá&#8217;</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>El Partido Nacional Libertario difundió un comunicado en respuesta al cardenal Fernando Chomali por sus declaraciones sobre los reparos del partido a la ministra de Salud.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/11/28/partido-nacional-libertario-respondio-duramente-a-dichos-del-cardenal-chomali-nos-permitimos-recordar-la-propia-doctrina-de-la-iglesia/\">Partido Nacional Libertario respondió duramente a dichos del cardenal Chomali: “Nos permitimos recordar la propia doctrina de la Iglesia” </a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La Fiscalía de Tarapacá abrió una investigación judicial para determinar eventuales responsabilidades, instruyendo diligencias a la Bridema de la PDI. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/11/27/estropean-con-su-presencia-denuncian-ingreso-clandestino-al-cerro-donde-se-ubica-el-monumento-arqueologico-gigante-de-tarapaca/\">&#8220;Estropean con su presencia”: Denuncian ingreso clandestino al cerro donde se ubica el monumento arqueológico &#8216;Gigante de Tarapacá&#8217;</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>El Partido Nacional Libertario difundió un comunicado en respuesta al cardenal Fernando Chomali por sus declaraciones sobre los reparos del partido a la ministra de Salud.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/11/28/partido-nacional-libertario-respondio-duramente-a-dichos-del-cardenal-chomali-nos-permitimos-recordar-la-propia-doctrina-de-la-iglesia/\">Partido Nacional Libertario respondió duramente a dichos del cardenal Chomali: “Nos permitimos recordar la propia doctrina de la Iglesia” </a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Ciudad",
+          "term": "Política",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Fernando Somali",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "may chomali",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Partido Nacional Libertario",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "“Estropean con su presencia”: Denuncian ingreso clandestino al cerro donde se ubica el monumento arqueológico ‘Gigante de Tarapacá’",
+      "title": "Partido Nacional Libertario respondió duramente a dichos del cardenal Chomali: “Nos permitimos recordar la propia doctrina de la Iglesia”",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "“Estropean con su presencia”: Denuncian ingreso clandestino al cerro donde se ubica el monumento arqueológico ‘Gigante de Tarapacá’"
+        "value": "Partido Nacional Libertario respondió duramente a dichos del cardenal Chomali: “Nos permitimos recordar la propia doctrina de la Iglesia”"
       }
     }
   },
@@ -223,41 +238,41 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261127",
-      "df_fechapl": "Viernes 27 de noviembre de 2026",
+      "df_fechap": "20261128",
+      "df_fechapl": "Sábado 28 de noviembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261127/imag/foto_0000001020261127223802/gordonnetflix.jpg",
-      "df_horap": "22:30",
-      "df_tagnames": "Arte,libros,Cultura,streaming",
-      "df_ts": "20261127223802",
+      "df_foto600": "/noticias/site/artic/20261128/imag/foto_0000001220261128082526/image_fa2e4bd4.jpg",
+      "df_horap": "21:00",
+      "df_tagnames": "",
+      "df_ts": "20261128082526",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261127/pags/20261127223802.html",
-      "link": "http://www.df.cl/df-mas/capital/cultura/guia-de-ocio-gordon-y-la-ruda-historia-politica-de-argentina",
+      "id": "http://www.df.cl/noticias/site/artic/20261128/pags/20261128082526.html",
+      "link": "http://www.df.cl/df-mas/opinion/la-columna-de-j-j-jinks-el-club",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/df-mas/capital/cultura/guia-de-ocio-gordon-y-la-ruda-historia-politica-de-argentina"
+          "href": "http://www.df.cl/df-mas/opinion/la-columna-de-j-j-jinks-el-club"
         }
       ],
-      "published": "Sat, 28 Nov 2026 01:45:50 GMT",
+      "published": "Sat, 28 Nov 2026 11:27:00 GMT",
       "published_parsed": [
         2026,
         11,
         28,
-        1,
-        45,
-        50,
+        11,
+        27,
+        0,
         5,
         332,
         0
       ],
-      "summary": "Además se inicia la temporada de ferias ideales para encontrar regalos y algo de teatro y arte.",
+      "summary": "¿Cómo se le va a pedir un comportamiento ético al ciudadano de a pie si, mientras tanto, conspicuas autoridades del país se revuelcan en el fango del todo vale?",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "Además se inicia la temporada de ferias ideales para encontrar regalos y algo de teatro y arte."
+        "value": "¿Cómo se le va a pedir un comportamiento ético al ciudadano de a pie si, mientras tanto, conspicuas autoridades del país se revuelcan en el fango del todo vale?"
       },
       "tags": [
         {
@@ -266,12 +281,12 @@
           "label": null
         }
       ],
-      "title": "Guía de Ocio: Gordon y la ruda historia política de Argentina",
+      "title": "La columna de J.J Jinks: El Club",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Guía de Ocio: Gordon y la ruda historia política de Argentina"
+        "value": "La columna de J.J Jinks: El Club"
       }
     }
   },
@@ -297,13 +312,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Antonio Gonzalez",
+      "author": "Diego Vera",
       "author_detail": {
-        "name": "Antonio Gonzalez"
+        "name": "Diego Vera"
       },
       "authors": [
         {
-          "name": "Antonio Gonzalez"
+          "name": "Diego Vera"
         }
       ],
       "content": [
@@ -311,131 +326,56 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Un <strong>helicóptero de la Fuerza Aérea de Perú (FAP) con militares a bordo se estrelló en una cuenca cocalera del sureste del país</strong>, en la región de Ayacucho, y dejó ocho muertos y un herido grave, informó el reciente viernes (27.11.2026) el ministerio de Defensa.</p>\n<p>El accidente ocurrió cuando la aeronave participaba en una misión de rescate de una patrulla en una remota zona del valle cocalero formado por los ríos Apurímac, Ene y Mantaro, conocido como VRAEM, según las autoridades.</p>\n<blockquote><p>El <strong>único sobreviviente es el piloto de la aeronave</strong>, un MI-17 de fabricación rusa con matrícula 636, quien fue evacuado a Lima para ser atendido por médicos.</p></blockquote>\n<p>&#8220;Las operaciones de búsqueda y rescate permitieron localizar la aeronave y a los 09 efectivos militares que se encontraban a bordo. El comandante (&#8230;) Enzo Espinoza Roque, piloto y único sobreviviente, fue evacuado a Lima para recibir tratamiento médico especializado&#8221;, señaló en un comunicado el ministerio de Defensa.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">Expresamos nuestro más profundo pesar por el fallecimiento de ocho integrantes de las Fuerzas Armadas.</p>\n<p>Extendemos nuestra solidaridad a sus familias, compañeros y seres queridos.</p>\n<p><img alt=\"🕊\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f54a.png\" style=\"height: 1em;\" /> ¡HONOR Y GLORIA! <img alt=\"🇵🇪\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f1f5-1f1ea.png\" style=\"height: 1em;\" /> https://t.co/2Im5bkpBw7</p>\n<p>&mdash; Mindef Perú (@MindefPeru) <a href=\"https://x.com/MindefPeru/status/2126472013438931200?ref_src=twsrc%5Etfw\">November 28, 2026</a></p></blockquote>\n<p></p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/10/17/el-nuevo-pago-de-peru-por-nuevo-black-hawk-y-la-diferencia-con-chile-en-numero-de-helicopteros.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/10/17/el-nuevo-pago-de-peru-por-nuevo-black-hawk-y-la-diferencia-con-chile-en-numero-de-helicopteros.shtml\">El nuevo pago de Perú por el Black Hawk y la diferencia con Chile en número de helicópteros</a>\n\t\t<span style=\"display: none;\">Sábado 17 Octubre, 2026 | 09:42</span>\n\t</div>\n</div>\n<h2>Accidente ocurrió en el mayor valle cocalero del Perú</h2>\n<p>El VRAEM es el mayor valle cocalero del Perú y es una zona militarizada desde hace décadas por la presencia del narcotráfico y de remanentes de la guerrilla de Sendero Luminoso.</p>\n<p>Entre los <span class=\"destacador\">ocho militares muertos, cinco son efectivos de la fuerza aérea y tres del ejército</span>.</p>\n<p>La aeronave había sido reportada como desaparecida la noche del jueves tras rescatar a tres integrantes del ejército en Sanabamba, una alejada localidad en la región Ayacucho. Las razones de ese rescate no fueron detalladas.</p>\n<p>Esos mismos militares perdieron la vida en el accidente aéreo.</p>\n<p>La <strong>causa del siniestro está bajo investigación</strong>.</p>\n<p>Perú es uno de los mayores productores mundiales de hojas de coca y de cocaína, según la ONU.  </p>\n<p>Es la segunda vez que un helicóptero militar MI-17 se estrella en lo que va del año luego que en febrero murieran los 15 ocupantes en un accidente en Arequipa, al sur de Perú.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\"><img alt=\"🕊\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f54a.png\" style=\"height: 1em;\" /> Lamentamos profundamente la irreparable pérdida de nuestros cinco compañeros de armas, quienes ofrendaron sus vidas en cumplimiento de su misión al servicio de la patria. Nuestras más sentidas condolencias a sus familiares. </p>\n<p>¡Honor y gloria! <img alt=\"🇵🇪\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f1f5-1f1ea.png\" style=\"height: 1em;\" /> https://t.co/0lUycoR0te</p>\n<p>&mdash; Fuerza Aérea del Perú (@fapperu) <a href=\"https://x.com/fapperu/status/2126464752612249828?ref_src=twsrc%5Etfw\">November 27, 2026</a></p></blockquote>\n<p></p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">Expresamos nuestras más sentidas condolencias al @EjercitoPeru por la irreparable pérdida de sus valerosos integrantes.</p>\n<p>Nos unimos al dolor de sus familiares, compañeros de armas y de toda la familia militar, elevando nuestras oraciones por su eterno descanso.</p>\n<p>¡Honor y gloria! https://t.co/7Zd2oghfip</p>\n<p>&mdash; Fuerza Aérea del Perú (@fapperu) <a href=\"https://x.com/fapperu/status/2126499061691822483?ref_src=twsrc%5Etfw\">November 28, 2026</a></p></blockquote>\n<p></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml\" rel=\"nofollow\">Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El reconocido cantautor cubano, <strong>Silvio Rodríguez, recibió este sábado la orden José Martí, la más alta distinción que otorga el Gobierno de la isla, de manos del presidente Miguel Díaz-Canel, </strong>quien confirió el reconocimiento con motivo del 80 cumpleaños del artista este 29 de noviembre.</p>\n<p>&#8220;Para quien ha iluminado con sus canciones los espacios oscuros de nuestros permanentes desafíos nacionales o las más duras interrogantes universales y sigue definiéndose como aprendiz, una Orden a la altura de su martiana obra&#8221;, señaló el mandatario de la nación caribeña en la red social X.</p>\n<p><strong>Díaz-Canel entregó la distinción a Silvio Rodríguez en el Palacio de la Revolución de La Habana, </strong>reconociendo así a uno de los fundadores de la Nueva Trova Cubana que durante cuatro décadas se ha posicionado como uno de sus exponentes más relevantes y con mayor repercusión fuera de las fronteras de la isla.</p>\n<p>El autor de ‘Ojalá’, ‘Unicornio’ y ‘La Maza’, entre otros tantos temas, participó en 1968 en el concierto que marcó la fundación de ese movimiento artístico, junto con músicos que lo han integrado como Pablo Milanés, Noel Nicola, Martín Rojas, Eduardo Ramos, Vicente Feliú y Pedro Luis Ferrer.</p>\n<p><strong>Silvio Rodríguez recibió en marzo pasado un fusil AKM en un acto solemne,</strong> en presencia también del presidente cubano, una acción calificada por las autoridades de la isla como &#8220;justo reconocimiento a su patriótica disposición de empuñar las armas para defender la Patria ante cualquier agresión&#8221; de Estados Unidos.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/03/18/silvio-rodriguez-amenaza-a-eeuu-y-dice-estar-dispuesto-a-tomar-un-arma-si-agreden-cuba-exijo-mi-akm.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/03/18/silvio-rodriguez-amenaza-a-eeuu-y-dice-estar-dispuesto-a-tomar-un-arma-si-agreden-cuba-exijo-mi-akm.shtml\">Silvio Rodríguez amenaza a EEUU y dice estar dispuesto a tomar un arma si agreden Cuba: \"Exijo mi AKM\"</a>\n\t\t<span style=\"display: none;\">Miércoles 18 Marzo, 2026 | 16:57</span>\n\t</div>\n</div>\n<p>El músico obtuvo el fusil apenas dos días después de que lo pidiera en un mensaje publicado en su blog personal.</p>\n<p><strong>&#8220;Exijo mi AKM, si se lanzan. Y conste que lo digo muy en serio&#8221;, escribió entonces Rodríguez en su página web personal, Segunda Cita</strong>, en referencia a un posible escenario de ataque militar estadounidense a Cuba.</p>\n<p>Durante esta semana, otras organizaciones cubanas le han conferido varias distinciones nacionales al guitarrista, poeta y compositor de más de 500 canciones y una veintena de álbumes .</p>\n<p>Además, este sábado varios músicos le dedicarán un concierto homenaje en el Memorial José Martí.</p>\n<p><strong>Silvio Rodríguez fue elegido junto a Ernesto Lecuona como el mejor compositor cubano del siglo XX y a nivel internacional</strong> ha sido galardonado como el mejor cantautor hispanoamericano de la segunda mitad de siglo. En 1997 obtuvo el nombramiento de Artista Unesco por la Paz.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml\" rel=\"nofollow\">Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7035670",
-      "link": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml",
+      "id": "https://www.biobiochile.cl/?p=7036167",
+      "link": "https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml"
+          "href": "https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml"
         }
       ],
-      "published": "Sat, 28 Nov 2026 03:47:47 +0000",
+      "published": "Sun, 29 Nov 2026 03:58:12 +0000",
       "published_parsed": [
         2026,
         11,
-        28,
+        29,
         3,
-        47,
-        47,
-        5,
-        332,
+        58,
+        12,
+        6,
+        333,
         0
       ],
-      "summary": "<p>Un helicóptero de la Fuerza Aérea de Perú (FAP) con militares a bordo se estrelló en una cuenca cocalera del sureste del país, en la región de Ayacucho, y dejó ocho muertos y un herido grave, informó el reciente viernes (27.11.2026) el ministerio de Defensa. El accidente ocurrió cuando la aeronave participaba en una misión &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml\" rel=\"nofollow\">Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El reconocido cantautor cubano, Silvio Rodríguez, recibió este sábado la orden José Martí, la más alta distinción que otorga el Gobierno de la isla, de manos del presidente Miguel Díaz-Canel, quien confirió el reconocimiento con motivo del 80 cumpleaños del artista este 29 de noviembre. &#8220;Para quien ha iluminado con sus canciones los espacios oscuros &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml\" rel=\"nofollow\">Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Un helicóptero de la Fuerza Aérea de Perú (FAP) con militares a bordo se estrelló en una cuenca cocalera del sureste del país, en la región de Ayacucho, y dejó ocho muertos y un herido grave, informó el reciente viernes (27.11.2026) el ministerio de Defensa. El accidente ocurrió cuando la aeronave participaba en una misión &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/11/28/ocho-militares-muertos-y-piloto-sobreviviente-tras-la-caida-de-helicoptero-de-la-fuerza-aerea-de-peru.shtml\" rel=\"nofollow\">Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El reconocido cantautor cubano, Silvio Rodríguez, recibió este sábado la orden José Martí, la más alta distinción que otorga el Gobierno de la isla, de manos del presidente Miguel Díaz-Canel, quien confirió el reconocimiento con motivo del 80 cumpleaños del artista este 29 de noviembre. &#8220;Para quien ha iluminado con sus canciones los espacios oscuros &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2026/11/29/silvio-rodriguez-recibe-la-maxima-distincion-del-gobierno-de-cuba-en-su-cumpleanos-80.shtml\" rel=\"nofollow\">Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "América Latina",
+          "term": "Actualidad Cultural",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Accidente Aéreo",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Ayacucho",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Búsqueda y Rescate",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Enzo Espinoza Roque",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Fuerza Aérea del Perú",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Fuerzas Armadas",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Helicóptero militar",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Mi-17",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "militares muertos helicóptero perú",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Ministerio de Defensa de Perú",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Narcotráfico en Perú",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Perú",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "rescate militar",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Sendero Luminoso",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Valle cocalero",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "VRAEM",
+          "term": "Silvio Rodríguez",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú",
+      "title": "Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Ocho militares muertos y piloto sobreviviente tras la caída de helicóptero de la Fuerza Aérea de Perú"
+        "value": "Silvio Rodríguez recibe la máxima distinción del gobierno de Cuba en su cumpleaños 80"
       }
     }
   }
