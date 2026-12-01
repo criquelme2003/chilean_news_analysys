@@ -20,72 +20,77 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Carolina Mardones L.",
+      "author": "Leo Mellado",
       "author_detail": {
-        "name": "Carolina Mardones L."
+        "name": "Leo Mellado"
       },
       "authors": [
         {
-          "name": "Carolina Mardones L."
+          "name": "Leo Mellado"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1828115",
-      "link": "https://www.theclinic.cl/2026/11/29/amplian-detencion-de-extranjeros-por-ingresar-a-gigante-de-tarapaca-quienes-son-y-que-penas-arriesgan/",
+      "id": "https://www.theclinic.cl/?p=1828748",
+      "link": "https://www.theclinic.cl/2026/12/01/youtuber-destruye-koenigsegg-regera-3-millones-whistlindiesel/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/11/29/amplian-detencion-de-extranjeros-por-ingresar-a-gigante-de-tarapaca-quienes-son-y-que-penas-arriesgan/"
+          "href": "https://www.theclinic.cl/2026/12/01/youtuber-destruye-koenigsegg-regera-3-millones-whistlindiesel/"
         }
       ],
-      "published": "Sun, 29 Nov 2026 19:28:43 +0000",
+      "published": "Tue, 01 Dec 2026 14:26:38 +0000",
       "published_parsed": [
         2026,
-        11,
-        29,
-        19,
-        28,
-        43,
-        6,
-        333,
+        12,
+        1,
+        14,
+        26,
+        38,
+        1,
+        335,
         0
       ],
-      "summary": "<p>Hasta el miércoles 2 de diciembre se amplió la detención de 14 ciudadanos franceses acusados por causar daños al Gigante de Tarapacá en la comuna de Huara.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/11/29/amplian-detencion-de-extranjeros-por-ingresar-a-gigante-de-tarapaca-quienes-son-y-que-penas-arriesgan/\">Amplían detención de extranjeros por ingresar a Gigante de Tarapacá: quiénes son y qué penas arriesgan</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>WhistlinDiesel llevó al límite un Koenigsegg Regera de USD 3,2 millones con permiso de su dueño: fuego en el escape, golpes y un parabrisas de USD 40.000.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/01/youtuber-destruye-koenigsegg-regera-3-millones-whistlindiesel/\">Destrozar un Koenigsegg de USD 3,2 millones por puro amor al arte: la prueba de durabilidad que hizo llorar a las matemáticas</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Hasta el miércoles 2 de diciembre se amplió la detención de 14 ciudadanos franceses acusados por causar daños al Gigante de Tarapacá en la comuna de Huara.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/11/29/amplian-detencion-de-extranjeros-por-ingresar-a-gigante-de-tarapaca-quienes-son-y-que-penas-arriesgan/\">Amplían detención de extranjeros por ingresar a Gigante de Tarapacá: quiénes son y qué penas arriesgan</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>WhistlinDiesel llevó al límite un Koenigsegg Regera de USD 3,2 millones con permiso de su dueño: fuego en el escape, golpes y un parabrisas de USD 40.000.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/01/youtuber-destruye-koenigsegg-regera-3-millones-whistlindiesel/\">Destrozar un Koenigsegg de USD 3,2 millones por puro amor al arte: la prueba de durabilidad que hizo llorar a las matemáticas</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Judicial",
+          "term": "AUTO TEST",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cerro Unita",
+          "term": "autos de alta gama",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gigante de Tarapacá",
+          "term": "autos deportivos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Huara",
+          "term": "Koenigsegg",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "pruebas de impacto",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Amplían detención de extranjeros por ingresar a Gigante de Tarapacá: quiénes son y qué penas arriesgan",
+      "title": "Destrozar un Koenigsegg de USD 3,2 millones por puro amor al arte: la prueba de durabilidad que hizo llorar a las matemáticas",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Amplían detención de extranjeros por ingresar a Gigante de Tarapacá: quiénes son y qué penas arriesgan"
+        "value": "Destrozar un Koenigsegg de USD 3,2 millones por puro amor al arte: la prueba de durabilidad que hizo llorar a las matemáticas"
       }
     }
   },
@@ -125,46 +130,41 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Con una fiesta abierta a toda la comunidad, la Plataforma Cultural de la Universidad de Chile celebrará cuatro años de trayectoria este sábado 28 de noviembre, en el Campus Juan Gómez Millas.</strong><strong></strong></p>\n\n\n\n<p>La jornada contará con recorridos mediados por las exposiciones <em>Animalia</em>, del Museo de Arte Popular Americano (MAPA), y <em>La ciudad de Pepe Moreno. Poética cotidiana contra la prisa</em>, además de cuentacuentos y presentaciones musicales del Jazz Ensamble Conservatorio de Santiago, el Ensamble de Guitarras ISUCH y Alhué Jazz Band.</p>\n\n\n\n<p>Entre las actividades destaca también <strong>un malón ciudadano, que invita a compartir alimentos y recuerdos del Campus Juan Gómez Millas, mediante fotografías, cartas u objetos que formen parte de su memoria colectiva. </strong>Además, se proyectará la obra inmersiva “Mistral XR” y una retrospectiva de Walter Tournier y cine de animación.</p>\n\n\n\n<p><strong>Coordenadas</strong></p>\n\n\n\n<p><strong>Fecha:</strong> Sábado 28 de noviembre<br /><strong>Horario:</strong> 10:00 a 14:00 horas<br /><strong>Lugar:</strong> Plataforma Cultural, Campus Juan Gómez Millas, avenida Grecia 3551, Ñuñoa.<br /><strong>Entrada:</strong> Liberada, previa descarga de tickets en Portaldisc.</p>\n<p>The post <a href=\"https://www.lanacion.cl/la-plataforma-cultural-de-la-u-de-chile-celebra-su-cuarto-aniversario-con-fiesta-abierta-a-la-ciudadania/\" rel=\"nofollow\">La Plataforma Cultural de la U. de Chile celebra su cuarto aniversario con fiesta abierta a la ciudadanía</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>El <strong>diputado Jaime Mulet (FRVS)</strong> <strong>denunció haber recibido amenazas de muerte a través de redes sociales.</strong> <strong>Responsabilizó al presidente de la Cámara, Raúl Soto (PPD), al diputado Daniel Manouchehri (PS) y a la secretaria general del Partido Socialista, Karina Delfino</strong>, por las consecuencias que pudieran tener las declaraciones en su contra, en medio de las críticas por su ausencia en la votación de la <strong>Acusación Constitucional contra el ministro Fernando Rabat.<br /><br />&#8220;Anoche yo hablé con mi familia y les dije: son situaciones graves</strong>. Yo responsabilizo al señor Soto, al señor Manouchehri y a la señora secretaria general del Partido Socialista (Karina Delfino), que se hagan responsables si me llega a suceder algo&#8221;, señaló Mulet en entrevista con Radio <em>Universo.<br /></em><br />El parlamentario denunció que recibió amenazas de muerte por redes sociales. Calificó como &#8220;graves, falsas y absolutamente violentas&#8221; las críticas que recibió. Pidió a los dirigentes que rectifiquen sus declaraciones.</p>\n\n\n\n<h2 class=\"wp-block-heading\">&#8220;Me parece absolutamente delirante&#8221;</h2>\n\n\n\n<p><strong>&#8220;Estoy muy molesto por eso, porque no tiene ningún sentido.</strong> Me ponen como que por responsabilidad mía se habría perdido la Acusación Constitucional. En una cuestión que me parece absolutamente delirante&#8221;, añadió.<br /><br />Explicó que había acordado un pareo con la diputada Marlene Pérez, quien tampoco concurrió a la sesión debido a una situación familiar. &#8220;<strong>Yo informé, me pareé, no concurrió la señora Pérez, que tiene una situación compleja familiar, y de esa manera anulé el efecto que podría tener mi voto&#8221;</strong>, dijo.<br /><br />&#8220;Creo que ellos metieron a la oposición en una situación que no tenía pies ni cabeza. Era una forma de engañar incluso a la ciudadanía, porque plantearon que estos eran los que estaban a favor o en contra de los pedófilos, lo que es absolutamente irracional&#8221;, agregó.<br /><br />Para cerrar aseguró estar “preocupado por esta lógica violenta que hay en la política, que ya no es primera vez, pero que creo que le hace mal al país&#8221;.</p>\n<p>The post <a href=\"https://www.lanacion.cl/diputado-mulet-denuncia-amenazas-de-muerte-a-traves-de-redes-sociales/\" rel=\"nofollow\">Diputado Mulet denuncia amenazas de muerte a través de redes sociales</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=422016",
-      "link": "https://www.lanacion.cl/la-plataforma-cultural-de-la-u-de-chile-celebra-su-cuarto-aniversario-con-fiesta-abierta-a-la-ciudadania/",
+      "id": "https://www.lanacion.cl/?p=422219",
+      "link": "https://www.lanacion.cl/diputado-mulet-denuncia-amenazas-de-muerte-a-traves-de-redes-sociales/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/la-plataforma-cultural-de-la-u-de-chile-celebra-su-cuarto-aniversario-con-fiesta-abierta-a-la-ciudadania/"
+          "href": "https://www.lanacion.cl/diputado-mulet-denuncia-amenazas-de-muerte-a-traves-de-redes-sociales/"
         }
       ],
-      "published": "Fri, 27 Nov 2026 21:41:00 +0000",
+      "published": "Tue, 01 Dec 2026 14:30:59 +0000",
       "published_parsed": [
         2026,
-        11,
-        27,
-        21,
-        41,
-        0,
-        4,
-        331,
+        12,
+        1,
+        14,
+        30,
+        59,
+        1,
+        335,
         0
       ],
-      "summary": "<p>Con una fiesta abierta a toda la comunidad, la Plataforma Cultural de la Universidad de Chile celebrará cuatro años de trayectoria este sábado 28 de noviembre, en el Campus Juan Gómez Millas. La jornada contará con recorridos mediados por las exposiciones Animalia, del Museo de Arte Popular Americano (MAPA), y La ciudad de Pepe Moreno. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/la-plataforma-cultural-de-la-u-de-chile-celebra-su-cuarto-aniversario-con-fiesta-abierta-a-la-ciudadania/\" rel=\"nofollow\">La Plataforma Cultural de la U. de Chile celebra su cuarto aniversario con fiesta abierta a la ciudadanía</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>El diputado Jaime Mulet (FRVS) denunció haber recibido amenazas de muerte a través de redes sociales. Responsabilizó al presidente de la Cámara, Raúl Soto (PPD), al diputado Daniel Manouchehri (PS) y a la secretaria general del Partido Socialista, Karina Delfino, por las consecuencias que pudieran tener las declaraciones en su contra, en medio de las [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/diputado-mulet-denuncia-amenazas-de-muerte-a-traves-de-redes-sociales/\" rel=\"nofollow\">Diputado Mulet denuncia amenazas de muerte a través de redes sociales</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Con una fiesta abierta a toda la comunidad, la Plataforma Cultural de la Universidad de Chile celebrará cuatro años de trayectoria este sábado 28 de noviembre, en el Campus Juan Gómez Millas. La jornada contará con recorridos mediados por las exposiciones Animalia, del Museo de Arte Popular Americano (MAPA), y La ciudad de Pepe Moreno. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/la-plataforma-cultural-de-la-u-de-chile-celebra-su-cuarto-aniversario-con-fiesta-abierta-a-la-ciudadania/\" rel=\"nofollow\">La Plataforma Cultural de la U. de Chile celebra su cuarto aniversario con fiesta abierta a la ciudadanía</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>El diputado Jaime Mulet (FRVS) denunció haber recibido amenazas de muerte a través de redes sociales. Responsabilizó al presidente de la Cámara, Raúl Soto (PPD), al diputado Daniel Manouchehri (PS) y a la secretaria general del Partido Socialista, Karina Delfino, por las consecuencias que pudieran tener las declaraciones en su contra, en medio de las [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/diputado-mulet-denuncia-amenazas-de-muerte-a-traves-de-redes-sociales/\" rel=\"nofollow\">Diputado Mulet denuncia amenazas de muerte a través de redes sociales</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
           "term": "Actualidad",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Cultura",
           "scheme": null,
           "label": null
         },
@@ -174,42 +174,47 @@
           "label": null
         },
         {
-          "term": "aniversario",
+          "term": "Política",
           "scheme": null,
           "label": null
         },
         {
-          "term": "celebración",
+          "term": "amenazas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cuarto",
+          "term": "diputado",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cultural",
+          "term": "muerte",
           "scheme": null,
           "label": null
         },
         {
-          "term": "plataforma",
+          "term": "Mulet",
           "scheme": null,
           "label": null
         },
         {
-          "term": "u.chile",
+          "term": "redes",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "sociales",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "La Plataforma Cultural de la U. de Chile celebra su cuarto aniversario con fiesta abierta a la ciudadanía",
+      "title": "Diputado Mulet denuncia amenazas de muerte a través de redes sociales",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "La Plataforma Cultural de la U. de Chile celebra su cuarto aniversario con fiesta abierta a la ciudadanía"
+        "value": "Diputado Mulet denuncia amenazas de muerte a través de redes sociales"
       }
     }
   },
@@ -238,41 +243,41 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261129",
-      "df_fechapl": "Domingo 29 de noviembre de 2026",
+      "df_fechap": "20261201",
+      "df_fechapl": "Martes 1 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261127/imag/foto_0000000720261127195729/SALMONFILETES_BL.jpg",
-      "df_horap": "21:30",
-      "df_tagnames": "Salmones,adquisiciones y fusiones",
-      "df_ts": "20261127195729",
+      "df_foto600": "/noticias/site/artic/20261201/imag/foto_0000000220261201085537.jpg",
+      "df_horap": "10:42",
+      "df_tagnames": "empresarios,cpc,desempleo,inversión,Sofofa,Karen Peña",
+      "df_ts": "20261201085537",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261127/pags/20261127195729.html",
-      "link": "http://www.df.cl/empresas/industria/salmones-aysen-se-suma-a-la-puja-para-adquirir-ventisqueros-filial-chilena",
+      "id": "http://www.df.cl/noticias/site/artic/20261201/pags/20261201085537.html",
+      "link": "http://www.df.cl/empresas/industria/gonzalo-said-sin-duda-que-el-proximo-ano-vamos-a-tener-crecimiento-pero",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/industria/salmones-aysen-se-suma-a-la-puja-para-adquirir-ventisqueros-filial-chilena"
+          "href": "http://www.df.cl/empresas/industria/gonzalo-said-sin-duda-que-el-proximo-ano-vamos-a-tener-crecimiento-pero"
         }
       ],
-      "published": "Mon, 30 Nov 2026 00:35:04 GMT",
+      "published": "Tue, 01 Dec 2026 14:26:54 GMT",
       "published_parsed": [
         2026,
-        11,
-        30,
-        0,
-        35,
-        4,
-        0,
-        334,
+        12,
+        1,
+        14,
+        26,
+        54,
+        1,
+        335,
         0
       ],
-      "summary": "La compañía ligada a la familia Baraona entró en la carrera para adquirir la salmonera, proceso en el que también se mantendría despierto el interés de Multi X.",
+      "summary": "El empresario rescató el valor de las ideas que Richard von Appen puso sobre la mesa durante el proceso por liderar la máxima cúpula empresarial del país. \"Estoy convencido de que serán un aporte muy relevante para la próxima presidencia de la CPC\", aseguró.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "La compañía ligada a la familia Baraona entró en la carrera para adquirir la salmonera, proceso en el que también se mantendría despierto el interés de Multi X."
+        "value": "El empresario rescató el valor de las ideas que Richard von Appen puso sobre la mesa durante el proceso por liderar la máxima cúpula empresarial del país. \"Estoy convencido de que serán un aporte muy relevante para la próxima presidencia de la CPC\", aseguró."
       },
       "tags": [
         {
@@ -281,12 +286,12 @@
           "label": null
         }
       ],
-      "title": "Salmones Aysén se suma a la puja para adquirir Ventisqueros, filial chilena del grupo alemán Schörghuber",
+      "title": "Gonzalo Said: \"Sin duda que el próximo año vamos a tener crecimiento, pero tenemos que ser pacientes\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Salmones Aysén se suma a la puja para adquirir Ventisqueros, filial chilena del grupo alemán Schörghuber"
+        "value": "Gonzalo Said: \"Sin duda que el próximo año vamos a tener crecimiento, pero tenemos que ser pacientes\""
       }
     }
   },
@@ -312,13 +317,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Franco López",
+      "author": "Claudia Miño",
       "author_detail": {
-        "name": "Franco López"
+        "name": "Claudia Miño"
       },
       "authors": [
         {
-          "name": "Franco López"
+          "name": "Claudia Miño"
         }
       ],
       "content": [
@@ -326,131 +331,131 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Un <strong>terremoto de 7,4</strong> se registró en Alaska, Estados Unidos. El evento telúrico no reúne las condiciones necesarias para generar un tsunami en Chile, según la información del Senapred.</p>\n<p>Desde el Servicio Geológico de EEUU (USGS) revelaron que el sismo ocurrió 295 kilómetros al estesureste de Attu Station en Alaska, a una profundidad de 10 kilómetros y 03:07:41 UTC.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#SenapredInforma SHOA indica que sismo, magnitud 7.5 a 204 km al Oeste Atka, Alaska, no reúne las condiciones necesarias para generar un tsunami en las costas de Chile. Más información en https://t.co/Opwl4MWbUS https://t.co/Sx1ZSyRXvw</p>\n<p>&mdash; SENAPRED (@Senapred) <a href=\"https://x.com/Senapred/status/2127243210162569530?ref_src=twsrc%5Etfw\">November 30, 2026</a></p></blockquote>\n<p></p>\n<p>El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) destacó que, en el caso de Chile, no existen las condiciones para que el sismo cercano al mar de Bering derive en un tsumani para las costas nacionales.</p>\n<p>Por otro lado, el NOAA norteamericano sí levantó una alerta para Attu y Samalga Pass, ambos más cercanos al epicentro.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml\" rel=\"nofollow\">Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>Los resultados de las elecciones generales en España no constituyen un simple recambio de gobierno en Madrid ni la alternancia rutinaria de un ciclo económico. <span class=\"destacador\">Lo ocurrido en la península representa una derrota estratégica de dimensiones globales que involucra a tres continentes.</span> </p>\n<p>Por primera vez en años, el castigo electoral no solo tumba a un mandatario, sino que da comienzo al desmontaje de un andamiaje de complicidades ideológicas, institucionales y de corrupción que afectó de manera directa a Europa, América Latina y África.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/11/30/boric-lamenta-derrota-de-la-izquierda-en-espana-la-division-una-vez-mas-nos-muestra-su-infertilidad.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/11/30/boric-lamenta-derrota-de-la-izquierda-en-espana-la-division-una-vez-mas-nos-muestra-su-infertilidad.shtml\">Boric lamenta derrota de la izquierda en España: \"La división una vez más nos muestra su infertilidad\"</a>\n\t\t<span style=\"display: none;\">Lunes 30 Noviembre, 2026 | 10:15</span>\n\t</div>\n</div>\n<p>La <strong>salida de Pedro Sánchez</strong> de la primera línea política marca el colapso de un liderazgo que abjuró de los valores históricos de la socialdemocracia europea para vaciarlos de contenido. En su lugar, el sanchismo impuso una deriva hacia el sectarismo, la erosión deliberada de la separación de poderes y la naturalización de un intento por perpetuarse en el poder. </p>\n<p>Bajo su mandato, el <strong>Partido Socialista Obrero Español</strong> <span class=\"destacador\">dejó de ser una de las colectividades de los grandes consensos constitucionales para convertirse en el vehículo de un proyecto personalista, dispuesto a pactar con cualquier fuerza radical con tal de sostenerse en La Moncloa.</span></p>\n<p>Pero el daño trascendió con creces los Pirineos. <span class=\"destacador\">El aspecto más grave y oscuro de este proceso fue el uso sistemático de la política exterior española como un ariete de blanqueo democrático para los peores regímenes del planeta.</span> La captura de la Internacional Socialista bajo la égida de operadores políticos, algunos exmandatarios -con el rol indiscutible de José Luis Rodríguez Zapatero a la cabeza- se convirtió en una maquinaria de legitimación al servicio de la dictadura criminal de Nicolás Maduro en Venezuela. </p>\n<p>Todo esto contó con el beneplácito de una élite cultural adicta al régimen -proveniente de la música, el cine y la televisión- uniformada con atuendos identificatorios, banderas y discursos distintivos, acordes con sus conciencias totalitarias. Autoasignándose una supuesta superioridad, estos &#8220;seres iluminados&#8221; se dedicaron a cancelar y tildar de “facho” a todo aquel que pensara distinto, mientras disfrutaban cómodamente de los dividendos que provee el capitalismo y/o el neoliberalismo.</p>\n<p><span class=\"destacador\">Resulta inaceptable, moral e históricamente, que un partido que se autodenominaba progresista haya decidido comerciar con la dignidad y el sufrimiento del pueblo venezolano.</span> Mientras el aparato del Estado español y ciertos círculos de influencia tejían jugosos negocios a la sombra de jerarcas del régimen chavista -como evidencian los repetidos episodios de interlocución con figuras como Delcy Rodríguez con diversos liderazgos socialistas españoles vigentes e históricos-, la plataforma de la socialdemocracia global era instrumentalizada para socavar a las democracias de Iberoamérica. </p>\n<p>Se toleró, se justificó y se patrocinó el desmantelamiento institucional en nuestra región, se justificó el fraude del 28 de julio del 2024 en las elecciones venezolanas, se participó en acciones extorsivas en contra del presidente electo Edmundo González, con la participación de Jorge Rodríguez, presidente de la espuria Asamblea Nacional chavista, y todo esto con la abyecta complicidad de Zapatero, para que saliera de Venezuela bajo una enorme presión. Se extorsionó también a venezolanos que bregaban por la libertad de sus parientes presos. Se desairó y evitó a María Corina Machado en repetidas ocasiones en pos de desconocer su liderazgo, de seguro para no ofender a sus socios de Caracas.</p>\n<p><span class=\"destacador\">En Chile y en todo nuestro subcontinente, la caída del sanchismo golpeará con fuerza a las izquierdas.</span> Incluso la victoria de Lula sobre Flávio Bolsonaro en Brasil quedará como un detalle frente al resultado electoral español del 29N, pues es altamente probable que se desate una gran debacle a raíz de investigaciones judiciales de alto impacto político. </p>\n<p>Esta derrota inapelable de Sánchez, junto al triunfo del PP y de Vox en España, demuestra que los ciudadanos, tarde o temprano, le pasan la factura a quienes utilizan el poder para demoler las instituciones, corromper los principios y pactar con tiranos. </p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/11/30/derecha-mayoritaria-gana-en-espana-las-lecciones-para-chile.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/11/30/derecha-mayoritaria-gana-en-espana-las-lecciones-para-chile.shtml\">Derecha mayoritaria gana en España: las lecciones para Chile</a>\n\t\t<span style=\"display: none;\">Lunes 30 Noviembre, 2026 | 11:25</span>\n\t</div>\n</div>\n<p><span class=\"destacador\">Para los demócratas de Chile y del mundo iberoamericano, el fin de este eje no es solo una buena noticia geopolítica:</span> es la oportunidad indispensable para barrer con la retórica cómplice, rescatar el valor insustituible de la democracia y erradicar de la política la amenaza de la “calle caliente”, de la violencia, del antisemitismo, de la captura de las universidades y de las manifestaciones sin autorización ni responsables por la destrucción que dejan, como ocurrió en la acampada de la Puerta del Sol.</p>\n<p>Nuevamente, como en otras elecciones europeas y también en América, la clase obrera y los sectores trabajadores han abandonado a un izquierdismo que solo recuerda a los pobres para mencionarlos en sus consignas enardecidas e hiperideologizadas -en manifestaciones callejeras o en sedes universitarias-, pero que en ningún caso los representa.  A esto se suman los impuestos apabullantes, la dura situación inflacionaria y una inmigración descontrolada de personas provenientes de culturas radicalmente diferentes, promovida tanto por mafias como por el activismo político bien financiado de las ONG, el cual reporta jugosos dividendos.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml\" rel=\"nofollow\">La caída de Sánchez y la victoria de Lula</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7036797",
-      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml",
+      "id": "https://www.biobiochile.cl/?p=7038589",
+      "link": "https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml"
+          "href": "https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml"
         }
       ],
-      "published": "Mon, 30 Nov 2026 03:39:45 +0000",
+      "published": "Tue, 01 Dec 2026 14:35:20 +0000",
       "published_parsed": [
         2026,
-        11,
-        30,
-        3,
-        39,
-        45,
-        0,
-        334,
+        12,
+        1,
+        14,
+        35,
+        20,
+        1,
+        335,
         0
       ],
-      "summary": "<p>Un terremoto de 7,4 se registró en Alaska, Estados Unidos. El evento telúrico no reúne las condiciones necesarias para generar un tsunami en Chile, según la información del Senapred. Desde el Servicio Geológico de EEUU (USGS) revelaron que el sismo ocurrió 295 kilómetros al estesureste de Attu Station en Alaska, a una profundidad de 10 &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml\" rel=\"nofollow\">Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Los resultados de las elecciones generales en España no constituyen un simple recambio de gobierno en Madrid ni la alternancia rutinaria de un ciclo económico. Por primera vez en años, el castigo electoral no solo tumba a un mandatario, sino que da comienzo al desmontaje de un andamiaje de complicidades ideológicas, institucionales y de corrupción &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"La caída de Sánchez y la victoria de Lula\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml\" rel=\"nofollow\">La caída de Sánchez y la victoria de Lula</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Un terremoto de 7,4 se registró en Alaska, Estados Unidos. El evento telúrico no reúne las condiciones necesarias para generar un tsunami en Chile, según la información del Senapred. Desde el Servicio Geológico de EEUU (USGS) revelaron que el sismo ocurrió 295 kilómetros al estesureste de Attu Station en Alaska, a una profundidad de 10 &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/11/30/terremoto-de-74-en-alaska-senapred-descarta-condiciones-para-tsunami-en-chile.shtml\" rel=\"nofollow\">Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Los resultados de las elecciones generales en España no constituyen un simple recambio de gobierno en Madrid ni la alternancia rutinaria de un ciclo económico. Por primera vez en años, el castigo electoral no solo tumba a un mandatario, sino que da comienzo al desmontaje de un andamiaje de complicidades ideológicas, institucionales y de corrupción &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"La caída de Sánchez y la victoria de Lula\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/%primary%/%secondary%/2026/12/01/la-caida-de-sanchez-y-la-victoria-de-lula.shtml\" rel=\"nofollow\">La caída de Sánchez y la victoria de Lula</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Chile",
+          "term": "Columnas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "EE.UU.",
+          "term": "Darío Contador",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Alaska",
+          "term": "Democracia iberoamericana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Alerta de Tsunami",
+          "term": "Elecciones en España",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Desastres Naturales",
+          "term": "Gobierno de España",
           "scheme": null,
           "label": null
         },
         {
-          "term": "emergencia",
+          "term": "José Luis Rodríguez Zapatero",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Estados Unidos",
+          "term": "Madrid",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fenómeno telúrico",
+          "term": "Nicolás Maduro",
           "scheme": null,
           "label": null
         },
         {
-          "term": "monitoreo sísmico",
+          "term": "opinión",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Pacifico Norte",
+          "term": "Partido Popular",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Prevención de Riesgos",
+          "term": "Partido Socialista Obrero Español",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Riesgo sísmico",
+          "term": "Pedro Sánchez",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Seguridad costera",
+          "term": "política española",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Senapred",
+          "term": "Sanchismo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Sismo",
+          "term": "Socialdemocracia europea",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Terremoto",
+          "term": "Venezuela",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Tsunami",
+          "term": "VOX",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile",
+      "title": "La caída de Sánchez y la victoria de Lula",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Terremoto de 7,4 en Alaska: Senapred dice que no reúne las condiciones para un tsunami en Chile"
+        "value": "La caída de Sánchez y la victoria de Lula"
       }
     }
   }
