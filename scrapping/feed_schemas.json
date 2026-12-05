@@ -20,82 +20,57 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Sofía Pelfort",
+      "author": "Marcelo Silva",
       "author_detail": {
-        "name": "Sofía Pelfort"
+        "name": "Marcelo Silva"
       },
       "authors": [
         {
-          "name": "Sofía Pelfort"
+          "name": "Marcelo Silva"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1830185",
-      "link": "https://www.theclinic.cl/2026/12/03/resultados-de-black-friday-se-situan-por-debajo-de-las-proyecciones-ventas-caen-78-y-numero-de-transacciones-disminuye-44/",
+      "id": "https://www.theclinic.cl/?p=1830923",
+      "link": "https://www.theclinic.cl/2026/12/04/era-buscada-por-su-familia-en-grupos-de-facebook-chilena-es-hallada-muerta-en-la-azotea-de-un-edificio-de-lujo-de-nueva-york/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/03/resultados-de-black-friday-se-situan-por-debajo-de-las-proyecciones-ventas-caen-78-y-numero-de-transacciones-disminuye-44/"
+          "href": "https://www.theclinic.cl/2026/12/04/era-buscada-por-su-familia-en-grupos-de-facebook-chilena-es-hallada-muerta-en-la-azotea-de-un-edificio-de-lujo-de-nueva-york/"
         }
       ],
-      "published": "Thu, 03 Dec 2026 22:30:00 +0000",
+      "published": "Sat, 05 Dec 2026 01:43:29 +0000",
       "published_parsed": [
         2026,
         12,
-        3,
-        22,
-        30,
-        0,
-        3,
-        337,
+        5,
+        1,
+        43,
+        29,
+        5,
+        339,
         0
       ],
-      "summary": "<p>El evento organizado por la Cámara de Comercio de Santiago registró US$501 millones en ventas y 10,9 millones de transacciones. Aunque el canal online aumentó su participación y sus operaciones, el resultado total quedó por debajo de 2025, con menor gasto promedio y una baja más marcada en las tiendas físicas.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/03/resultados-de-black-friday-se-situan-por-debajo-de-las-proyecciones-ventas-caen-78-y-numero-de-transacciones-disminuye-44/\">Resultados de Black Friday se sitúan por debajo de las proyecciones: ventas caen 7,8% y número de transacciones disminuye 4,4% </a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Por su parte, desde la Cancillería chilena lamentaron esta situación y señalaron que ya se comunicaron con los familiares en Chile para \"orientarlos respecto de las gestiones que deben realizar en este proceso. Por su parte, el Consulado en Nueva York está haciendo seguimiento del caso con las autoridades locales. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/04/era-buscada-por-su-familia-en-grupos-de-facebook-chilena-es-hallada-muerta-en-la-azotea-de-un-edificio-de-lujo-de-nueva-york/\">Era buscada por su familia en grupos de Facebook: Chilena es hallada muerta en la azotea de un edificio de lujo de Nueva York</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El evento organizado por la Cámara de Comercio de Santiago registró US$501 millones en ventas y 10,9 millones de transacciones. Aunque el canal online aumentó su participación y sus operaciones, el resultado total quedó por debajo de 2025, con menor gasto promedio y una baja más marcada en las tiendas físicas.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/03/resultados-de-black-friday-se-situan-por-debajo-de-las-proyecciones-ventas-caen-78-y-numero-de-transacciones-disminuye-44/\">Resultados de Black Friday se sitúan por debajo de las proyecciones: ventas caen 7,8% y número de transacciones disminuye 4,4% </a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Por su parte, desde la Cancillería chilena lamentaron esta situación y señalaron que ya se comunicaron con los familiares en Chile para \"orientarlos respecto de las gestiones que deben realizar en este proceso. Por su parte, el Consulado en Nueva York está haciendo seguimiento del caso con las autoridades locales. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/04/era-buscada-por-su-familia-en-grupos-de-facebook-chilena-es-hallada-muerta-en-la-azotea-de-un-edificio-de-lujo-de-nueva-york/\">Era buscada por su familia en grupos de Facebook: Chilena es hallada muerta en la azotea de un edificio de lujo de Nueva York</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Negocios",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "black friday",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Cámara de Comercio de Santiago",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "ccs",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "eCommerce",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Yerka Yukich",
+          "term": "Ciudad",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Resultados de Black Friday se sitúan por debajo de las proyecciones: ventas caen 7,8% y número de transacciones disminuye 4,4%",
+      "title": "Era buscada por su familia en grupos de Facebook: Chilena es hallada muerta en la azotea de un edificio de lujo de Nueva York",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Resultados de Black Friday se sitúan por debajo de las proyecciones: ventas caen 7,8% y número de transacciones disminuye 4,4%"
+        "value": "Era buscada por su familia en grupos de Facebook: Chilena es hallada muerta en la azotea de un edificio de lujo de Nueva York"
       }
     }
   },
@@ -121,13 +96,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Leonardo Medina",
+      "author": "Patricia Schüller Gamboa",
       "author_detail": {
-        "name": "Leonardo Medina"
+        "name": "Patricia Schüller Gamboa"
       },
       "authors": [
         {
-          "name": "Leonardo Medina"
+          "name": "Patricia Schüller Gamboa"
         }
       ],
       "content": [
@@ -135,71 +110,91 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El seleccionado nacional <strong>Gabriel Suazo vio desde la banca la contundente victoria por 8-1 del Sevilla sobre Atlético Paso,</strong> club de Segunda Federación (cuarta categoría del fútbol español), en el marco de la segunda ronda de la <strong>Copa del Rey</strong>.</p>\n\n\n\n<p>Para seguir leyendo esta nota <a href=\"https://www.triunfo.cl/sevilla-de-gabriel-suazo-avanzo-con-aplastante-goleada-en-la-copa-del-rey\"><strong>haz clic aquí, en el sitio web de Triunfo</strong></a>.</p>\n<p>The post <a href=\"https://www.lanacion.cl/sevilla-de-gabriel-suazo-avanzo-con-aplastante-goleada-en-la-copa-del-rey/\" rel=\"nofollow\">Sevilla de Gabriel Suazo avanzó con aplastante goleada en la Copa del Rey</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>El <strong>Presidente José Antonio Kast</strong> solicitó la tarde de este viernes la renuncia de <strong>Iván Poduje</strong> <strong>al Ministerio de Vivienda y Urbanismo (Minvu).</strong> Esto luego de la polémica que se generó por sus dichos <strong>en contra de la Dirección de Presupuestos (Dipres).</strong></p>\n\n\n\n<p>Según consignó <em>T13</em>, la información fue confirmada por el subsecretario de la Segegob y vocero del Ejecutivo, <strong>Gonzalo Arenas</strong>, en un punto de prensa desde La Moneda.</p>\n\n\n\n<p>La <strong>subsecretaria de Vivienda</strong>, <strong>Natalia Aguilar</strong>, <strong>asumirá la subrogancia del ministerio.</strong></p>\n\n\n\n<p>Poduje <strong>cuestionó públicamente las cifras de ejecución presupuestaria de su cartera</strong> reportadas por la Dipres<strong> y criticó a su director, José Pablo Gómez.</strong></p>\n\n\n\n<p>Por esta situación, el Mandatario citó al ahora ex secretario de Estado a La Moneda. </p>\n\n\n\n<p>&#8220;<strong>Quiero desmentir los datos que salieron ayer</strong> (jueves). Esos datos están malos&#8221;, señaló Poduje a <em>El Mercurio.</em></p>\n\n\n\n<p>Sostuvo que &#8220;<strong>no está informando lo que debe.</strong> Para que tenga una idea usted, el 95% del presupuesto del Ministerio de Vivienda son subsidios para hacer casas; el 5% son obras urbanas. Ellos calculan la ejecución (de inversión) sobre la obra urbana, que es el 5%&#8221;.</p>\n\n\n\n<p>&#8220;Tengo 30 proyectos parados&#8230; <strong>El director de Presupuestos está metido en una oficina, no da la cara</strong>. Yo estoy ahí para dar la cara cuando las comunidades me dicen por qué no se hacen los proyectos de pavimentos participativos, o los alcaldes me llaman&#8221;, sostuvo, consignó el medio citado.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/presidente-kast-cita-a-ministro-poduje-tras-criticas-a-la-dipres/\">Presidente Kast cita a ministro Poduje tras críticas a la Dipres</a></blockquote>\n</div></figure>\n<p>The post <a href=\"https://www.lanacion.cl/presidente-kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda-tras-criticas-a-la-dipres/\" rel=\"nofollow\">Presidente Kast remueve a Iván Poduje del Ministerio de Vivienda tras críticas a la Dipres</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=422514",
-      "link": "https://www.lanacion.cl/sevilla-de-gabriel-suazo-avanzo-con-aplastante-goleada-en-la-copa-del-rey/",
+      "id": "https://www.lanacion.cl/?p=422651",
+      "link": "https://www.lanacion.cl/presidente-kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda-tras-criticas-a-la-dipres/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/sevilla-de-gabriel-suazo-avanzo-con-aplastante-goleada-en-la-copa-del-rey/"
+          "href": "https://www.lanacion.cl/presidente-kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda-tras-criticas-a-la-dipres/"
         }
       ],
-      "published": "Thu, 03 Dec 2026 21:30:55 +0000",
+      "published": "Fri, 04 Dec 2026 23:29:57 +0000",
       "published_parsed": [
         2026,
         12,
-        3,
-        21,
-        30,
-        55,
-        3,
-        337,
+        4,
+        23,
+        29,
+        57,
+        4,
+        338,
         0
       ],
-      "summary": "<p>El seleccionado nacional Gabriel Suazo vio desde la banca la contundente victoria por 8-1 del Sevilla sobre Atlético Paso, club de Segunda Federación (cuarta categoría del fútbol español), en el marco de la segunda ronda de la Copa del Rey. Para seguir leyendo esta nota haz clic aquí, en el sitio web de Triunfo.</p>\n<p>The post <a href=\"https://www.lanacion.cl/sevilla-de-gabriel-suazo-avanzo-con-aplastante-goleada-en-la-copa-del-rey/\" rel=\"nofollow\">Sevilla de Gabriel Suazo avanzó con aplastante goleada en la Copa del Rey</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>El Presidente José Antonio Kast solicitó la tarde de este viernes la renuncia de Iván Poduje al Ministerio de Vivienda y Urbanismo (Minvu). Esto luego de la polémica que se generó por sus dichos en contra de la Dirección de Presupuestos (Dipres). Según consignó T13, la información fue confirmada por el subsecretario de la Segegob [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/presidente-kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda-tras-criticas-a-la-dipres/\" rel=\"nofollow\">Presidente Kast remueve a Iván Poduje del Ministerio de Vivienda tras críticas a la Dipres</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El seleccionado nacional Gabriel Suazo vio desde la banca la contundente victoria por 8-1 del Sevilla sobre Atlético Paso, club de Segunda Federación (cuarta categoría del fútbol español), en el marco de la segunda ronda de la Copa del Rey. Para seguir leyendo esta nota haz clic aquí, en el sitio web de Triunfo.</p>\n<p>The post <a href=\"https://www.lanacion.cl/sevilla-de-gabriel-suazo-avanzo-con-aplastante-goleada-en-la-copa-del-rey/\" rel=\"nofollow\">Sevilla de Gabriel Suazo avanzó con aplastante goleada en la Copa del Rey</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>El Presidente José Antonio Kast solicitó la tarde de este viernes la renuncia de Iván Poduje al Ministerio de Vivienda y Urbanismo (Minvu). Esto luego de la polémica que se generó por sus dichos en contra de la Dirección de Presupuestos (Dipres). Según consignó T13, la información fue confirmada por el subsecretario de la Segegob [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/presidente-kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda-tras-criticas-a-la-dipres/\" rel=\"nofollow\">Presidente Kast remueve a Iván Poduje del Ministerio de Vivienda tras críticas a la Dipres</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
-          "term": "Actualidad",
+          "term": "Nacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Triunfo",
+          "term": "Política",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Copa del Rey",
+          "term": "Portada",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gabriel Suazo",
+          "term": "Kast",
           "scheme": null,
           "label": null
         },
         {
-          "term": "sevilla",
+          "term": "ministro",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Poduje",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Presidente",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "remueve",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Vivienda",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Sevilla de Gabriel Suazo avanzó con aplastante goleada en la Copa del Rey",
+      "title": "Presidente Kast remueve a Iván Poduje del Ministerio de Vivienda tras críticas a la Dipres",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Sevilla de Gabriel Suazo avanzó con aplastante goleada en la Copa del Rey"
+        "value": "Presidente Kast remueve a Iván Poduje del Ministerio de Vivienda tras críticas a la Dipres"
       }
     }
   },
@@ -228,55 +223,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261203",
-      "df_fechapl": "Jueves 3 de diciembre de 2026",
+      "df_fechap": "20261204",
+      "df_fechapl": "Viernes 4 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261203/imag/foto_0000001220261203190619/NotCo1.jpg",
-      "df_horap": "20:50",
-      "df_tagnames": "Renato Olmos,Startups,NotCo,Inteligencia Artificial",
-      "df_ts": "20261203190619",
+      "df_foto600": "/noticias/site/artic/20261204/imag/foto_0000000620261204224107/oooo.jpg",
+      "df_horap": "22:40",
+      "df_tagnames": "",
+      "df_ts": "20261204224107",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261203/pags/20261203190619.html",
-      "link": "http://www.df.cl/df-lab/innovacion-y-startups/los-cambios-y-ajustes-que-realizo-notco-para-dejar-la-ciencia-y-convertirse",
+      "id": "http://www.df.cl/noticias/site/artic/20261204/pags/20261204224107.html",
+      "link": "http://www.df.cl/senal-df/senales-financieras/reacciones-desde-el-aplauso-a-los-cambios-a-la-oguc-a-las-criticas-por-el",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/df-lab/innovacion-y-startups/los-cambios-y-ajustes-que-realizo-notco-para-dejar-la-ciencia-y-convertirse"
+          "href": "http://www.df.cl/senal-df/senales-financieras/reacciones-desde-el-aplauso-a-los-cambios-a-la-oguc-a-las-criticas-por-el"
         }
       ],
-      "published": "Thu, 03 Dec 2026 23:55:10 GMT",
+      "published": "Sat, 05 Dec 2026 01:45:24 GMT",
       "published_parsed": [
         2026,
         12,
-        3,
-        23,
-        55,
-        10,
-        3,
-        337,
+        5,
+        1,
+        45,
+        24,
+        5,
+        339,
         0
       ],
-      "summary": "La startup chilena cambió su modelo de negocio para priorizar el desarrollo de su IA y licenciar su acceso y uso. Expertos creen que su valorización ya no sería la misma.",
+      "summary": "",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "La startup chilena cambió su modelo de negocio para priorizar el desarrollo de su IA y licenciar su acceso y uso. Expertos creen que su valorización ya no sería la misma."
+        "value": ""
       },
       "tags": [
         {
-          "term": "DF LAB",
+          "term": "Señal DF",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Los cambios y ajustes que realizó NotCo para dejar la ciencia y convertirse en una empresa de IA",
+      "title": "Reacciones: desde el aplauso a los cambios a la OGUC a las críticas por el lento avance de los programas",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Los cambios y ajustes que realizó NotCo para dejar la ciencia y convertirse en una empresa de IA"
+        "value": "Reacciones: desde el aplauso a los cambios a la OGUC a las críticas por el lento avance de los programas"
       }
     }
   },
@@ -302,13 +297,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Alberto González",
+      "author": "Antonio Gonzalez",
       "author_detail": {
-        "name": "Alberto González"
+        "name": "Antonio Gonzalez"
       },
       "authors": [
         {
-          "name": "Alberto González"
+          "name": "Antonio Gonzalez"
         }
       ],
       "content": [
@@ -316,126 +311,116 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El <strong>Instituto Nacional de Derechos Humanos (INDH)</strong> salió a aclarar su rol en la entrega de <strong>pensiones de gracia</strong> a personas afectadas durante el estallido social de 2019, negando haber recomendado el otorgamiento de estos beneficios.</p>\n<p>A través de un comunicado, el organismo se refirió al anuncio del Gobierno de revocar estas pensiones y a las declaraciones públicas que han puesto en entredicho su participación en el proceso.</p>\n<p>Desde el Instituto recordaron que <strong>la entrega de pensiones de gracia es una facultad exclusiva del Presidente de la República,</strong> quien cuenta con una comisión especial encargada de revisar las solicitudes, analizar los antecedentes y verificar que se cumplan los requisitos legales.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/kast-confirma-que-se-revocaran-232-pensiones-de-gracia-del-estallido-social-estamos-cumpliendo.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/kast-confirma-que-se-revocaran-232-pensiones-de-gracia-del-estallido-social-estamos-cumpliendo.shtml\">Kast confirma que se revocarán 232 pensiones de gracia del estallido social: \"Estamos cumpliendo\"</a>\n\t\t<span style=\"display: none;\">Jueves 03 Diciembre, 2026 | 08:27</span>\n\t</div>\n</div>\n<p>&#8220;El INDH nunca formó parte de esta comisión ni reemplazó sus funciones. Tampoco realizó recomendaciones de otorgamiento&#8221;, afirmó el organismo.</p>\n<p>Entonces, ¿qué rol cumplió el Instituto? Según explicó, fueron las leyes de Presupuestos de 2021 y 2022 las que le encargaron acreditar a las víctimas de violaciones a los derechos humanos ocurridas durante el estallido social.</p>\n<p>En la práctica, <strong>su labor consistió en recopilar antecedentes y testimonios de las personas que habían sido atendidas por el organismo,</strong> información que posteriormente fue remitida al Ministerio del Interior, previa aprobación de su Consejo.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/10/19/gobierno-presenta-reforma-al-indh-le-quita-facultad-de-querellarse-y-baja-consejo-de-11-a-5-miembros.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/10/19/gobierno-presenta-reforma-al-indh-le-quita-facultad-de-querellarse-y-baja-consejo-de-11-a-5-miembros.shtml\">Gobierno presenta reforma al INDH: le quita facultad de querellarse y baja Consejo de 11 a 5 miembros</a>\n\t\t<span style=\"display: none;\">Lunes 19 Octubre, 2026 | 17:32</span>\n\t</div>\n</div>\n<p>Sin embargo, el INDH recalcó que acreditar a una persona como víctima de una vulneración de derechos humanos no significaba recomendar que recibiera una pensión de gracia, ni tampoco evaluar la gravedad de las lesiones sufridas u otros antecedentes personales.</p>\n<h2>INDH &#8220;no fue autor ni artífice de estas decisiones&#8221;</h2>\n<p>Desde el organismo recordaron que, incluso en ese momento, habían advertido que las pensiones de gracia no eran suficientes para reparar integralmente el daño sufrido por las víctimas.</p>\n<p>Por lo mismo, insistieron en la necesidad de crear una instancia especializada que permita determinar quiénes fueron víctimas de violaciones a los derechos humanos y qué medidas de reparación les corresponden.</p>\n<p>Se trata, a juicio del INDH, de una deuda que mantiene el Estado tras lo que calificó como la más grave crisis de derechos humanos desde el término de la dictadura.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/01/libertarios-republicanos-y-chile-vamos-acuden-al-tc-para-revertir-los-recursos-aprobados-para-el-indh.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/01/libertarios-republicanos-y-chile-vamos-acuden-al-tc-para-revertir-los-recursos-aprobados-para-el-indh.shtml\">Libertarios, Republicanos y Chile Vamos acuden al TC para revertir los recursos aprobados para el INDH</a>\n\t\t<span style=\"display: none;\">Martes 01 Diciembre, 2026 | 17:07</span>\n\t</div>\n</div>\n<p><strong>&#8220;El INDH no fue autor ni artífice de estas decisiones, sino un órgano encomendado por el Legislativo para enviar antecedentes de víctimas al Ministerio del Interior, cuyas determinaciones dependían del Gobierno del momento&#8221;,</strong> enfatizó.</p>\n<h2>Instituto pide explicaciones al Gobierno</h2>\n<p>Más allá de aclarar su participación en la entrega de estos beneficios, el Instituto informó que ofició al Gobierno para conocer los criterios que se tuvieron en cuenta al momento de resolver la revocación de las pensiones de gracia.</p>\n<p>La preocupación del organismo radica en que, a siete años del estallido social, todavía hay personas que viven con las consecuencias permanentes de las vulneraciones sufridas durante ese período.</p>\n<p>Entre ellas, recordó, se encuentran las más de 460 personas que fueron víctimas de trauma ocular.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">Ante el anuncio del Gobierno sobre la revocación de pensiones de gracia otorgadas a personas afectadas en el contexto de la crisis social de 2019, y declaraciones públicas relativas a la participación del Instituto Nacional de Derechos Humanos en su otorgamiento. https://t.co/I0pXgTFA0T</p>\n<p>&mdash; INDH Chile (@inddhh) <a href=\"https://x.com/inddhh/status/2128601852904452154?ref_src=twsrc%5Etfw\">December 3, 2026</a></p></blockquote>\n<p></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml\" rel=\"nofollow\">INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>Registros de cámaras de seguridad muestran el <strong>momento exacto en que tres individuos interceptaron a Maximiliano Rosas y a sus dos acompañantes</strong> la madrugada en que ocurrió la muerte del joven estudiante. El material evidencia cómo se gestó el primer contacto entre ambos grupos, la posterior compra de bebidas alcohólicas y el repentino deterioro físico que sufrieron dos de los universitarios.</p>\n<p>A través del análisis de videos, los investigadores lograron trazar la ruta exacta que siguieron los tres amigos antes de ser abordados por los <strong>sospechosos, quienes actualmente son intensamente buscados por la Policía de Investigaciones</strong> (PDI). Las secuencias reveladas por <a href=\"https://www.t13.cl/noticia/nacional/videos-ineditos-muestran-recorrido-tres-sospechosos-junto-maximiliano-rosas-sus-4-12-2026\" rel=\"noopener\" target=\"_blank\">T13</a> muestran cómo los jóvenes terminaron desplazándose junto a estos tres desconocidos por el centro de la capital.</p>\n<p>Las grabaciones confirman que las <strong>víctimas nunca se internaron en el Parque Forestal</strong>. El acercamiento inicial tuvo lugar en las inmediaciones del puente Pío Nono; desde allí, el grupo compuesto por seis personas avanzó hacia el borde del parque para luego enfilar por la Alameda.</p>\n<blockquote><p>El desenlace de aquella noche ocurrió en la zona sur de la Región Metropolitana, lugar al que trasladaron a los tres estudiantes. Mientras que dos de los jóvenes lograron sobrevivir, Maximiliano Rosas fue hallado sin vida en una calle de La Pintana.</p></blockquote>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/04/sml-determina-cual-es-la-causa-de-muerte-de-maximiliano-rosas-tras-presunto-secuestro.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/04/sml-determina-cual-es-la-causa-de-muerte-de-maximiliano-rosas-tras-presunto-secuestro.shtml\">SML determina cuál es la causa de muerte de Maximiliano Rosas tras presunto secuestro</a>\n\t\t<span style=\"display: none;\">Viernes 04 Diciembre, 2026 | 19:15</span>\n\t</div>\n</div>\n<h2>Fatal encuentro en Bellavista</h2>\n<p>La cronología de los hechos da cuenta de que los universitarios iniciaron su salida desde una vivienda en la comuna de Las Condes, arribando pasadas las 00:00 horas al local La Facultad, ubicado en el barrio Bellavista. Tras compartir en el recinto por aproximadamente tres horas, decidieron <strong>abandonar el lugar cerca de las 02:45 de la madrugada</strong>. Luego se detuvieron a comprar alimentos y líquidos en el sector.</p>\n<p>Al aproximarse al puente Pío Nono, Maximiliano se rezagó brevemente para comprar otra vez comida antes de volver a reunirse con sus compañeros. En ese punto exacto los<strong> tres sujetos </strong>—actualmente indagados por la Brigada de Investigaciones Policiales Especiales (BIPE) de la PDI— entraron en escena y establecieron contacto con ellos.</p>\n<blockquote><p>Las cámaras captaron la apariencia de los sospechosos: uno vestía una camiseta oscura con líneas blancas, otro usaba un gorro y el tercero cargaba una bolsa. Mientras los estudiantes aguardaban en el puente Pío Nono y uno de ellos se adelantaba a pie, <strong>uno de los desconocidos abordó a Maximiliano</strong> —quien llevaba ropa blanca— y al amigo que permanecía a su lado.</p></blockquote>\n<p>Segundos después, los otros dos individuos se integraron a la conversación, al tiempo que el primer sujeto alcanzaba al estudiante que caminaba unos metros más adelante. De este modo, <strong>los seis continuaron juntos hacia el inicio del Parque Forestal y tomaron rumbo por la Alameda</strong>, luego de que los desconocidos aparentemente les sugirieran seguir compartiendo.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/04/los-estaba-siguiendo-video-muestra-a-sujeto-caminando-muy-cerca-de-alumnos-de-derecho-en-bellavista.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/04/los-estaba-siguiendo-video-muestra-a-sujeto-caminando-muy-cerca-de-alumnos-de-derecho-en-bellavista.shtml\">¿Los estaba siguiendo? Video muestra a sujeto caminando muy cerca de alumnos de Derecho en Bellavista</a>\n\t\t<span style=\"display: none;\">Viernes 04 Diciembre, 2026 | 12:53</span>\n\t</div>\n</div>\n<h2>Dificultad para desplazarse</h2>\n<p>Siguiendo esa propuesta, el grupo ingresó a una botillería ubicada en la Alameda para comprar cervezas. Tras salir del local comercial minutos más tarde y retomar la marcha hacia el sur, las imágenes evidencian un cambio drástico en el <strong>estado de Maximiliano, quien comenzó a perder el equilibrio y requirió ser sostenido tanto por su amigo como por uno de los sospechosos</strong>, contrastando con la normalidad con la que caminaba momentos antes.</p>\n<p>De forma paralela, el tercer universitario también evidenció serios problemas para avanzar por sus propios medios, siendo asistido por otro de los acompañantes desconocidos. El <strong>rastro registrado en las cámaras de seguridad se perdió alrededor de las 03:40 de la madrugada</strong>, justo cuando el grupo viró en dirección a la Avenida Vicuña Mackenna.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/04/encuentran-en-puente-alto-vehiculo-que-podria-ser-clave-en-indagacion-por-muerte-de-maximiliano-rosas.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/04/encuentran-en-puente-alto-vehiculo-que-podria-ser-clave-en-indagacion-por-muerte-de-maximiliano-rosas.shtml\">Encuentran en Puente Alto vehículo que podría ser clave en indagación por muerte de Maximiliano Rosas</a>\n\t\t<span style=\"display: none;\">Viernes 04 Diciembre, 2026 | 12:52</span>\n\t</div>\n</div>\n<p>Según los datos recabados en la indagatoria, precisamente en las cercanías de Vicuña Mackenna <span class=\"destacador\">los tres jóvenes habrían sido ingresados a un automóvil blanco que se dirigió hacia el sur de Santiago</span>. Aunque el trayecto completo del vehículo aún es materia de análisis, cámaras del sector captaron su desplazamiento hacia la zona donde aparecieron las víctimas.</p>\n<p>Durante la tarde del viernes, autoridades encontraron el vehículo sospechoso en Puente Alto, diligencia que se suma al trabajo de la Fiscalía Supraterritorial y la BIPE para dar con el paradero de los tres sospechosos.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml\" rel=\"nofollow\">El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7042282",
-      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml",
+      "id": "https://www.biobiochile.cl/?p=7043754",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml"
         }
       ],
-      "published": "Thu, 03 Dec 2026 23:49:01 +0000",
+      "published": "Sat, 05 Dec 2026 03:18:00 +0000",
       "published_parsed": [
         2026,
         12,
+        5,
         3,
-        23,
-        49,
-        1,
-        3,
-        337,
+        18,
+        0,
+        5,
+        339,
         0
       ],
-      "summary": "<p>El Instituto Nacional de Derechos Humanos (INDH) salió a aclarar su rol en la entrega de pensiones de gracia a personas afectadas durante el estallido social de 2019, negando haber recomendado el otorgamiento de estos beneficios. A través de un comunicado, el organismo se refirió al anuncio del Gobierno de revocar estas pensiones y a &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml\" rel=\"nofollow\">INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Registros de cámaras de seguridad muestran el momento exacto en que tres individuos interceptaron a Maximiliano Rosas y a sus dos acompañantes la madrugada en que ocurrió la muerte del joven estudiante. El material evidencia cómo se gestó el primer contacto entre ambos grupos, la posterior compra de bebidas alcohólicas y el repentino deterioro físico &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml\" rel=\"nofollow\">El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El Instituto Nacional de Derechos Humanos (INDH) salió a aclarar su rol en la entrega de pensiones de gracia a personas afectadas durante el estallido social de 2019, negando haber recomendado el otorgamiento de estos beneficios. A través de un comunicado, el organismo se refirió al anuncio del Gobierno de revocar estas pensiones y a &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/03/indh-niega-responsabilidad-en-entrega-de-pensiones-de-gracia-y-apunta-a-facultad-exclusiva-presidencia.shtml\" rel=\"nofollow\">INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Registros de cámaras de seguridad muestran el momento exacto en que tres individuos interceptaron a Maximiliano Rosas y a sus dos acompañantes la madrugada en que ocurrió la muerte del joven estudiante. El material evidencia cómo se gestó el primer contacto entre ambos grupos, la posterior compra de bebidas alcohólicas y el repentino deterioro físico &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/05/el-rastro-de-maximiliano-rosas-videos-muestran-encuentro-con-los-tres-sospechosos-antes-de-su-muerte.shtml\" rel=\"nofollow\">El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Chile",
+          "term": "Región Metropolitana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Acreditación de víctimas",
+          "term": "Bellavista",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Comisión de pensiones",
+          "term": "cámaras de seguridad",
           "scheme": null,
           "label": null
         },
         {
-          "term": "crisis social",
+          "term": "estudiantes universitarios",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Derechos Humanos",
+          "term": "Fiscalía Supraterritorial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Estallido social",
+          "term": "Investigación Policial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gobierno de Chile",
+          "term": "La Pintana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Instituto Nacional de Derechos Humanos",
+          "term": "Maximiliano Rosas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ministerio del Interior",
+          "term": "muerte de estudiante",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Pensiones de gracia",
+          "term": "Policía de Investigaciones",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Presidente de la República",
+          "term": "Presunto secuestro",
           "scheme": null,
           "label": null
         },
         {
-          "term": "reparación integral",
+          "term": "Puente Pío Nono",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Revocación de beneficios",
+          "term": "Santiago",
           "scheme": null,
           "label": null
         },
         {
-          "term": "trauma ocular",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "víctimas del estallido social",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Violaciones de Derechos Humanos",
+          "term": "Vehículo sospechoso",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial",
+      "title": "El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "INDH niega responsabilidad por pensiones de gracia y apunta a facultad exclusiva presidencial"
+        "value": "El rastro de Maximiliano Rosas: videos muestran encuentro con los tres sospechosos antes de su muerte"
       }
     }
   }
