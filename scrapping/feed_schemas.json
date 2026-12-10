@@ -20,57 +20,72 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Max Chávez",
+      "author": "Leo Mellado",
       "author_detail": {
-        "name": "Max Chávez"
+        "name": "Leo Mellado"
       },
       "authors": [
         {
-          "name": "Max Chávez"
+          "name": "Leo Mellado"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1831718",
-      "link": "https://www.theclinic.cl/2026/12/08/detienen-en-argentina-a-los-hermanos-nanco-principales-sospechosos-del-crimen-del-estudiante-de-derecho-uc-maximiliano-rosas/",
+      "id": "https://www.theclinic.cl/?p=1832305",
+      "link": "https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/08/detienen-en-argentina-a-los-hermanos-nanco-principales-sospechosos-del-crimen-del-estudiante-de-derecho-uc-maximiliano-rosas/"
+          "href": "https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/"
         }
       ],
-      "published": "Wed, 09 Dec 2026 02:05:40 +0000",
+      "published": "Thu, 10 Dec 2026 13:01:04 +0000",
       "published_parsed": [
         2026,
         12,
-        9,
-        2,
-        5,
-        40,
-        2,
-        343,
+        10,
+        13,
+        1,
+        4,
+        3,
+        344,
         0
       ],
-      "summary": "<p>Los hermanos fueron capturados mientras se trasladaban en un bus por el sur del país trasandino. Tras conocerse el crimen, The Clinic entrevistó a dos jóvenes que denunciaron haber sido víctimas de un delito de similares características en octubre pasado. Uno de ellos advierte coincidencias entre ambos casos.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/08/detienen-en-argentina-a-los-hermanos-nanco-principales-sospechosos-del-crimen-del-estudiante-de-derecho-uc-maximiliano-rosas/\">Detienen en Argentina a los hermanos Ñanco, principales sospechosos del crimen del estudiante de derecho UC Maximiliano Rosas</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>La Cámara de Representantes dio luz verde a la restricción de vehículos y tecnologías conectadas ligadas a China, pero la tramitación en el Senado choca con el reloj legislativo, objeciones internas y el debate sobre cómo tratar participaciones accionarias y alianzas de fabricantes globales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/\">El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Los hermanos fueron capturados mientras se trasladaban en un bus por el sur del país trasandino. Tras conocerse el crimen, The Clinic entrevistó a dos jóvenes que denunciaron haber sido víctimas de un delito de similares características en octubre pasado. Uno de ellos advierte coincidencias entre ambos casos.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/08/detienen-en-argentina-a-los-hermanos-nanco-principales-sospechosos-del-crimen-del-estudiante-de-derecho-uc-maximiliano-rosas/\">Detienen en Argentina a los hermanos Ñanco, principales sospechosos del crimen del estudiante de derecho UC Maximiliano Rosas</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>La Cámara de Representantes dio luz verde a la restricción de vehículos y tecnologías conectadas ligadas a China, pero la tramitación en el Senado choca con el reloj legislativo, objeciones internas y el debate sobre cómo tratar participaciones accionarias y alianzas de fabricantes globales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/\">El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Judicial",
+          "term": "AUTO TEST",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "autos chinos",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "EEUU",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "industria automotriz",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Detienen en Argentina a los hermanos Ñanco, principales sospechosos del crimen del estudiante de derecho UC Maximiliano Rosas",
+      "title": "El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Detienen en Argentina a los hermanos Ñanco, principales sospechosos del crimen del estudiante de derecho UC Maximiliano Rosas"
+        "value": "El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión"
       }
     }
   },
@@ -96,13 +111,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Eduardo Córdova",
+      "author": "Patricia Schüller Gamboa",
       "author_detail": {
-        "name": "Eduardo Córdova"
+        "name": "Patricia Schüller Gamboa"
       },
       "authors": [
         {
-          "name": "Eduardo Córdova"
+          "name": "Patricia Schüller Gamboa"
         }
       ],
       "content": [
@@ -110,86 +125,81 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Pastel de choclo, porotos granados, charquicán, cazuela y humitas</strong> forman parte de ese recetario que conecta la gastronomía chilena con los almuerzos familiares y las preparaciones caseras. En Santiago existen restaurantes y picadas donde todavía es posible reencontrarse con estos sabores.</p>\n\n\n\n<p>La cocina chilena tradicional tiene algo de memoria compartida. Está en una cazuela servida caliente, en el dulzor de la pastelera de choclo recién salida del horno y en los porotos granados preparados con albahaca. Son platos que remiten a la mesa familiar, a las recetas transmitidas entre generaciones y a una forma de cocinar que privilegia los ingredientes locales y las preparaciones contundentes.</p>\n\n\n\n<p>Si buscas <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> y quieres salir de los circuitos gastronómicos habituales, una buena alternativa es recorrer algunos restaurantes que mantienen estas recetas dentro de su propuesta. Desde una picada clásica en Bellavista hasta un comedor de cocina chilena en Providencia y una alternativa en el tradicional Barrio Franklin, estas son tres opciones para recuperar los sabores de siempre.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">Qué hacer en Santiago</a>: Galindo, una picada clásica para probar pastel de choclo y porotos granados</h2>\n\n\n\n<p>En pleno barrio Bellavista, <strong>Galindo</strong> es uno de esos restaurantes que forman parte de la historia gastronómica de Santiago. Ubicado en Dardignac 098, el local mantiene desde 1968 una propuesta ligada a la cocina chilena tradicional, con platos abundantes y preparaciones reconocibles para quienes buscan sabores caseros.</p>\n\n\n\n<p>Su carta incluye algunos de los clásicos más representativos del recetario nacional. Entre ellos destacan el pastel de choclo, preparado con pastelera de maíz y un pino que combina carne, pollo, huevo duro y aceitunas; la cazuela, disponible en versiones de vacuno y pollo; y los porotos granados, elaborados con porotos frescos, choclo molido, zapallo y albahaca.</p>\n\n\n\n<p>También es posible encontrar humitas, otra preparación que tiene al choclo como protagonista y que se sirve envuelta en sus propias hojas. Su disponibilidad puede variar según la temporada, por lo que es recomendable consultar antes de visitar el restaurante.</p>\n\n\n\n<p>La experiencia se puede completar con una empanada de pino o un mote con huesillos. Así, Galindo ofrece una aproximación bastante amplia a la cocina chilena tradicional, en un ambiente de picada que conserva el carácter popular de Bellavista.</p>\n\n\n\n<p><strong>Dirección:</strong> Dardignac 098, Providencia.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/DexSYiGJ_wU/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/DexSYiGJ_wU/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Galindo Restaurante (@restaurante_galindo)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\"><a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">Qué hacer en Santiago</a>: Juan y Medio, porciones abundantes y recetas de la cocina campesina</h2>\n\n\n\n<p>Con una historia que comenzó en 1947 como una picada de carretera, <strong>Juan y Medio</strong> se convirtió en uno de los nombres reconocibles de la cocina tradicional de la zona central. Su propuesta se caracteriza por las porciones abundantes y un repertorio de preparaciones que remite a la comida casera y campesina.</p>\n\n\n\n<p>En Santiago cuenta con una sucursal en José Manuel Infante 51, en Providencia. Allí es posible encontrar platos como pastel de choclo y humitas, además de preparaciones de temporada como los porotos granados con mazamorra. La carta también incorpora carnes y otros clásicos de la cocina chilena.</p>\n\n\n\n<p>Uno de sus atractivos es precisamente la generosidad de sus platos. La idea no es ofrecer pequeñas porciones ni reinterpretaciones sofisticadas, sino recuperar esa cocina contundente que suele asociarse con los almuerzos familiares y las picadas de carretera.</p>\n\n\n\n<p>Para quienes buscan <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> y quieren probar recetas tradicionales en un restaurante de larga trayectoria, Juan y Medio es una alternativa. Eso sí, conviene revisar la disponibilidad de los platos de choclo, ya que algunas preparaciones dependen de la temporada.</p>\n\n\n\n<p><strong>Dirección:</strong> José Manuel Infante 51, Providencia.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DdlzKt6Dm_1/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DdlzKt6Dm_1/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Restaurante Juan y Medio (@juanymedio_oficial)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\"><a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">Qué hacer en Santiago</a>: Maestranza Franklin, cocina chilena casera en un barrio tradicional</h2>\n\n\n\n<p>El recorrido también puede llegar hasta el <strong>Barrio Franklin</strong>, un sector históricamente vinculado al comercio popular y a las picadas de Santiago. Allí se encuentra Maestranza Franklin, un restaurante de cocina chilena ubicado en San Diego 2061, cuya propuesta se acerca a las preparaciones caseras y a los platos contundentes.</p>\n\n\n\n<p>Entre las preparaciones que han destacado sus comensales aparecen los porotos con mazamorra, los porotos con riendas, las recetas con pastelera de choclo y platos de olla como la cazuela. La oferta puede cambiar según el día, por lo que resulta conveniente consultar qué hay disponible al momento de llegar.</p>\n\n\n\n<p>A diferencia de los restaurantes que mantienen una carta más estable, este tipo de cocina de mercado permite encontrarse con preparaciones que dependen de la temporada y de la cocina del día. Es parte de su atractivo: acercarse a una comida menos estandarizada, donde el menú puede variar y los platos recuerdan a los almuerzos de casa.</p>\n\n\n\n<p>La visita también permite recorrer Franklin y sus alrededores, un sector que conserva una identidad popular y una relación histórica con la gastronomía de barrio.</p>\n\n\n\n<p><strong>Dirección:</strong> San Diego 2061, Santiago.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/Casob9zueNR/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/Casob9zueNR/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por El Picadista (@elpicadista)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\">Un recorrido por los sabores de siempre</h2>\n\n\n\n<p>Pastel de choclo, cazuela, charquicán, porotos granados y humitas son mucho más que platos típicos: forman parte de un patrimonio culinario que sigue presente en las mesas chilenas. Aunque algunas preparaciones se encuentran con mayor facilidad durante determinadas épocas del año, todavía es posible descubrirlas en restaurantes que mantienen vivo ese recetario.</p>\n\n\n\n<p>Si buscas <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> y quieres recuperar los sabores de la cocina chilena tradicional, Galindo, Juan y Medio y Maestranza Franklin ofrecen tres alternativas para acercarte a esa gastronomía. La recomendación es consultar previamente por los platos de temporada y aprovechar la visita para disfrutar de una cocina que sigue teniendo en la sencillez, los ingredientes y la memoria familiar sus principales ingredientes.</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-tres-restaurantes-para-recuperar-los-sabores-de-la-cocina-chilena-tradicional/\" rel=\"nofollow\">Qué hacer en Santiago: tres restaurantes para recuperar los sabores de la cocina chilena tradicional</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p><strong>Los hermanos Camilo y Johnny Ñanco Pérez, de 22 y 25 años, sospechosos de la muerte del estudiante de tercer año de Derecho de la Universidad Católica, Maximiliano Rosas Charme, ya se encuentran en el cuartel de la BIPE Antisecuestros de la PDI</strong>, en Independencia.<br /><br /><strong>El avión institucional que los trasladó desde Temuco a Santiago aterrizó a las 8:40 en la Brigada Aeropolicial de Pudahuel.</strong> Fueron llevados en caravana al cuartel Borgoño. Esperarán su control de detención y eventual formalización durante la tarde.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Pasarán al Séptimo Juzgado de Garantía de Santiao</h2>\n\n\n\n<p>Ambos pasarán al Séptimo Juzgado de Garantía de Santiago junto al tercer detenido en la causa, Rodrigo Alejandro Santibáñez Curihuil (29). Este fue detenido ayer en la tarde en la comuna de Pudahuel. <strong>La formalización estará a cargo de la Fiscalía Supraterritorial.</strong><br /><br />La tarde de este miércoles, el Juzgado de Garantía de Choele Choel, Provincia de Río Negro, declaró legal la detención de los hermanos Ñanco Pérez. Luego fueron trasladados a Neuquén. Y <strong>esta madrugada fueron entregados a la PDI en el Paso Pino Hachado, en la frontera de la Provincia de Río Negro con La Araucanía.</strong></p>\n\n\n\n<h2 class=\"wp-block-heading\">En Pino Hachado fueron recibidos por el jefe de la BIPE</h2>\n\n\n\n<p><strong><br />En Pino Hachado fueron recibidos por el el jefe de la BIPE Antisecuestros, prefecto Hassel Barrientos. Y el jefe de la PDI de La Araucanía, prefecto Héctor Cornejo.<br /></strong><br />El prefecto Barrientos, quien viajó desde Santiago para encabezar la recepción de los detenidos en la frontera, declaró. &#8220;Ya tenemos a estos dos imputados en territorio nacional, fueron intimadas sus órdenes de detención por el delito de robo con homicidio&#8221;.<br /><br />Desde Pino Hachado fueron trasladados a Temuco donde constataron lesiones. Para luego ser trasladados vía aérea a Santiago.<br /><br />Los hermanos Ñanco fueron detenidos en la noche del martes en la ciudad de Choele Choel, Provincia de Río Negro. Esto tras su fuga desde Santiago. Primero, llegaron donde familiares a Puerto Saavedra en La Araucanía. Luego viajaron a Melipeuco. Cruzaron a Argentina por el paso no habilitado de Icalma. Pretendían llegar a Buenos Aires.</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img alt=\"\" class=\"wp-image-422963\" height=\"600\" src=\"https://www.lanacion.cl/wp-content/uploads/2026/12/FOTO-HERMANO-DOS.jpg\" width=\"900\" /></figure>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/muerte-de-estudiante-de-la-uc-hermanos-nanco-son-trasladados-a-santiago/\">Muerte de estudiante de la UC: Hermanos Ñanco son trasladados a Santiago</a></blockquote>\n</div></figure>\n\n\n\n<p></p>\n<p>The post <a href=\"https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/\" rel=\"nofollow\">Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=422794",
-      "link": "https://www.lanacion.cl/que-hacer-en-santiago-tres-restaurantes-para-recuperar-los-sabores-de-la-cocina-chilena-tradicional/",
+      "id": "https://www.lanacion.cl/?p=422959",
+      "link": "https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/que-hacer-en-santiago-tres-restaurantes-para-recuperar-los-sabores-de-la-cocina-chilena-tradicional/"
+          "href": "https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/"
         }
       ],
-      "published": "Mon, 07 Dec 2026 21:20:52 +0000",
+      "published": "Thu, 10 Dec 2026 13:11:52 +0000",
       "published_parsed": [
         2026,
         12,
-        7,
-        21,
-        20,
+        10,
+        13,
+        11,
         52,
-        0,
-        341,
+        3,
+        344,
         0
       ],
-      "summary": "<p>Pastel de choclo, porotos granados, charquicán, cazuela y humitas forman parte de ese recetario que conecta la gastronomía chilena con los almuerzos familiares y las preparaciones caseras. En Santiago existen restaurantes y picadas donde todavía es posible reencontrarse con estos sabores. La cocina chilena tradicional tiene algo de memoria compartida. Está en una cazuela servida [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-tres-restaurantes-para-recuperar-los-sabores-de-la-cocina-chilena-tradicional/\" rel=\"nofollow\">Qué hacer en Santiago: tres restaurantes para recuperar los sabores de la cocina chilena tradicional</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Los hermanos Camilo y Johnny Ñanco Pérez, de 22 y 25 años, sospechosos de la muerte del estudiante de tercer año de Derecho de la Universidad Católica, Maximiliano Rosas Charme, ya se encuentran en el cuartel de la BIPE Antisecuestros de la PDI, en Independencia. El avión institucional que los trasladó desde Temuco a Santiago [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/\" rel=\"nofollow\">Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Pastel de choclo, porotos granados, charquicán, cazuela y humitas forman parte de ese recetario que conecta la gastronomía chilena con los almuerzos familiares y las preparaciones caseras. En Santiago existen restaurantes y picadas donde todavía es posible reencontrarse con estos sabores. La cocina chilena tradicional tiene algo de memoria compartida. Está en una cazuela servida [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-tres-restaurantes-para-recuperar-los-sabores-de-la-cocina-chilena-tradicional/\" rel=\"nofollow\">Qué hacer en Santiago: tres restaurantes para recuperar los sabores de la cocina chilena tradicional</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Los hermanos Camilo y Johnny Ñanco Pérez, de 22 y 25 años, sospechosos de la muerte del estudiante de tercer año de Derecho de la Universidad Católica, Maximiliano Rosas Charme, ya se encuentran en el cuartel de la BIPE Antisecuestros de la PDI, en Independencia. El avión institucional que los trasladó desde Temuco a Santiago [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/\" rel=\"nofollow\">Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
-          "term": "Actualidad",
+          "term": "Nacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Panoramas",
+          "term": "Portada",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Viajes",
+          "term": "Bipe",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cocina chilena",
+          "term": "estudiante",
           "scheme": null,
           "label": null
         },
         {
-          "term": "comida típica chilena",
+          "term": "hermanos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "gastronomía tradicional",
+          "term": "muerte",
           "scheme": null,
           "label": null
         },
         {
-          "term": "qué hacer en Santiago",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "restaurantes en Santiago",
+          "term": "Ñanco",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Qué hacer en Santiago: tres restaurantes para recuperar los sabores de la cocina chilena tradicional",
+      "title": "Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Qué hacer en Santiago: tres restaurantes para recuperar los sabores de la cocina chilena tradicional"
+        "value": "Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC"
       }
     }
   },
@@ -218,55 +228,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261209",
-      "df_fechapl": "Miércoles 9 de diciembre de 2026",
-      "df_fid": "fid_opinion",
-      "df_foto600": "/noticias/site/artic/20261207/imag/foto_0000000520261207195536/maxih.jpg",
-      "df_horap": "04:03",
-      "df_tagnames": "",
-      "df_ts": "20261207195536",
+      "df_fechap": "20261210",
+      "df_fechapl": "Jueves 10 de diciembre de 2026",
+      "df_fid": "fid_noticia",
+      "df_foto600": "/noticias/site/artic/20261210/imag/foto_0000000220261210093520/20261209T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_.jpg",
+      "df_horap": "10:00",
+      "df_tagnames": "estrecho de ormuz,navieras,NAVIERA,petróleo,guerra,Estados Unidos,Trump,Irán",
+      "df_ts": "20261210093520",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261207/pags/20261207195536.html",
-      "link": "http://www.df.cl/opinion/columnistas/el-derecho-a-ser-dejado-en-paz",
+      "id": "http://www.df.cl/noticias/site/artic/20261210/pags/20261210093520.html",
+      "link": "http://www.df.cl/internacional/ft/eeuu-insta-a-las-navieras-a-asumir-mas-riesgos-para-transportar-petroleo-a",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/opinion/columnistas/el-derecho-a-ser-dejado-en-paz"
+          "href": "http://www.df.cl/internacional/ft/eeuu-insta-a-las-navieras-a-asumir-mas-riesgos-para-transportar-petroleo-a"
         }
       ],
-      "published": "Mon, 07 Dec 2026 23:10:22 GMT",
+      "published": "Thu, 10 Dec 2026 13:16:31 GMT",
       "published_parsed": [
         2026,
         12,
-        7,
-        23,
         10,
-        22,
-        0,
-        341,
+        13,
+        16,
+        31,
+        3,
+        344,
         0
       ],
-      "summary": "MAXIMILIANO SANTA CRUZ SCANTLEBURY socio de Santa Cruz IP y exdirector de Inapi",
+      "summary": "Funcionarios estadounidenses piden a las compañías que transporten mayores volúmenes de crudo a través de la estratégica vía marítima, pese a los ataques de Irán.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "MAXIMILIANO SANTA CRUZ SCANTLEBURY socio de Santa Cruz IP y exdirector de Inapi"
+        "value": "Funcionarios estadounidenses piden a las compañías que transporten mayores volúmenes de crudo a través de la estratégica vía marítima, pese a los ataques de Irán."
       },
       "tags": [
         {
-          "term": "Opinión",
+          "term": "Internacional",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "El derecho a ser dejado en paz",
+      "title": "EEUU insta a las navieras a asumir más riesgos para transportar petróleo a través del estrecho de Ormuz",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "El derecho a ser dejado en paz"
+        "value": "EEUU insta a las navieras a asumir más riesgos para transportar petróleo a través del estrecho de Ormuz"
       }
     }
   },
@@ -306,37 +316,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Oriana Marzoli salió a desmentir los rumores sobre una supuesta agresión a Camila Nash durante las grabaciones de &#8216;Volverías con tu Ex 3</strong>&#8216;, el nuevo reality de Mega que actualmente se registra en Perú.</p>\n<p>La polémica comenzó luego de que el portal Infama asegurara que la venezolana había sido expulsada del programa junto a Facundo González, debido a una serie de conflictos dentro del encierro.</p>\n<p>Según el medio,<strong> Marzoli habría protagonizado una discusión con Camila Nash</strong> que terminó en una supuesta agresión física.</p>\n<p><strong>&#8220;El jueves pasado, en medio de una discusión agredió a Camila Nash.</strong> Le dieron una segunda oportunidad, pero su actitud agresiva no cambió y este fin de semana terminó siendo expulsada junto a Facundo&#8221;, <a href=\"https://www.instagram.com/infama.cl/\" rel=\"noopener\" target=\"_blank\">señalaron desde Infama.</a></p>\n<p>Sin embargo, hasta ahora no existe una confirmación oficial de Mega sobre las circunstancias de la salida de ambos participantes.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/05/06/por-que-los-realitys-grabados-ya-no-logran-conquistar-al-publico-chileno.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/05/06/por-que-los-realitys-grabados-ya-no-logran-conquistar-al-publico-chileno.shtml\">¿Por qué los realitys grabados ya no logran conquistar al público chileno?</a>\n\t\t<span style=\"display: none;\">Miércoles 06 Mayo, 2026 | 16:04</span>\n\t</div>\n</div>\n<h2>Oriana Marzoli negó haber agredido a Camila Nash</h2>\n<p>Tras conocerse las acusaciones, Marzoli respondió en la cuenta de Instagram Pulso Mediático, donde negó haber golpeado a Nash. </p>\n<p><strong>&#8220;¿Pero sois tontos? ¡No sé ni cómo se pega! No a la violencia&#8221;,</strong> escribió la exchica reality, rechazando las versiones difundidas en redes sociales.</p>\n<p>Además, personas de su círculo cercano entregaron una explicación diferente sobre su salida del programa. Según señalaron, la venezolana habría terminado su contrato con Mega y tendría otros compromisos profesionales fuera del encierro.</p>\n<p>De esta manera, su partida no correspondería a una expulsión disciplinaria, como aseguró inicialmente Infama.</p>\n<p>La controversia ocurre en medio de otras salidas que se han conocido durante las grabaciones de &#8216;Volverías con tu Ex 3&#8217;.</p>\n<p>Una de ellas fue la de Lisandra Silva, quien responsabilizó a Marzoli de su expulsión y aseguró que no soportó las faltas de respeto. A esto se suma Bárbara Muriel, quien decidió renunciar al programa.</p>\n<p>Cabe recordar que Mega continúa emitiendo &#8216;Volverías con tu Ex 2&#8217;, mientras que el estreno de la tercera temporada estaría contemplado para el segundo semestre de 2027.</p>\n<p><img alt=\"\" class=\"alignnone size-full wp-image-7046652\" height=\"376\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/captura-de-pantalla-2026-12-09-063915.png\" width=\"615\" /></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml\" rel=\"nofollow\">Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p><strong>Max Araya entregó detalles de su vida sentimental y reveló que actualmente mantiene una relación abierta con su pareja.</strong> El periodista de Chilevisión también reconoció que algunos de sus acercamientos con otras personas frente a las cámaras le provocaron problemas en su relación.</p>\n<p>La confesión ocurrió durante su participación en el &#8216;Carpool&#8217; de &#8216;Fiebre de Canto&#8217;, donde conversó con Jaime Proox y Roberto Rosinelli sobre su vida privada y las dificultades de mantener una relación mientras trabaja en televisión y redes sociales.</p>\n<p>&#8220;Yo soy muy reacio a hablar de mis relaciones porque entiendo el mundo en que me muevo. <strong>Trato de cuidar mucho a mi núcleo cercano, mi familia, mis amigos que son fuera del mundo de las redes sociales, mis parejas&#8221;</strong>, explicó.</p>\n<p>El comunicador también reconoció que, aunque en ocasiones le gustaría compartir fotografías con su pareja, prefiere mantener esos momentos alejados de la exposición pública.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/09/13/max-araya-la-estrella-en-ascenso-del-react-trato-de-ser-real-porque-la-gente-necesita-eso.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/09/13/max-araya-la-estrella-en-ascenso-del-react-trato-de-ser-real-porque-la-gente-necesita-eso.shtml\">Max Araya, la estrella en ascenso del react: \"Trato de ser real porque la gente necesita eso\"</a>\n\t\t<span style=\"display: none;\">Domingo 13 Septiembre, 2026 | 09:01</span>\n\t</div>\n</div>\n<h2>Max Araya reveló cómo sus besos en televisión afectaron su relación</h2>\n<p>Durante la conversación, el periodista recordó los besos que protagonizó con Julio Allendes, bailarín de Faloon Larraguibel en &#8216;Fiebre de Baile&#8217;.</p>\n<p>Al ser consultado sobre las consecuencias que tuvieron estos acercamientos en su vida sentimental, reconoció que<strong> &#8220;obvio que trajo problemas&#8221;.</strong></p>\n<p>Araya explicó que mostrarse como una persona soltera frente a las cámaras generó incomodidad en su pareja, por lo que decidió dejar de participar en ese tipo de situaciones.</p>\n<p>Sin embargo, también contó que actualmente mantienen un acuerdo diferente sobre su relación.</p>\n<p><strong>&#8220;Ahora estamos viviendo una relación abierta&#8221;,</strong> confesó el periodista, aunque aclaró que no está buscando activamente conocer a otras personas.</p>\n<p>&#8220;Tampoco es que vaya con un cartel diciendo &#8216;estoy buscando algo, estoy en una relación abierta\"&#8221;, aclaró.</p>\n<p>De esta manera, el integrante de &#8216;Once Stream&#8217; compartió algunos aspectos de su presente sentimental, pese a que habitualmente prefiere mantener su relación fuera de las redes sociales.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\" rel=\"nofollow\">Max Araya comentó que mantiene una relación abierta con su pareja: &quot;Tampoco es que vaya con un cartel&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7046638",
-      "link": "https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml",
+      "id": "https://www.biobiochile.cl/?p=7048458",
+      "link": "https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml"
+          "href": "https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml"
         }
       ],
-      "published": "Wed, 09 Dec 2026 09:48:28 +0000",
+      "published": "Thu, 10 Dec 2026 13:04:37 +0000",
       "published_parsed": [
         2026,
         12,
-        9,
-        9,
-        48,
-        28,
-        2,
-        343,
+        10,
+        13,
+        4,
+        37,
+        3,
+        344,
         0
       ],
-      "summary": "<p>Oriana Marzoli salió a desmentir los rumores sobre una supuesta agresión a Camila Nash durante las grabaciones de &#8216;Volverías con tu Ex 3&#8216;, el nuevo reality de Mega que actualmente se registra en Perú. La polémica comenzó luego de que el portal Infama asegurara que la venezolana había sido expulsada del programa junto a Facundo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml\" rel=\"nofollow\">Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Max Araya entregó detalles de su vida sentimental y reveló que actualmente mantiene una relación abierta con su pareja. El periodista de Chilevisión también reconoció que algunos de sus acercamientos con otras personas frente a las cámaras le provocaron problemas en su relación. La confesión ocurrió durante su participación en el &#8216;Carpool&#8217; de &#8216;Fiebre de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\" rel=\"nofollow\">Max Araya comentó que mantiene una relación abierta con su pareja: &quot;Tampoco es que vaya con un cartel&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Oriana Marzoli salió a desmentir los rumores sobre una supuesta agresión a Camila Nash durante las grabaciones de &#8216;Volverías con tu Ex 3&#8216;, el nuevo reality de Mega que actualmente se registra en Perú. La polémica comenzó luego de que el portal Infama asegurara que la venezolana había sido expulsada del programa junto a Facundo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/09/oriana-responde-a-rumores-de-expulsion-de-volverias-con-tu-ex-3-y-niega-golpes-a-camila-nash.shtml\" rel=\"nofollow\">Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Max Araya entregó detalles de su vida sentimental y reveló que actualmente mantiene una relación abierta con su pareja. El periodista de Chilevisión también reconoció que algunos de sus acercamientos con otras personas frente a las cámaras le provocaron problemas en su relación. La confesión ocurrió durante su participación en el &#8216;Carpool&#8217; de &#8216;Fiebre de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\" rel=\"nofollow\">Max Araya comentó que mantiene una relación abierta con su pareja: &quot;Tampoco es que vaya con un cartel&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
@@ -345,22 +355,87 @@
           "label": null
         },
         {
-          "term": "Camila Nash",
+          "term": "Carpool Fiebre de Canto",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Oriana Marzoli.",
+          "term": "Chilevisión",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Faloon Larraguibel",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "farándula chilena",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Fiebre de Baile",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "fiebre de canto",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Jaime Proox",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Julio Allendes",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Max Araya",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "once stream",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "pareja de Max Araya",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "relación abierta",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Roberto Rosinelli",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "televisión chilena",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Vida Sentimental",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash",
+      "title": "Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Oriana responde a rumores de expulsión de ’Volverías con tu ex? 3’ y niega golpes a Camila Nash"
+        "value": "Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\""
       }
     }
   }
