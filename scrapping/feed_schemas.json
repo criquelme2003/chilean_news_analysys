@@ -20,72 +20,87 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Leo Mellado",
+      "author": "Marianne Mathieu",
       "author_detail": {
-        "name": "Leo Mellado"
+        "name": "Marianne Mathieu"
       },
       "authors": [
         {
-          "name": "Leo Mellado"
+          "name": "Marianne Mathieu"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1832305",
-      "link": "https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/",
+      "id": "https://www.theclinic.cl/?p=1832890",
+      "link": "https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/"
+          "href": "https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/"
         }
       ],
-      "published": "Thu, 10 Dec 2026 13:01:04 +0000",
+      "published": "Fri, 11 Dec 2026 13:31:37 +0000",
       "published_parsed": [
         2026,
         12,
-        10,
+        11,
         13,
-        1,
+        31,
+        37,
         4,
-        3,
-        344,
+        345,
         0
       ],
-      "summary": "<p>La Cámara de Representantes dio luz verde a la restricción de vehículos y tecnologías conectadas ligadas a China, pero la tramitación en el Senado choca con el reloj legislativo, objeciones internas y el debate sobre cómo tratar participaciones accionarias y alianzas de fabricantes globales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/\">El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>El organismo fiscalizador analizó a los 997 mil beneficiarios del periodo 2016 a 2025 e identificó que los cambios involucraron recursos públicos por al menos $1,01 billones. Entre los casos hay 666 estudiantes cuyos padres registraban ingresos superiores a los $6 millones mensuales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/\">Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La Cámara de Representantes dio luz verde a la restricción de vehículos y tecnologías conectadas ligadas a China, pero la tramitación en el Senado choca con el reloj legislativo, objeciones internas y el debate sobre cómo tratar participaciones accionarias y alianzas de fabricantes globales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/10/camara-eeuu-aprueba-prohibicion-autos-chinos-senado-en-duda/\">El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>El organismo fiscalizador analizó a los 997 mil beneficiarios del periodo 2016 a 2025 e identificó que los cambios involucraron recursos públicos por al menos $1,01 billones. Entre los casos hay 666 estudiantes cuyos padres registraban ingresos superiores a los $6 millones mensuales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/\">Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "AUTO TEST",
+          "term": "Ciudad",
           "scheme": null,
           "label": null
         },
         {
-          "term": "autos chinos",
+          "term": "contraloría general de la república",
           "scheme": null,
           "label": null
         },
         {
-          "term": "EEUU",
+          "term": "FUAS",
           "scheme": null,
           "label": null
         },
         {
-          "term": "industria automotriz",
+          "term": "Gratuidad",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Ministerio de Desarrollo Social y Familia",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "ministerio de educación",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Registro Social de Hogares",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión",
+      "title": "Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "El pulso por los autos chinos en Washington: la Cámara aprueba el veto y el Senado entra en zona de tensión"
+        "value": "Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad"
       }
     }
   },
@@ -111,13 +126,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Patricia Schüller Gamboa",
+      "author": "Leonardo Medina",
       "author_detail": {
-        "name": "Patricia Schüller Gamboa"
+        "name": "Leonardo Medina"
       },
       "authors": [
         {
-          "name": "Patricia Schüller Gamboa"
+          "name": "Leonardo Medina"
         }
       ],
       "content": [
@@ -125,81 +140,76 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Los hermanos Camilo y Johnny Ñanco Pérez, de 22 y 25 años, sospechosos de la muerte del estudiante de tercer año de Derecho de la Universidad Católica, Maximiliano Rosas Charme, ya se encuentran en el cuartel de la BIPE Antisecuestros de la PDI</strong>, en Independencia.<br /><br /><strong>El avión institucional que los trasladó desde Temuco a Santiago aterrizó a las 8:40 en la Brigada Aeropolicial de Pudahuel.</strong> Fueron llevados en caravana al cuartel Borgoño. Esperarán su control de detención y eventual formalización durante la tarde.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Pasarán al Séptimo Juzgado de Garantía de Santiao</h2>\n\n\n\n<p>Ambos pasarán al Séptimo Juzgado de Garantía de Santiago junto al tercer detenido en la causa, Rodrigo Alejandro Santibáñez Curihuil (29). Este fue detenido ayer en la tarde en la comuna de Pudahuel. <strong>La formalización estará a cargo de la Fiscalía Supraterritorial.</strong><br /><br />La tarde de este miércoles, el Juzgado de Garantía de Choele Choel, Provincia de Río Negro, declaró legal la detención de los hermanos Ñanco Pérez. Luego fueron trasladados a Neuquén. Y <strong>esta madrugada fueron entregados a la PDI en el Paso Pino Hachado, en la frontera de la Provincia de Río Negro con La Araucanía.</strong></p>\n\n\n\n<h2 class=\"wp-block-heading\">En Pino Hachado fueron recibidos por el jefe de la BIPE</h2>\n\n\n\n<p><strong><br />En Pino Hachado fueron recibidos por el el jefe de la BIPE Antisecuestros, prefecto Hassel Barrientos. Y el jefe de la PDI de La Araucanía, prefecto Héctor Cornejo.<br /></strong><br />El prefecto Barrientos, quien viajó desde Santiago para encabezar la recepción de los detenidos en la frontera, declaró. &#8220;Ya tenemos a estos dos imputados en territorio nacional, fueron intimadas sus órdenes de detención por el delito de robo con homicidio&#8221;.<br /><br />Desde Pino Hachado fueron trasladados a Temuco donde constataron lesiones. Para luego ser trasladados vía aérea a Santiago.<br /><br />Los hermanos Ñanco fueron detenidos en la noche del martes en la ciudad de Choele Choel, Provincia de Río Negro. Esto tras su fuga desde Santiago. Primero, llegaron donde familiares a Puerto Saavedra en La Araucanía. Luego viajaron a Melipeuco. Cruzaron a Argentina por el paso no habilitado de Icalma. Pretendían llegar a Buenos Aires.</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img alt=\"\" class=\"wp-image-422963\" height=\"600\" src=\"https://www.lanacion.cl/wp-content/uploads/2026/12/FOTO-HERMANO-DOS.jpg\" width=\"900\" /></figure>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/muerte-de-estudiante-de-la-uc-hermanos-nanco-son-trasladados-a-santiago/\">Muerte de estudiante de la UC: Hermanos Ñanco son trasladados a Santiago</a></blockquote>\n</div></figure>\n\n\n\n<p></p>\n<p>The post <a href=\"https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/\" rel=\"nofollow\">Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>Con las temporadas ya finalizando, diferentes clubes a nivel internacional <strong>están planificando el 2027</strong>. Uno de estos elencos es <strong>Boca Juniors</strong> en Argentina, <strong>equipo donde militan los chilenos Carlos Palacios y Williams Alarcón</strong>.&nbsp;</p>\n\n\n\n<p>Para seguir leyendo esta nota <a href=\"https://www.triunfo.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon\"><strong>haz clic aquí, en el sitio web de Triunfo</strong></a>.</p>\n<p>The post <a href=\"https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/\" rel=\"nofollow\">En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=422959",
-      "link": "https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/",
+      "id": "https://www.lanacion.cl/?p=423077",
+      "link": "https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/"
+          "href": "https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/"
         }
       ],
-      "published": "Thu, 10 Dec 2026 13:11:52 +0000",
+      "published": "Fri, 11 Dec 2026 13:39:30 +0000",
       "published_parsed": [
         2026,
         12,
-        10,
-        13,
         11,
-        52,
-        3,
-        344,
+        13,
+        39,
+        30,
+        4,
+        345,
         0
       ],
-      "summary": "<p>Los hermanos Camilo y Johnny Ñanco Pérez, de 22 y 25 años, sospechosos de la muerte del estudiante de tercer año de Derecho de la Universidad Católica, Maximiliano Rosas Charme, ya se encuentran en el cuartel de la BIPE Antisecuestros de la PDI, en Independencia. El avión institucional que los trasladó desde Temuco a Santiago [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/\" rel=\"nofollow\">Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Con las temporadas ya finalizando, diferentes clubes a nivel internacional están planificando el 2027. Uno de estos elencos es Boca Juniors en Argentina, equipo donde militan los chilenos Carlos Palacios y Williams Alarcón.&#160; Para seguir leyendo esta nota haz clic aquí, en el sitio web de Triunfo.</p>\n<p>The post <a href=\"https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/\" rel=\"nofollow\">En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Los hermanos Camilo y Johnny Ñanco Pérez, de 22 y 25 años, sospechosos de la muerte del estudiante de tercer año de Derecho de la Universidad Católica, Maximiliano Rosas Charme, ya se encuentran en el cuartel de la BIPE Antisecuestros de la PDI, en Independencia. El avión institucional que los trasladó desde Temuco a Santiago [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/hermanos-nanco-llegan-a-la-bipe-de-la-pdi-pasaran-al-tribunal-esta-tarde-con-el-tercer-sospechoso-de-la-muerte-del-estudiante-de-la-uc/\" rel=\"nofollow\">Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Con las temporadas ya finalizando, diferentes clubes a nivel internacional están planificando el 2027. Uno de estos elencos es Boca Juniors en Argentina, equipo donde militan los chilenos Carlos Palacios y Williams Alarcón.&#160; Para seguir leyendo esta nota haz clic aquí, en el sitio web de Triunfo.</p>\n<p>The post <a href=\"https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/\" rel=\"nofollow\">En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
-          "term": "Nacional",
+          "term": "Actualidad",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Portada",
+          "term": "Triunfo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Bipe",
+          "term": "Argentina",
           "scheme": null,
           "label": null
         },
         {
-          "term": "estudiante",
+          "term": "boca juniors",
           "scheme": null,
           "label": null
         },
         {
-          "term": "hermanos",
+          "term": "carlos palacios",
           "scheme": null,
           "label": null
         },
         {
-          "term": "muerte",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Ñanco",
+          "term": "Williams Alarcón",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC",
+      "title": "En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Hermanos Ñanco llegan a la BIPE de la PDI: Pasarán al tribunal esta tarde con el tercer sospechoso de la muerte del estudiante de la UC"
+        "value": "En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón"
       }
     }
   },
@@ -228,55 +238,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261210",
-      "df_fechapl": "Jueves 10 de diciembre de 2026",
+      "df_fechap": "20261211",
+      "df_fechapl": "Viernes 11 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261210/imag/foto_0000000220261210093520/20261209T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_.jpg",
-      "df_horap": "10:00",
-      "df_tagnames": "estrecho de ormuz,navieras,NAVIERA,petróleo,guerra,Estados Unidos,Trump,Irán",
-      "df_ts": "20261210093520",
+      "df_foto600": "/noticias/site/artic/20261211/imag/foto_0000000120261211105024/foto_0000000120220922194540.jpg",
+      "df_horap": "10:46",
+      "df_tagnames": "inversiones,Reserva Federal,inflación,Acciones",
+      "df_ts": "20261211105024",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261210/pags/20261210093520.html",
-      "link": "http://www.df.cl/internacional/ft/eeuu-insta-a-las-navieras-a-asumir-mas-riesgos-para-transportar-petroleo-a",
+      "id": "http://www.df.cl/noticias/site/artic/20261211/pags/20261211105024.html",
+      "link": "http://www.df.cl/senal-df/cuatro-datos-clave-para-invertir-en-la-semana-19",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/internacional/ft/eeuu-insta-a-las-navieras-a-asumir-mas-riesgos-para-transportar-petroleo-a"
+          "href": "http://www.df.cl/senal-df/cuatro-datos-clave-para-invertir-en-la-semana-19"
         }
       ],
-      "published": "Thu, 10 Dec 2026 13:16:31 GMT",
+      "published": "Fri, 11 Dec 2026 13:51:25 GMT",
       "published_parsed": [
         2026,
         12,
-        10,
+        11,
         13,
-        16,
-        31,
-        3,
-        344,
+        51,
+        25,
+        4,
+        345,
         0
       ],
-      "summary": "Funcionarios estadounidenses piden a las compañías que transporten mayores volúmenes de crudo a través de la estratégica vía marítima, pese a los ataques de Irán.",
+      "summary": "Información proporcionada por Alejo Czerwonko, CIO para Mercados Emergentes en UBS GWM",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "Funcionarios estadounidenses piden a las compañías que transporten mayores volúmenes de crudo a través de la estratégica vía marítima, pese a los ataques de Irán."
+        "value": "Información proporcionada por Alejo Czerwonko, CIO para Mercados Emergentes en UBS GWM"
       },
       "tags": [
         {
-          "term": "Internacional",
+          "term": "Señal DF",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "EEUU insta a las navieras a asumir más riesgos para transportar petróleo a través del estrecho de Ormuz",
+      "title": "Cuatro datos clave para invertir en la semana",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "EEUU insta a las navieras a asumir más riesgos para transportar petróleo a través del estrecho de Ormuz"
+        "value": "Cuatro datos clave para invertir en la semana"
       }
     }
   },
@@ -302,13 +312,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Diego Vera",
+      "author": "Denisse Charpentier",
       "author_detail": {
-        "name": "Diego Vera"
+        "name": "Denisse Charpentier"
       },
       "authors": [
         {
-          "name": "Diego Vera"
+          "name": "Denisse Charpentier"
         }
       ],
       "content": [
@@ -316,126 +326,86 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Max Araya entregó detalles de su vida sentimental y reveló que actualmente mantiene una relación abierta con su pareja.</strong> El periodista de Chilevisión también reconoció que algunos de sus acercamientos con otras personas frente a las cámaras le provocaron problemas en su relación.</p>\n<p>La confesión ocurrió durante su participación en el &#8216;Carpool&#8217; de &#8216;Fiebre de Canto&#8217;, donde conversó con Jaime Proox y Roberto Rosinelli sobre su vida privada y las dificultades de mantener una relación mientras trabaja en televisión y redes sociales.</p>\n<p>&#8220;Yo soy muy reacio a hablar de mis relaciones porque entiendo el mundo en que me muevo. <strong>Trato de cuidar mucho a mi núcleo cercano, mi familia, mis amigos que son fuera del mundo de las redes sociales, mis parejas&#8221;</strong>, explicó.</p>\n<p>El comunicador también reconoció que, aunque en ocasiones le gustaría compartir fotografías con su pareja, prefiere mantener esos momentos alejados de la exposición pública.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/09/13/max-araya-la-estrella-en-ascenso-del-react-trato-de-ser-real-porque-la-gente-necesita-eso.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/09/13/max-araya-la-estrella-en-ascenso-del-react-trato-de-ser-real-porque-la-gente-necesita-eso.shtml\">Max Araya, la estrella en ascenso del react: \"Trato de ser real porque la gente necesita eso\"</a>\n\t\t<span style=\"display: none;\">Domingo 13 Septiembre, 2026 | 09:01</span>\n\t</div>\n</div>\n<h2>Max Araya reveló cómo sus besos en televisión afectaron su relación</h2>\n<p>Durante la conversación, el periodista recordó los besos que protagonizó con Julio Allendes, bailarín de Faloon Larraguibel en &#8216;Fiebre de Baile&#8217;.</p>\n<p>Al ser consultado sobre las consecuencias que tuvieron estos acercamientos en su vida sentimental, reconoció que<strong> &#8220;obvio que trajo problemas&#8221;.</strong></p>\n<p>Araya explicó que mostrarse como una persona soltera frente a las cámaras generó incomodidad en su pareja, por lo que decidió dejar de participar en ese tipo de situaciones.</p>\n<p>Sin embargo, también contó que actualmente mantienen un acuerdo diferente sobre su relación.</p>\n<p><strong>&#8220;Ahora estamos viviendo una relación abierta&#8221;,</strong> confesó el periodista, aunque aclaró que no está buscando activamente conocer a otras personas.</p>\n<p>&#8220;Tampoco es que vaya con un cartel diciendo &#8216;estoy buscando algo, estoy en una relación abierta\"&#8221;, aclaró.</p>\n<p>De esta manera, el integrante de &#8216;Once Stream&#8217; compartió algunos aspectos de su presente sentimental, pese a que habitualmente prefiere mantener su relación fuera de las redes sociales.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\" rel=\"nofollow\">Max Araya comentó que mantiene una relación abierta con su pareja: &quot;Tampoco es que vaya con un cartel&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>Los nazis son enemigos recurrentes en los videojuegos, pero algunos títulos ofrecen una mirada más profunda sobre el nazismo y la responsabilidad de la sociedad en los crímenes del régimen.</p>\n<p><strong>Nekome: Nazi Hunter</strong> (&quot;Nekome: cazador de nazis&quot;) no es un videojuego para los débiles de corazón. La sangre salpica, el protagonista degüella a nazis con un cuchillo, les golpea la cabeza con ceniceros y, al ritmo de una música frenética, los golpea como un poseído. La colorida estética de cómic no atenúa la brutalidad que este delirio, inspirado en el cine grindhouse, celebra sin contemplaciones.</p>\n<p>Quienes disfruten de la película <strong>&quot;Bastardos sin gloria&quot;</strong>, de <strong>Quentin Tarantino</strong>, y de la acción trepidante encontrarán atractivo este videojuego, cuyo lanzamiento está previsto para principios de 2027. La Segunda Guerra Mundial sirve de escenario para una historia de venganza. Vano, un joven romaní, presencia el asesinato de su familia a manos de las &quot;Hienas de Hitler&quot;, los nazis más despiadados del régimen. A partir de entonces, persigue al grupo y mata a todo nazi que se interpone en su camino.</p>\n<p><span class=\"destacador\">&quot;Es simplemente un videojuego entretenido que consiste en matar nazis&quot;,</span> explica a DW <strong>Kay Willis</strong>, productora sénior. El equipo trabaja con asesores para garantizar que la representación del joven romaní sea respetuosa. Por lo demás, el videojuego es completamente ficticio.</p>\n<p>Los nazis como asesinos sin escrúpulos: esta representación es popular en los videojuegos, pero resulta insuficiente desde una perspectiva histórica. El régimen nazi no se sostuvo únicamente gracias a algunos perpetradores especialmente brutales, sino también a millones de seguidores y simpatizantes. Al concentrar la responsabilidad en un pequeño grupo de nazis excepcionalmente crueles, <strong>&quot;Nekome: cazador de nazis&quot;</strong> deja de lado, en gran medida, esta dimensión social.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/cocreador-del-mejor-juego-multijugador-del-ano-llama-a-boicotear-a-xbox-y-denuncia-genocidio-en-gaza.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/cocreador-del-mejor-juego-multijugador-del-ano-llama-a-boicotear-a-xbox-y-denuncia-genocidio-en-gaza.shtml\">Cocreador del mejor juego multijugador del año llama a boicotear a Xbox y denuncia genocidio en Gaza</a>\n\t\t<span style=\"display: none;\">Viernes 11 Diciembre, 2026 | 09:38</span>\n\t</div>\n</div>\n<h2>La Segunda Guerra Mundial desde la mirada de una niña judía</h2>\n<p><strong>Yaar Harell</strong> busca ofrecer una visión mucho más amplia y profunda de la época del nazismo. Su historia familiar está estrechamente vinculada al Holocausto. Nacido en Israel y criado en Alemania, este joven de 32 años trabaja desde hace varios años como director del videojuego <strong>Als Gott schlief</strong> (&quot;Cuando Dios dormía&quot;). Las vivencias de su abuela, que sobrevivió a un campo de concentración cuando era niña, constituyen la base del videojuego, según cuenta a DW.</p>\n<p>&quot;Es un proyecto muy personal, porque para mí es sumamente importante seguir contando esta historia. Especialmente en los tiempos que corren&quot;. Los últimos testigos de aquella época están muriendo, mientras que movimientos de derecha y miembros del partido Alternativa para Alemania (AfD), clasificado en parte como de extrema derecha, relativizan el Holocausto.</p>\n<p>&quot;Cuando Dios dormía&quot; comienza un día antes del estallido de la Segunda Guerra Mundial y termina entre 1945 y 1946. Los jugadores asumen el papel de una niña judía y viven una historia interactiva basada en hechos reales. &quot;Al principio puedes correr libremente&quot;, explica Yaar Harell. &quot;<span class=\"destacador\">Eres una niña, vas saltando de un lado a otro. Llega un momento en que eso simplemente deja de ser posible. Sobre todo cuando comienzan los asesinatos. Todo se vuelve cada vez peor y más peligroso para los judíos&quot;.</span></p>\n<h2>Cambio de perspectiva: los jugadores se convierten en perpetradores</h2>\n<p>Yaar Harell quiere transmitir el conocimiento sobre el Holocausto a una nueva generación. Por eso, &quot;Cuando Dios dormía&quot; <span class=\"destacador\">se atreve a cambiar de perspectiva para que los jugadores puedan experimentar la persecución de los judíos también desde el punto de vista de los perpetradores.</span></p>\n<p>Al igual que en la película &quot;Zona de interés&quot;, en la que los crímenes de lesa humanidad y la idílica vida familiar se entrelazan de manera inseparable, los jugadores de &quot;Cuando Dios dormía&quot; asumen el papel de un padre de familia que actúa como un &quot;criminal de escritorio&quot;. No mata personalmente a ningún judío, pero con su firma pasa a formar parte del régimen criminal nazi.</p>\n<h2>La historia familiar sigue dejando huellas en el presente</h2>\n<p>El desarrollador judío de videojuegos Yaar Harell entró en contacto con la historia del Holocausto desde muy pequeño. &quot;Mi abuelo tenía ese número tatuado de los campos de concentración. Le pregunté: ¿de dónde viene? Tenía seis o siete años cuando empecé a hacer preguntas&quot;. Tras la muerte de su abuelo, habló con su abuela, leyó mucho e investigó en archivos. &quot;No soy solo el presente, también soy el pasado de mis antepasados&quot;.</p>\n<p>En cambio, en muchas familias alemanas se hablaba poco o nada de la época del nacionalsocialismo, pese a que millones de alemanes habían vitoreado a Hitler. Al finalizar la guerra, en 1945, alrededor de 8,5 millones de alemanes estaban afiliados al NSDAP, el partido nazi.</p>\n<h2>El silencio sobre el nazismo en las familias alemanas</h2>\n<p>Después de la guerra, a los alemanes les faltaba de todo: alimentos, ropa y vivienda. No cabía pensar en una revisión crítica del pasado, ni tampoco se deseaba. En su lugar, el país se reconstruyó y ya en la década de 1950 experimentó su &quot;milagro económico&quot;. La implicación de las familias en el régimen nazi siguió siendo un tema tabú.</p>\n<p>El silencio en las familias alemanas es el tema del videojuego &quot;Meine Oma (88)&quot; (&quot;Mi abuela, de 88 años&quot;). &quot;Es un videojuego que aborda cuestiones sociales que siguen siendo relevantes en la actualidad&quot;, explica a DW su director, Alexander Zenker. &quot;No se trata solo de ofrecer un panorama histórico, sino de preguntarnos hasta qué punto seguimos estando marcados hoy por la ideología nazi, pero también por el silencio en las familias&quot;.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\" rel=\"nofollow\">De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7048458",
-      "link": "https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml",
+      "id": "https://www.biobiochile.cl/?p=7050166",
+      "link": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml"
+          "href": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml"
         }
       ],
-      "published": "Thu, 10 Dec 2026 13:04:37 +0000",
+      "published": "Fri, 11 Dec 2026 13:53:14 +0000",
       "published_parsed": [
         2026,
         12,
-        10,
+        11,
         13,
+        53,
+        14,
         4,
-        37,
-        3,
-        344,
+        345,
         0
       ],
-      "summary": "<p>Max Araya entregó detalles de su vida sentimental y reveló que actualmente mantiene una relación abierta con su pareja. El periodista de Chilevisión también reconoció que algunos de sus acercamientos con otras personas frente a las cámaras le provocaron problemas en su relación. La confesión ocurrió durante su participación en el &#8216;Carpool&#8217; de &#8216;Fiebre de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\" rel=\"nofollow\">Max Araya comentó que mantiene una relación abierta con su pareja: &quot;Tampoco es que vaya con un cartel&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Los nazis son enemigos recurrentes en los videojuegos, pero algunos títulos ofrecen una mirada más profunda sobre el nazismo y la responsabilidad de la sociedad en los crímenes del régimen. Nekome: Nazi Hunter (\"Nekome: cazador de nazis\") no es un videojuego para los débiles de corazón. La sangre salpica, el protagonista degüella a nazis con &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\" rel=\"nofollow\">De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Max Araya entregó detalles de su vida sentimental y reveló que actualmente mantiene una relación abierta con su pareja. El periodista de Chilevisión también reconoció que algunos de sus acercamientos con otras personas frente a las cámaras le provocaron problemas en su relación. La confesión ocurrió durante su participación en el &#8216;Carpool&#8217; de &#8216;Fiebre de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/dopamina/2026/12/10/max-araya-comento-que-mantiene-una-relacion-abierta-con-su-pareja-tampoco-es-que-vaya-con-un-cartel.shtml\" rel=\"nofollow\">Max Araya comentó que mantiene una relación abierta con su pareja: &quot;Tampoco es que vaya con un cartel&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Los nazis son enemigos recurrentes en los videojuegos, pero algunos títulos ofrecen una mirada más profunda sobre el nazismo y la responsabilidad de la sociedad en los crímenes del régimen. Nekome: Nazi Hunter (\"Nekome: cazador de nazis\") no es un videojuego para los débiles de corazón. La sangre salpica, el protagonista degüella a nazis con &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\" rel=\"nofollow\">De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Dopamina",
+          "term": "Videojuegos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Carpool Fiebre de Canto",
+          "term": "Alemania",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Chilevisión",
+          "term": "Als Gott schlief",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Faloon Larraguibel",
+          "term": "Holocausto",
           "scheme": null,
           "label": null
         },
         {
-          "term": "farándula chilena",
+          "term": "Nazismo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fiebre de Baile",
+          "term": "Nekome: Nazi Hunter",
           "scheme": null,
           "label": null
         },
         {
-          "term": "fiebre de canto",
+          "term": "Segunda Guerra Mundial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Jaime Proox",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Julio Allendes",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Max Araya",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "once stream",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "pareja de Max Araya",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "relación abierta",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Roberto Rosinelli",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "televisión chilena",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Vida Sentimental",
+          "term": "videojuegos",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\"",
+      "title": "De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Max Araya comentó que mantiene una relación abierta con su pareja: \"Tampoco es que vaya con un cartel\""
+        "value": "De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo"
       }
     }
   }
