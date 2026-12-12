@@ -20,43 +20,43 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Marianne Mathieu",
+      "author": "The Clinic",
       "author_detail": {
-        "name": "Marianne Mathieu"
+        "name": "The Clinic"
       },
       "authors": [
         {
-          "name": "Marianne Mathieu"
+          "name": "The Clinic"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1832890",
-      "link": "https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/",
+      "id": "https://www.theclinic.cl/?p=1833582",
+      "link": "https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/"
+          "href": "https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/"
         }
       ],
-      "published": "Fri, 11 Dec 2026 13:31:37 +0000",
+      "published": "Sat, 12 Dec 2026 13:22:21 +0000",
       "published_parsed": [
         2026,
         12,
-        11,
+        12,
         13,
-        31,
-        37,
-        4,
-        345,
+        22,
+        21,
+        5,
+        346,
         0
       ],
-      "summary": "<p>El organismo fiscalizador analizó a los 997 mil beneficiarios del periodo 2016 a 2025 e identificó que los cambios involucraron recursos públicos por al menos $1,01 billones. Entre los casos hay 666 estudiantes cuyos padres registraban ingresos superiores a los $6 millones mensuales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/\">Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Un sistema frontal que empezó durante la jornada del viernes traerá precipitaciones, viento y probables tormentas eléctricas a la zona central del país. Revisa aquí a qué hora empiezan las lluvias en Santiago.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/\">Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El organismo fiscalizador analizó a los 997 mil beneficiarios del periodo 2016 a 2025 e identificó que los cambios involucraron recursos públicos por al menos $1,01 billones. Entre los casos hay 666 estudiantes cuyos padres registraban ingresos superiores a los $6 millones mensuales.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/11/contraloria-detecta-que-mas-de-109-mil-estudiantes-cambiaron-su-evaluacion-socioeconomica-para-obtener-gratuidad/\">Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Un sistema frontal que empezó durante la jornada del viernes traerá precipitaciones, viento y probables tormentas eléctricas a la zona central del país. Revisa aquí a qué hora empiezan las lluvias en Santiago.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/\">Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
@@ -65,42 +65,37 @@
           "label": null
         },
         {
-          "term": "contraloría general de la república",
+          "term": "Dirección Meteorológica de Chile",
           "scheme": null,
           "label": null
         },
         {
-          "term": "FUAS",
+          "term": "Pudahuel",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gratuidad",
+          "term": "Quinta Normal",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ministerio de Desarrollo Social y Familia",
+          "term": "Región Metropolitana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "ministerio de educación",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Registro Social de Hogares",
+          "term": "Santiago",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad",
+      "title": "Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Contraloría detecta que más de 109 mil estudiantes cambiaron su evaluación socioeconómica para obtener gratuidad"
+        "value": "Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital"
       }
     }
   },
@@ -126,13 +121,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Leonardo Medina",
+      "author": "Natalia Hess",
       "author_detail": {
-        "name": "Leonardo Medina"
+        "name": "Natalia Hess"
       },
       "authors": [
         {
-          "name": "Leonardo Medina"
+          "name": "Natalia Hess"
         }
       ],
       "content": [
@@ -140,37 +135,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Con las temporadas ya finalizando, diferentes clubes a nivel internacional <strong>están planificando el 2027</strong>. Uno de estos elencos es <strong>Boca Juniors</strong> en Argentina, <strong>equipo donde militan los chilenos Carlos Palacios y Williams Alarcón</strong>.&nbsp;</p>\n\n\n\n<p>Para seguir leyendo esta nota <a href=\"https://www.triunfo.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon\"><strong>haz clic aquí, en el sitio web de Triunfo</strong></a>.</p>\n<p>The post <a href=\"https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/\" rel=\"nofollow\">En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>Concepción cuenta con distintos espacios dedicados a los amantes de la lectura, desde librerías independientes con catálogos de editoriales nacionales e internacionales hasta tiendas con alternativas para quienes buscan libros a precios más convenientes.</p>\n\n\n\n<p>Si buscas <strong><a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Concepción,</a></strong> en estas librerías puedes descubrir nuevos autores, encontrar títulos de distintos géneros o comprar varios libros de tu gusto.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Concepción:</a> librerías con una amplia variedad de títulos y géneros</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Página 128</strong></h3>\n\n\n\n<p><strong>Dirección: Paicaví 128, Concepción, BioBío.</strong></p>\n\n\n\n<p>Si buscas <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\"><strong>qué hacer en Concepción</strong>,</a> Página 128 es una librería independiente, que entre su catálogo reúne distintas categorías, entre ellas novelas, literatura chilena, fantasía, ciencia ficción, poesía, cómics, libros infantiles y juveniles, además de publicaciones de historia, arte y ciencias sociales. También cuenta con títulos de editoriales nacionales e internacionales.</p>\n\n\n\n<p>Además de su tienda física, dispone de una plataforma de venta en línea donde puedes revisar los libros disponibles, comprar y elegir entre retiro en tienda o despacho a domicilio.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/DL7qclIOs5N/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/DL7qclIOs5N/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Página 128 (@pagina128conce)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Librería Jerplaz</strong></h3>\n\n\n\n<p><strong>Dirección: Diag. Pedro Aguirre Cerda 1057, Concepción, BioBío.</strong></p>\n\n\n\n<p>Con una amplia variedad de títulos y material educativo, la Librería Jerplaz es una alternativa para quienes buscan nuevos libros y quieren explorar distintos géneros literarios. Su catálogo incluye literatura chilena y contemporánea, novelas juveniles, fantasía, manga, clásicos, biografías, autoayuda y libros infantiles. También cuenta con secciones dedicadas a historia, actualidad, ciencias sociales y textos especializados.</p>\n\n\n\n<p>Además, dispone de una tienda online donde es posible revisar sus novedades, ofertas y títulos disponibles.&nbsp;</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DAuDO1Hug04/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DAuDO1Hug04/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Fabian Rivas (@fabrivas)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Concepción:</a> descubre librerías independientes y alternativas para lectores</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>El Lugar Aquel</strong></h3>\n\n\n\n<p><strong>Dirección: Bernardo O&#8217;Higgins 882, Loc 5, Concepción, BioBío.</strong></p>\n\n\n\n<p>El Lugar Aquel es una librería independiente que destaca por su variedad de títulos. Su catálogo reúne novelas románticas, fantasía, ciencia ficción, literatura infantil, clásicos universales, novela gráfica, poesía, terror y narrativa latinoamericana, entre otros géneros.</p>\n\n\n\n<p>Asimismo, la librería comercializa artículos relacionados con el mundo literario, como tazones, bolsas de género, poleras y marcapáginas. A esto se suman actividades culturales, entre ellas encuentros con escritores y jornadas para conversar sobre literatura.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/C9qK37kvp6e/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/C9qK37kvp6e/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por El Lugar Aquel (@ellugaraquel_libros)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Librería Bookfail</strong></h3>\n\n\n\n<p><strong>Dirección: Castellón 366, Concepción, BioBío.</strong></p>\n\n\n\n<p>En sus estanterías es posible encontrar novelas, literatura chilena e internacional, fantasía, ciencia ficción, sagas, clásicos, libros infantiles, desarrollo personal e historia, entre otras categorías.&nbsp;</p>\n\n\n\n<p>Además, cuenta con una tienda online donde se puede revisar el catálogo, consultar los títulos disponibles y comprar con despacho a distintas regiones del país. También ofrece la opción de retiro presencial en su sucursal penquista.</p>\n\n\n\n<p>Si buscas<strong> <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Concepción</a></strong>, Bookfail es una alternativa para encontrar títulos a precios más convenientes. Asimismo, durante diciembre mantiene una promoción, por compras superiores a $20.000 en el outlet, los clientes pueden llevarse un libro de regalo.&nbsp;</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/DgyV2eZxg9P/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/DgyV2eZxg9P/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por BookFail (@bookfail.chile)</a></p></div></blockquote>\n\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/\" rel=\"nofollow\">Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=423077",
-      "link": "https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/",
+      "id": "https://www.lanacion.cl/?p=423172",
+      "link": "https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/"
+          "href": "https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/"
         }
       ],
-      "published": "Fri, 11 Dec 2026 13:39:30 +0000",
+      "published": "Fri, 11 Dec 2026 21:17:09 +0000",
       "published_parsed": [
         2026,
         12,
         11,
-        13,
-        39,
-        30,
+        21,
+        17,
+        9,
         4,
         345,
         0
       ],
-      "summary": "<p>Con las temporadas ya finalizando, diferentes clubes a nivel internacional están planificando el 2027. Uno de estos elencos es Boca Juniors en Argentina, equipo donde militan los chilenos Carlos Palacios y Williams Alarcón.&#160; Para seguir leyendo esta nota haz clic aquí, en el sitio web de Triunfo.</p>\n<p>The post <a href=\"https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/\" rel=\"nofollow\">En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Concepción cuenta con distintos espacios dedicados a los amantes de la lectura, desde librerías independientes con catálogos de editoriales nacionales e internacionales hasta tiendas con alternativas para quienes buscan libros a precios más convenientes. Si buscas qué hacer en Concepción, en estas librerías puedes descubrir nuevos autores, encontrar títulos de distintos géneros o comprar varios [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/\" rel=\"nofollow\">Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Con las temporadas ya finalizando, diferentes clubes a nivel internacional están planificando el 2027. Uno de estos elencos es Boca Juniors en Argentina, equipo donde militan los chilenos Carlos Palacios y Williams Alarcón.&#160; Para seguir leyendo esta nota haz clic aquí, en el sitio web de Triunfo.</p>\n<p>The post <a href=\"https://www.lanacion.cl/en-argentina-revelan-la-decision-que-tomaria-boca-sobre-el-futuro-de-palacios-y-alarcon/\" rel=\"nofollow\">En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Concepción cuenta con distintos espacios dedicados a los amantes de la lectura, desde librerías independientes con catálogos de editoriales nacionales e internacionales hasta tiendas con alternativas para quienes buscan libros a precios más convenientes. Si buscas qué hacer en Concepción, en estas librerías puedes descubrir nuevos autores, encontrar títulos de distintos géneros o comprar varios [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/\" rel=\"nofollow\">Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
@@ -179,37 +174,62 @@
           "label": null
         },
         {
-          "term": "Triunfo",
+          "term": "Panoramas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Argentina",
+          "term": "Viajes",
           "scheme": null,
           "label": null
         },
         {
-          "term": "boca juniors",
+          "term": "Concepción",
           "scheme": null,
           "label": null
         },
         {
-          "term": "carlos palacios",
+          "term": "lectura",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Williams Alarcón",
+          "term": "librerías en Concepción",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "librerías independientes",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "librerías independientes en Concepción",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "qué hacer en Concepción",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Región del Biobío",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "turismo cultural",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón",
+      "title": "Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "En Argentina revelan la decisión que tomaría Boca sobre el futuro de Palacios y Alarcón"
+        "value": "Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad"
       }
     }
   },
@@ -238,55 +258,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261211",
-      "df_fechapl": "Viernes 11 de diciembre de 2026",
+      "df_fechap": "20261212",
+      "df_fechapl": "Sábado 12 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261211/imag/foto_0000000120261211105024/foto_0000000120220922194540.jpg",
-      "df_horap": "10:46",
-      "df_tagnames": "inversiones,Reserva Federal,inflación,Acciones",
-      "df_ts": "20261211105024",
+      "df_foto600": "/noticias/site/artic/20261211/imag/foto_0000001120261211181033/23PLAZADELACIUDADANIAALAMEDAJC_202207072.jpg",
+      "df_horap": "04:00",
+      "df_tagnames": "Sebastian Valdenegro",
+      "df_ts": "20261211181033",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261211/pags/20261211105024.html",
-      "link": "http://www.df.cl/senal-df/cuatro-datos-clave-para-invertir-en-la-semana-19",
+      "id": "http://www.df.cl/noticias/site/artic/20261211/pags/20261211181033.html",
+      "link": "http://www.df.cl/economia-y-politica/macro/ausentismo-de-funcionarios-publicos-cae-a-su-menor-nivel-en-cinco-anos-ante",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/senal-df/cuatro-datos-clave-para-invertir-en-la-semana-19"
+          "href": "http://www.df.cl/economia-y-politica/macro/ausentismo-de-funcionarios-publicos-cae-a-su-menor-nivel-en-cinco-anos-ante"
         }
       ],
-      "published": "Fri, 11 Dec 2026 13:51:25 GMT",
+      "published": "Fri, 11 Dec 2026 23:59:30 GMT",
       "published_parsed": [
         2026,
         12,
         11,
-        13,
-        51,
-        25,
+        23,
+        59,
+        30,
         4,
         345,
         0
       ],
-      "summary": "Información proporcionada por Alejo Czerwonko, CIO para Mercados Emergentes en UBS GWM",
+      "summary": "En 2025 la principal reducción se produjo en la causal de ausencia por permisos médicos. La Ley de Reconstrucción endurece las sanciones por el incumplimiento no justificado.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "Información proporcionada por Alejo Czerwonko, CIO para Mercados Emergentes en UBS GWM"
+        "value": "En 2025 la principal reducción se produjo en la causal de ausencia por permisos médicos. La Ley de Reconstrucción endurece las sanciones por el incumplimiento no justificado."
       },
       "tags": [
         {
-          "term": "Señal DF",
+          "term": "Economía y Política",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Cuatro datos clave para invertir en la semana",
+      "title": "Ausentismo de funcionarios públicos cae a su menor nivel en cinco años ante mayor control de licencias médicas",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Cuatro datos clave para invertir en la semana"
+        "value": "Ausentismo de funcionarios públicos cae a su menor nivel en cinco años ante mayor control de licencias médicas"
       }
     }
   },
@@ -312,13 +332,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Denisse Charpentier",
+      "author": "Alejandro Alarcón",
       "author_detail": {
-        "name": "Denisse Charpentier"
+        "name": "Alejandro Alarcón"
       },
       "authors": [
         {
-          "name": "Denisse Charpentier"
+          "name": "Alejandro Alarcón"
         }
       ],
       "content": [
@@ -326,86 +346,121 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Los nazis son enemigos recurrentes en los videojuegos, pero algunos títulos ofrecen una mirada más profunda sobre el nazismo y la responsabilidad de la sociedad en los crímenes del régimen.</p>\n<p><strong>Nekome: Nazi Hunter</strong> (&quot;Nekome: cazador de nazis&quot;) no es un videojuego para los débiles de corazón. La sangre salpica, el protagonista degüella a nazis con un cuchillo, les golpea la cabeza con ceniceros y, al ritmo de una música frenética, los golpea como un poseído. La colorida estética de cómic no atenúa la brutalidad que este delirio, inspirado en el cine grindhouse, celebra sin contemplaciones.</p>\n<p>Quienes disfruten de la película <strong>&quot;Bastardos sin gloria&quot;</strong>, de <strong>Quentin Tarantino</strong>, y de la acción trepidante encontrarán atractivo este videojuego, cuyo lanzamiento está previsto para principios de 2027. La Segunda Guerra Mundial sirve de escenario para una historia de venganza. Vano, un joven romaní, presencia el asesinato de su familia a manos de las &quot;Hienas de Hitler&quot;, los nazis más despiadados del régimen. A partir de entonces, persigue al grupo y mata a todo nazi que se interpone en su camino.</p>\n<p><span class=\"destacador\">&quot;Es simplemente un videojuego entretenido que consiste en matar nazis&quot;,</span> explica a DW <strong>Kay Willis</strong>, productora sénior. El equipo trabaja con asesores para garantizar que la representación del joven romaní sea respetuosa. Por lo demás, el videojuego es completamente ficticio.</p>\n<p>Los nazis como asesinos sin escrúpulos: esta representación es popular en los videojuegos, pero resulta insuficiente desde una perspectiva histórica. El régimen nazi no se sostuvo únicamente gracias a algunos perpetradores especialmente brutales, sino también a millones de seguidores y simpatizantes. Al concentrar la responsabilidad en un pequeño grupo de nazis excepcionalmente crueles, <strong>&quot;Nekome: cazador de nazis&quot;</strong> deja de lado, en gran medida, esta dimensión social.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/cocreador-del-mejor-juego-multijugador-del-ano-llama-a-boicotear-a-xbox-y-denuncia-genocidio-en-gaza.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/cocreador-del-mejor-juego-multijugador-del-ano-llama-a-boicotear-a-xbox-y-denuncia-genocidio-en-gaza.shtml\">Cocreador del mejor juego multijugador del año llama a boicotear a Xbox y denuncia genocidio en Gaza</a>\n\t\t<span style=\"display: none;\">Viernes 11 Diciembre, 2026 | 09:38</span>\n\t</div>\n</div>\n<h2>La Segunda Guerra Mundial desde la mirada de una niña judía</h2>\n<p><strong>Yaar Harell</strong> busca ofrecer una visión mucho más amplia y profunda de la época del nazismo. Su historia familiar está estrechamente vinculada al Holocausto. Nacido en Israel y criado en Alemania, este joven de 32 años trabaja desde hace varios años como director del videojuego <strong>Als Gott schlief</strong> (&quot;Cuando Dios dormía&quot;). Las vivencias de su abuela, que sobrevivió a un campo de concentración cuando era niña, constituyen la base del videojuego, según cuenta a DW.</p>\n<p>&quot;Es un proyecto muy personal, porque para mí es sumamente importante seguir contando esta historia. Especialmente en los tiempos que corren&quot;. Los últimos testigos de aquella época están muriendo, mientras que movimientos de derecha y miembros del partido Alternativa para Alemania (AfD), clasificado en parte como de extrema derecha, relativizan el Holocausto.</p>\n<p>&quot;Cuando Dios dormía&quot; comienza un día antes del estallido de la Segunda Guerra Mundial y termina entre 1945 y 1946. Los jugadores asumen el papel de una niña judía y viven una historia interactiva basada en hechos reales. &quot;Al principio puedes correr libremente&quot;, explica Yaar Harell. &quot;<span class=\"destacador\">Eres una niña, vas saltando de un lado a otro. Llega un momento en que eso simplemente deja de ser posible. Sobre todo cuando comienzan los asesinatos. Todo se vuelve cada vez peor y más peligroso para los judíos&quot;.</span></p>\n<h2>Cambio de perspectiva: los jugadores se convierten en perpetradores</h2>\n<p>Yaar Harell quiere transmitir el conocimiento sobre el Holocausto a una nueva generación. Por eso, &quot;Cuando Dios dormía&quot; <span class=\"destacador\">se atreve a cambiar de perspectiva para que los jugadores puedan experimentar la persecución de los judíos también desde el punto de vista de los perpetradores.</span></p>\n<p>Al igual que en la película &quot;Zona de interés&quot;, en la que los crímenes de lesa humanidad y la idílica vida familiar se entrelazan de manera inseparable, los jugadores de &quot;Cuando Dios dormía&quot; asumen el papel de un padre de familia que actúa como un &quot;criminal de escritorio&quot;. No mata personalmente a ningún judío, pero con su firma pasa a formar parte del régimen criminal nazi.</p>\n<h2>La historia familiar sigue dejando huellas en el presente</h2>\n<p>El desarrollador judío de videojuegos Yaar Harell entró en contacto con la historia del Holocausto desde muy pequeño. &quot;Mi abuelo tenía ese número tatuado de los campos de concentración. Le pregunté: ¿de dónde viene? Tenía seis o siete años cuando empecé a hacer preguntas&quot;. Tras la muerte de su abuelo, habló con su abuela, leyó mucho e investigó en archivos. &quot;No soy solo el presente, también soy el pasado de mis antepasados&quot;.</p>\n<p>En cambio, en muchas familias alemanas se hablaba poco o nada de la época del nacionalsocialismo, pese a que millones de alemanes habían vitoreado a Hitler. Al finalizar la guerra, en 1945, alrededor de 8,5 millones de alemanes estaban afiliados al NSDAP, el partido nazi.</p>\n<h2>El silencio sobre el nazismo en las familias alemanas</h2>\n<p>Después de la guerra, a los alemanes les faltaba de todo: alimentos, ropa y vivienda. No cabía pensar en una revisión crítica del pasado, ni tampoco se deseaba. En su lugar, el país se reconstruyó y ya en la década de 1950 experimentó su &quot;milagro económico&quot;. La implicación de las familias en el régimen nazi siguió siendo un tema tabú.</p>\n<p>El silencio en las familias alemanas es el tema del videojuego &quot;Meine Oma (88)&quot; (&quot;Mi abuela, de 88 años&quot;). &quot;Es un videojuego que aborda cuestiones sociales que siguen siendo relevantes en la actualidad&quot;, explica a DW su director, Alexander Zenker. &quot;No se trata solo de ofrecer un panorama histórico, sino de preguntarnos hasta qué punto seguimos estando marcados hoy por la ideología nazi, pero también por el silencio en las familias&quot;.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\" rel=\"nofollow\">De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>La mañana de este sábado y en conversación con MEGA, el jefe de la Brigada de Investigaciones Policiales Especiales (BIPE), Hasel Barrientos, abordó el crimen de Maximiliano Rosas, por el que los hermanos Camilo y Johnny Ñanco Pérez además de Rodrigo Santibáñez Curihuil quedaron en prisión preventiva. El detective explicó cómo se reconstruyó el recorrido de las víctimas, cómo se siguió la huida de los hermanos hacia Argentina y qué perfil delictual tienen los detenidos.</p>\n<p>Barrientos sostuvo que la banda <strong>ya operaba antes de este hecho</strong> y que su forma de actuar responde a un patrón: llegan a barrios bohemios de la región Metropolitana, buscan víctimas para acceder a sus cuentas bancarias, tarjetas y especies personales, y luego <strong>hacen compras y giros en el menor tiempo posible</strong>. Según explicó, aprovechan que las víctimas <strong>están inhabilitadas y abandonadas</strong>, hasta que pueden despertar y denunciar.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/drogas-alcohol-e-intento-de-compra-millonaria-lo-que-sabemos-del-caso-maximiliano-rosas.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/drogas-alcohol-e-intento-de-compra-millonaria-lo-que-sabemos-del-caso-maximiliano-rosas.shtml\">Drogas, alcohol e intento de compra millonaria: Lo que sabemos del caso Maximiliano Rosas</a>\n\t\t<span style=\"display: none;\">Sábado 12 Diciembre, 2026 | 08:56</span>\n\t</div>\n</div>\n<p>Consultado por los dichos del ministro Arrau, <strong>quien habló de un hecho aislado</strong>, el jefe policial precisó que esa expresión se refiere al resultado fatal y no al modo de operar. Afirmó que la Fiscalía supra territorial se hizo cargo del caso porque <strong>&#8220;ya no es solamente un caso, es un fenómeno delictual que ocurre en un sector determinado&#8221;</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/arrau-queda-un-largo-camino-para-recuperar-el-chile-de-los-anos-80-y-90-que-era-mucho-mas-tranquilo.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/arrau-queda-un-largo-camino-para-recuperar-el-chile-de-los-anos-80-y-90-que-era-mucho-mas-tranquilo.shtml\">Arrau: \"Nos queda un largo camino para recuperar el Chile de los años 80 y 90, bastante más tranquilo\"</a>\n\t\t<span style=\"display: none;\">Jueves 10 Diciembre, 2026 | 06:57</span>\n\t</div>\n</div>\n<p>Agregó que existe una <strong>&#8220;cifra negra&#8221;</strong> de personas que no denuncian, porque al llegar a casa solo constatan un daño económico. Tras la difusión del caso, varias víctimas de la misma banda comenzaron a denunciar, y esos antecedentes aportan a la investigación.</p>\n<h2>Las primeras horas y la huida a Argentina</h2>\n<p>Barrientos explicó que el avance rápido se debió a que la PDI se hizo cargo de las primeras diligencias y levantó las cámaras de seguridad en poco tiempo. Advirtió que, cuando pasa mucho, se pierde información, por lo que recomendó <strong>denunciar de inmediato y guardar los registros de movimientos bancarios</strong>.</p>\n<p>Según relató, el fiscal jefe de flagrancia de la Fiscalía Regional Metropolitana Sur lo llamó alrededor de las 11:00 hrs. del jueves, con tres casos separados: un cuerpo sin vida en La Pintana, un joven que llegó a una unidad policial y otro hallado inconsciente en la vía pública. Calificó de clave encontrar una cámara que mostrara el vehículo de uno de los hermanos, usado para trasladar a las víctimas. Con ello, el viernes <strong>ya tenían la identidad de ambos</strong>.</p>\n<p>El detective indicó que los hermanos escaparon hacia el sur la misma noche del jueves, al advertir la difusión del caso. La PDI trabajó con el círculo familiar y coordinó a las brigadas de La Araucanía. Con técnicas especiales de investigación y datos digitales, reconstruyó la ruta de Temuco a Melipeuco y luego hacia la frontera, donde, dijo, existen <strong><a href=\"https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/11/la-araucania-tiene-mas-de-30-pasos-ilegales-que-son-usados-para-contrabando-y-traficar-drogas-y-armas.shtml\" rel=\"noopener\" target=\"_blank\">pasos clandestinos usados por prófugos</a></strong>.</p>\n<p>Barrientos señaló que la cooperación policial internacional fue decisiva. Precisó que, con los antecedentes entregados a la policía argentina, <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/10/el-error-que-permitio-caida-de-los-hermanos-nanco-mientras-huian-por-el-asesinato-de-maximiliano-rosas.shtml\" rel=\"noopener\" target=\"_blank\">esta llegó con una hora de retraso a Neuquén</a>, cuando los hermanos <strong>ya habían subido a un bus con destino a Buenos Aires.</strong></p>\n<p>Sobre el perfil de los imputados, explicó que los hermanos Ñanco estuvieron detenidos antes por <strong>robo con intimidación y con violencia</strong>, pero modificaron su modo de operar y ahora simulan una &#8220;puesta en escena&#8221;, con la cual abordaron a Maximiliano y sus amigos. </p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/10/hermanos-nanco-ya-viajan-hacia-santiago-para-la-formalizacion-por-asesinato-de-maximiliano-rosas.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/10/hermanos-nanco-ya-viajan-hacia-santiago-para-la-formalizacion-por-asesinato-de-maximiliano-rosas.shtml\">Hermanos Ñanco ya viajan hacia Santiago para la formalización por asesinato de Maximiliano Rosas</a>\n\t\t<span style=\"display: none;\">Jueves 10 Diciembre, 2026 | 07:13</span>\n\t</div>\n</div>\n<p>Del tercer detenido, afirmó que tiene un compromiso delictual mayor, pues ya tenía antecedentes por <strong>robo con homicidio</strong> en el mismo sector. <strong><a href=\"https://www.biobiochile.cl/escritorio/bbcl-2020/secciones/buscador.shtml?s=Maximiliano+ROsas\" rel=\"noopener\" target=\"_blank\">Agregó que actuaron un miércoles, día de menor afluencia, y fuera del punto neurálgico del barrio.</a></strong></p>\n<p>Sobre cómo vivieron los jóvenes el abordaje, dijo, <strong>&#8220;yo creo que ellos presintieron en algún momento esa intimidación, que estaban frente a personas que eran peligrosas&#8221;</strong>, afirmó.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\" rel=\"nofollow\">PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: &quot;No es un hecho aislado&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7050166",
-      "link": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml",
+      "id": "https://www.biobiochile.cl/?p=7051455",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml"
         }
       ],
-      "published": "Fri, 11 Dec 2026 13:53:14 +0000",
+      "published": "Sat, 12 Dec 2026 13:43:57 +0000",
       "published_parsed": [
         2026,
         12,
-        11,
+        12,
         13,
-        53,
-        14,
-        4,
-        345,
+        43,
+        57,
+        5,
+        346,
         0
       ],
-      "summary": "<p>Los nazis son enemigos recurrentes en los videojuegos, pero algunos títulos ofrecen una mirada más profunda sobre el nazismo y la responsabilidad de la sociedad en los crímenes del régimen. Nekome: Nazi Hunter (\"Nekome: cazador de nazis\") no es un videojuego para los débiles de corazón. La sangre salpica, el protagonista degüella a nazis con &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\" rel=\"nofollow\">De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>La mañana de este sábado y en conversación con MEGA, el jefe de la Brigada de Investigaciones Policiales Especiales (BIPE), Hasel Barrientos, abordó el crimen de Maximiliano Rosas, por el que los hermanos Camilo y Johnny Ñanco Pérez además de Rodrigo Santibáñez Curihuil quedaron en prisión preventiva. El detective explicó cómo se reconstruyó el recorrido &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\" rel=\"nofollow\">PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: &quot;No es un hecho aislado&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Los nazis son enemigos recurrentes en los videojuegos, pero algunos títulos ofrecen una mirada más profunda sobre el nazismo y la responsabilidad de la sociedad en los crímenes del régimen. Nekome: Nazi Hunter (\"Nekome: cazador de nazis\") no es un videojuego para los débiles de corazón. La sangre salpica, el protagonista degüella a nazis con &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/videojuegos/2026/12/11/de-cazar-nazis-a-encarnar-a-un-burocrata-del-regimen-el-giro-de-los-videojuegos-sobre-el-nazismo.shtml\" rel=\"nofollow\">De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>La mañana de este sábado y en conversación con MEGA, el jefe de la Brigada de Investigaciones Policiales Especiales (BIPE), Hasel Barrientos, abordó el crimen de Maximiliano Rosas, por el que los hermanos Camilo y Johnny Ñanco Pérez además de Rodrigo Santibáñez Curihuil quedaron en prisión preventiva. El detective explicó cómo se reconstruyó el recorrido &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\" rel=\"nofollow\">PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: &quot;No es un hecho aislado&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Videojuegos",
+          "term": "Región Metropolitana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Alemania",
+          "term": "Bipe",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Als Gott schlief",
+          "term": "cooperación policial internacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Holocausto",
+          "term": "Crimen de Maximiliano Rosas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Nazismo",
+          "term": "Delitos en barrios bohemios",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Nekome: Nazi Hunter",
+          "term": "Fiscalía metropolitana Sur",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Segunda Guerra Mundial",
+          "term": "Hasel Barrientos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "videojuegos",
+          "term": "huida a Argentina",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Investigación Policial",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "La Pintana",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Maximiliano Rosas",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "PDI",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "prisión preventiva",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "robo con homicidio",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "robo con intimidación",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo",
+      "title": "PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "De cazar nazis a encarnar a un burócrata del régimen: el giro de los videojuegos sobre el nazismo"
+        "value": "PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\""
       }
     }
   }
