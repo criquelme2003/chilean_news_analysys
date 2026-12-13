@@ -20,82 +20,67 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "The Clinic",
+      "author": "Victoria García",
       "author_detail": {
-        "name": "The Clinic"
+        "name": "Victoria García"
       },
       "authors": [
         {
-          "name": "The Clinic"
+          "name": "Victoria García"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1833582",
-      "link": "https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/",
+      "id": "https://www.theclinic.cl/?p=1833078",
+      "link": "https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/"
+          "href": "https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/"
         }
       ],
-      "published": "Sat, 12 Dec 2026 13:22:21 +0000",
+      "published": "Sun, 13 Dec 2026 11:14:00 +0000",
       "published_parsed": [
         2026,
         12,
-        12,
         13,
-        22,
-        21,
-        5,
-        346,
+        11,
+        14,
+        0,
+        6,
+        347,
         0
       ],
-      "summary": "<p>Un sistema frontal que empezó durante la jornada del viernes traerá precipitaciones, viento y probables tormentas eléctricas a la zona central del país. Revisa aquí a qué hora empiezan las lluvias en Santiago.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/\">Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Fabián Mejías decidió abandonar su profesión en construcción para abrir un restaurante a pocas cuadras de su casa. Inspirado en un intercambio universitario en Italia y bautizado a partir de una canción de Jorge Drexler, Mesura reúne platos pensados para compartir, una cocina abierta, obras de artistas y colaboraciones con cocineros. Su creador busca que el local se convierta en un punto de encuentro para los vecinos.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/\">Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Un sistema frontal que empezó durante la jornada del viernes traerá precipitaciones, viento y probables tormentas eléctricas a la zona central del país. Revisa aquí a qué hora empiezan las lluvias en Santiago.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/12/vuelve-el-sistema-frontal-a-santiago-a-que-hora-llovera-este-fin-de-semana-en-la-capital/\">Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Fabián Mejías decidió abandonar su profesión en construcción para abrir un restaurante a pocas cuadras de su casa. Inspirado en un intercambio universitario en Italia y bautizado a partir de una canción de Jorge Drexler, Mesura reúne platos pensados para compartir, una cocina abierta, obras de artistas y colaboraciones con cocineros. Su creador busca que el local se convierta en un punto de encuentro para los vecinos.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/\">Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Ciudad",
+          "term": "Reportajes",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Dirección Meteorológica de Chile",
+          "term": "ciudad",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Pudahuel",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Quinta Normal",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Región Metropolitana",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Santiago",
+          "term": "Gastronomía",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital",
+      "title": "Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Vuelve el sistema frontal a Santiago: a qué hora lloverá este fin de semana en la capital"
+        "value": "Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante"
       }
     }
   },
@@ -261,52 +246,52 @@
       "df_fechap": "20261212",
       "df_fechapl": "Sábado 12 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261211/imag/foto_0000001120261211181033/23PLAZADELACIUDADANIAALAMEDAJC_202207072.jpg",
-      "df_horap": "04:00",
-      "df_tagnames": "Sebastian Valdenegro",
-      "df_ts": "20261211181033",
+      "df_foto600": "/noticias/site/artic/20261211/imag/foto_0000002320261211202731/RicardoLabarca.jpeg",
+      "df_horap": "21:00",
+      "df_tagnames": "Azucena González",
+      "df_ts": "20261211202731",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261211/pags/20261211181033.html",
-      "link": "http://www.df.cl/economia-y-politica/macro/ausentismo-de-funcionarios-publicos-cae-a-su-menor-nivel-en-cinco-anos-ante",
+      "id": "http://www.df.cl/noticias/site/artic/20261211/pags/20261211202731.html",
+      "link": "http://www.df.cl/df-mas/por-dentro/maximo-ejecutivo-de-las-salinas-si-el-plan-regulador-queda-de-la-manera",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/economia-y-politica/macro/ausentismo-de-funcionarios-publicos-cae-a-su-menor-nivel-en-cinco-anos-ante"
+          "href": "http://www.df.cl/df-mas/por-dentro/maximo-ejecutivo-de-las-salinas-si-el-plan-regulador-queda-de-la-manera"
         }
       ],
-      "published": "Fri, 11 Dec 2026 23:59:30 GMT",
+      "published": "Sat, 12 Dec 2026 14:43:15 GMT",
       "published_parsed": [
         2026,
         12,
-        11,
-        23,
-        59,
-        30,
-        4,
-        345,
+        12,
+        14,
+        43,
+        15,
+        5,
+        346,
         0
       ],
-      "summary": "En 2025 la principal reducción se produjo en la causal de ausencia por permisos médicos. La Ley de Reconstrucción endurece las sanciones por el incumplimiento no justificado.",
+      "summary": "“El proyecto da soluciones a necesidades profundas que tiene la región: inversión y empleo”, dice el gerente general de la sociedad tras el proyecto inmobiliario, Ricardo Labarca.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "En 2025 la principal reducción se produjo en la causal de ausencia por permisos médicos. La Ley de Reconstrucción endurece las sanciones por el incumplimiento no justificado."
+        "value": "“El proyecto da soluciones a necesidades profundas que tiene la región: inversión y empleo”, dice el gerente general de la sociedad tras el proyecto inmobiliario, Ricardo Labarca."
       },
       "tags": [
         {
-          "term": "Economía y Política",
+          "term": "DF MAS",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Ausentismo de funcionarios públicos cae a su menor nivel en cinco años ante mayor control de licencias médicas",
+      "title": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Ausentismo de funcionarios públicos cae a su menor nivel en cinco años ante mayor control de licencias médicas"
+        "value": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”"
       }
     }
   },
@@ -332,13 +317,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Alejandro Alarcón",
+      "author": "Felipe Delgado",
       "author_detail": {
-        "name": "Alejandro Alarcón"
+        "name": "Felipe Delgado"
       },
       "authors": [
         {
-          "name": "Alejandro Alarcón"
+          "name": "Felipe Delgado"
         }
       ],
       "content": [
@@ -346,37 +331,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>La mañana de este sábado y en conversación con MEGA, el jefe de la Brigada de Investigaciones Policiales Especiales (BIPE), Hasel Barrientos, abordó el crimen de Maximiliano Rosas, por el que los hermanos Camilo y Johnny Ñanco Pérez además de Rodrigo Santibáñez Curihuil quedaron en prisión preventiva. El detective explicó cómo se reconstruyó el recorrido de las víctimas, cómo se siguió la huida de los hermanos hacia Argentina y qué perfil delictual tienen los detenidos.</p>\n<p>Barrientos sostuvo que la banda <strong>ya operaba antes de este hecho</strong> y que su forma de actuar responde a un patrón: llegan a barrios bohemios de la región Metropolitana, buscan víctimas para acceder a sus cuentas bancarias, tarjetas y especies personales, y luego <strong>hacen compras y giros en el menor tiempo posible</strong>. Según explicó, aprovechan que las víctimas <strong>están inhabilitadas y abandonadas</strong>, hasta que pueden despertar y denunciar.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/drogas-alcohol-e-intento-de-compra-millonaria-lo-que-sabemos-del-caso-maximiliano-rosas.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/drogas-alcohol-e-intento-de-compra-millonaria-lo-que-sabemos-del-caso-maximiliano-rosas.shtml\">Drogas, alcohol e intento de compra millonaria: Lo que sabemos del caso Maximiliano Rosas</a>\n\t\t<span style=\"display: none;\">Sábado 12 Diciembre, 2026 | 08:56</span>\n\t</div>\n</div>\n<p>Consultado por los dichos del ministro Arrau, <strong>quien habló de un hecho aislado</strong>, el jefe policial precisó que esa expresión se refiere al resultado fatal y no al modo de operar. Afirmó que la Fiscalía supra territorial se hizo cargo del caso porque <strong>&#8220;ya no es solamente un caso, es un fenómeno delictual que ocurre en un sector determinado&#8221;</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/arrau-queda-un-largo-camino-para-recuperar-el-chile-de-los-anos-80-y-90-que-era-mucho-mas-tranquilo.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/10/arrau-queda-un-largo-camino-para-recuperar-el-chile-de-los-anos-80-y-90-que-era-mucho-mas-tranquilo.shtml\">Arrau: \"Nos queda un largo camino para recuperar el Chile de los años 80 y 90, bastante más tranquilo\"</a>\n\t\t<span style=\"display: none;\">Jueves 10 Diciembre, 2026 | 06:57</span>\n\t</div>\n</div>\n<p>Agregó que existe una <strong>&#8220;cifra negra&#8221;</strong> de personas que no denuncian, porque al llegar a casa solo constatan un daño económico. Tras la difusión del caso, varias víctimas de la misma banda comenzaron a denunciar, y esos antecedentes aportan a la investigación.</p>\n<h2>Las primeras horas y la huida a Argentina</h2>\n<p>Barrientos explicó que el avance rápido se debió a que la PDI se hizo cargo de las primeras diligencias y levantó las cámaras de seguridad en poco tiempo. Advirtió que, cuando pasa mucho, se pierde información, por lo que recomendó <strong>denunciar de inmediato y guardar los registros de movimientos bancarios</strong>.</p>\n<p>Según relató, el fiscal jefe de flagrancia de la Fiscalía Regional Metropolitana Sur lo llamó alrededor de las 11:00 hrs. del jueves, con tres casos separados: un cuerpo sin vida en La Pintana, un joven que llegó a una unidad policial y otro hallado inconsciente en la vía pública. Calificó de clave encontrar una cámara que mostrara el vehículo de uno de los hermanos, usado para trasladar a las víctimas. Con ello, el viernes <strong>ya tenían la identidad de ambos</strong>.</p>\n<p>El detective indicó que los hermanos escaparon hacia el sur la misma noche del jueves, al advertir la difusión del caso. La PDI trabajó con el círculo familiar y coordinó a las brigadas de La Araucanía. Con técnicas especiales de investigación y datos digitales, reconstruyó la ruta de Temuco a Melipeuco y luego hacia la frontera, donde, dijo, existen <strong><a href=\"https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/11/la-araucania-tiene-mas-de-30-pasos-ilegales-que-son-usados-para-contrabando-y-traficar-drogas-y-armas.shtml\" rel=\"noopener\" target=\"_blank\">pasos clandestinos usados por prófugos</a></strong>.</p>\n<p>Barrientos señaló que la cooperación policial internacional fue decisiva. Precisó que, con los antecedentes entregados a la policía argentina, <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/10/el-error-que-permitio-caida-de-los-hermanos-nanco-mientras-huian-por-el-asesinato-de-maximiliano-rosas.shtml\" rel=\"noopener\" target=\"_blank\">esta llegó con una hora de retraso a Neuquén</a>, cuando los hermanos <strong>ya habían subido a un bus con destino a Buenos Aires.</strong></p>\n<p>Sobre el perfil de los imputados, explicó que los hermanos Ñanco estuvieron detenidos antes por <strong>robo con intimidación y con violencia</strong>, pero modificaron su modo de operar y ahora simulan una &#8220;puesta en escena&#8221;, con la cual abordaron a Maximiliano y sus amigos. </p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/10/hermanos-nanco-ya-viajan-hacia-santiago-para-la-formalizacion-por-asesinato-de-maximiliano-rosas.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/12/10/hermanos-nanco-ya-viajan-hacia-santiago-para-la-formalizacion-por-asesinato-de-maximiliano-rosas.shtml\">Hermanos Ñanco ya viajan hacia Santiago para la formalización por asesinato de Maximiliano Rosas</a>\n\t\t<span style=\"display: none;\">Jueves 10 Diciembre, 2026 | 07:13</span>\n\t</div>\n</div>\n<p>Del tercer detenido, afirmó que tiene un compromiso delictual mayor, pues ya tenía antecedentes por <strong>robo con homicidio</strong> en el mismo sector. <strong><a href=\"https://www.biobiochile.cl/escritorio/bbcl-2020/secciones/buscador.shtml?s=Maximiliano+ROsas\" rel=\"noopener\" target=\"_blank\">Agregó que actuaron un miércoles, día de menor afluencia, y fuera del punto neurálgico del barrio.</a></strong></p>\n<p>Sobre cómo vivieron los jóvenes el abordaje, dijo, <strong>&#8220;yo creo que ellos presintieron en algún momento esa intimidación, que estaban frente a personas que eran peligrosas&#8221;</strong>, afirmó.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\" rel=\"nofollow\">PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: &quot;No es un hecho aislado&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p><strong>Tesla</strong> anunció esta semana la llegada a <strong>Chile</strong> de su sistema de <strong>conducción autónoma total</strong> (Full Self-Driving o FSD, su sigla en inglés), aunque en la versión supervisada. Gracias a ello, ya es posible ver autos conduciéndose a sí mismos en la capital.</p>\n<p>El usuario de X @CesarCidG subió un video realizando una prueba de este servicio, que <strong>se paga mediante una suscripción mensual</strong> de $110.999.</p>\n<p>El clip muestra al vehículo circulando por la zona oriente de Santiago, específicamente el sector de Cantagallo. Quien va sentado en el asiento del conductor, lleva sus manos en las piernas y el vehículo realiza todo por sí mismo.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/12/videos-tesla-realiza-primeras-pruebas-en-chile-de-sus-vehiculos-que-se-conducen-solos.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/12/videos-tesla-realiza-primeras-pruebas-en-chile-de-sus-vehiculos-que-se-conducen-solos.shtml\">VIDEO | Tesla realiza primeras pruebas en Chile de sus vehículos que se conducen solos</a>\n\t\t<span style=\"display: none;\">Sábado 12 Diciembre, 2026 | 14:36</span>\n\t</div>\n</div>\n<h2>Mira el video:</h2>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#Fsd en Chile!! @Tesla @elonmusk  probando #Fsd en Chile!!! https://t.co/EEFxhrYYqw</p>\n<p>&mdash; Cesar Cid G <img alt=\"🇨🇱\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f1e8-1f1f1.png\" style=\"height: 1em;\" /> (@CesarCidG) <a href=\"https://x.com/CesarCidG/status/2131771373445947722?ref_src=twsrc%5Etfw\">December 12, 2026</a></p></blockquote>\n<p></p>\n<p>Si bien en Chile ya comenzaron las pruebas de la conducción autónoma,<strong> el servicio aún no está abierto</strong> para todo público. Por ahora, aún no hay fecha oficial de cuándo el sistema FSD estará disponible.</p>\n<p>Además, se trata de una versión supervisada. &#8220;Las funciones actualmente habilitadas requieren <strong>la supervisión activa del conductor</strong> y no convierten al vehículo en autónomo. La activación y el uso de estas funciones dependen de su desarrollo y de la aprobación de los organismos reguladores, lo cual podría llevar más tiempo en algunas jurisdicciones&#8221;, señaló la marca en su web.</p>\n<p>Para tener en consideración, para utilizar este sistema es necesario tener <strong>un Tesla modelo 3 o modelo Y</strong>, con un valor mínimo de $30 millones.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\" rel=\"nofollow\">VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7051455",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml",
+      "id": "https://www.biobiochile.cl/?p=7051849",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml"
         }
       ],
-      "published": "Sat, 12 Dec 2026 13:43:57 +0000",
+      "published": "Sun, 13 Dec 2026 11:49:58 +0000",
       "published_parsed": [
         2026,
         12,
-        12,
         13,
-        43,
-        57,
-        5,
-        346,
+        11,
+        49,
+        58,
+        6,
+        347,
         0
       ],
-      "summary": "<p>La mañana de este sábado y en conversación con MEGA, el jefe de la Brigada de Investigaciones Policiales Especiales (BIPE), Hasel Barrientos, abordó el crimen de Maximiliano Rosas, por el que los hermanos Camilo y Johnny Ñanco Pérez además de Rodrigo Santibáñez Curihuil quedaron en prisión preventiva. El detective explicó cómo se reconstruyó el recorrido &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\" rel=\"nofollow\">PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: &quot;No es un hecho aislado&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Tesla anunció esta semana la llegada a Chile de su sistema de conducción autónoma total (Full Self-Driving o FSD, su sigla en inglés), aunque en la versión supervisada. Gracias a ello, ya es posible ver autos conduciéndose a sí mismos en la capital. El usuario de X @CesarCidG subió un video realizando una prueba de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"VIDEO &#124; Así se ve un Tesla conduciéndose a sí mismo por Santiago\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\" rel=\"nofollow\">VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La mañana de este sábado y en conversación con MEGA, el jefe de la Brigada de Investigaciones Policiales Especiales (BIPE), Hasel Barrientos, abordó el crimen de Maximiliano Rosas, por el que los hermanos Camilo y Johnny Ñanco Pérez además de Rodrigo Santibáñez Curihuil quedaron en prisión preventiva. El detective explicó cómo se reconstruyó el recorrido &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/12/pdi-contradice-a-ministro-arrau-por-caso-maximiliano-rosas-y-afirma-no-es-un-hecho-aislado.shtml\" rel=\"nofollow\">PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: &quot;No es un hecho aislado&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Tesla anunció esta semana la llegada a Chile de su sistema de conducción autónoma total (Full Self-Driving o FSD, su sigla en inglés), aunque en la versión supervisada. Gracias a ello, ya es posible ver autos conduciéndose a sí mismos en la capital. El usuario de X @CesarCidG subió un video realizando una prueba de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"VIDEO &#124; Así se ve un Tesla conduciéndose a sí mismo por Santiago\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\" rel=\"nofollow\">VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
@@ -385,82 +370,32 @@
           "label": null
         },
         {
-          "term": "Bipe",
+          "term": "conducción autónoma",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cooperación policial internacional",
+          "term": "FSD",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Crimen de Maximiliano Rosas",
+          "term": "Santiago",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Delitos en barrios bohemios",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Fiscalía metropolitana Sur",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Hasel Barrientos",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "huida a Argentina",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Investigación Policial",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "La Pintana",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Maximiliano Rosas",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "PDI",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "prisión preventiva",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "robo con homicidio",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "robo con intimidación",
+          "term": "Tesla",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\"",
+      "title": "VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "PDI contradice a ministro Arrau por caso Maximiliano Rosas y afirma: \"No es un hecho aislado\""
+        "value": "VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago"
       }
     }
   }
