@@ -20,67 +20,77 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Victoria García",
+      "author": "The Clinic",
       "author_detail": {
-        "name": "Victoria García"
+        "name": "The Clinic"
       },
       "authors": [
         {
-          "name": "Victoria García"
+          "name": "The Clinic"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1833078",
-      "link": "https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/",
+      "id": "https://www.theclinic.cl/?p=1833730",
+      "link": "https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/"
+          "href": "https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/"
         }
       ],
-      "published": "Sun, 13 Dec 2026 11:14:00 +0000",
+      "published": "Mon, 14 Dec 2026 12:12:47 +0000",
       "published_parsed": [
         2026,
         12,
-        13,
-        11,
         14,
+        12,
+        12,
+        47,
         0,
-        6,
-        347,
+        348,
         0
       ],
-      "summary": "<p>Fabián Mejías decidió abandonar su profesión en construcción para abrir un restaurante a pocas cuadras de su casa. Inspirado en un intercambio universitario en Italia y bautizado a partir de una canción de Jorge Drexler, Mesura reúne platos pensados para compartir, una cocina abierta, obras de artistas y colaboraciones con cocineros. Su creador busca que el local se convierta en un punto de encuentro para los vecinos.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/\">Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Este lunes, la Comisión de Economía del Senado votará indicaciones sustitutivas refundidas que buscan prohibir la operación de las plataformas de apuestas en línea en el país. Creemos que es una señal política valiosa y necesaria frente al grave costo social que genera esta industria, así como a su abierto desacato al Estado de derecho [&#8230;]</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/\">Carta a la directora: Apuestas en línea</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Fabián Mejías decidió abandonar su profesión en construcción para abrir un restaurante a pocas cuadras de su casa. Inspirado en un intercambio universitario en Italia y bautizado a partir de una canción de Jorge Drexler, Mesura reúne platos pensados para compartir, una cocina abierta, obras de artistas y colaboraciones con cocineros. Su creador busca que el local se convierta en un punto de encuentro para los vecinos.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/13/dejo-la-construccion-tras-diez-anos-y-armo-su-propio-restaurante-la-historia-detras-de-mesura-una-de-las-aperturas-del-ano-en-el-barrio-bustamante/\">Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Este lunes, la Comisión de Economía del Senado votará indicaciones sustitutivas refundidas que buscan prohibir la operación de las plataformas de apuestas en línea en el país. Creemos que es una señal política valiosa y necesaria frente al grave costo social que genera esta industria, así como a su abierto desacato al Estado de derecho [&#8230;]</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/\">Carta a la directora: Apuestas en línea</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Reportajes",
+          "term": "Correo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "ciudad",
+          "term": "apuestas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gastronomía",
+          "term": "apuestas en línea",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "carta a la directora",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "correo",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante",
+      "title": "Carta a la directora: Apuestas en línea",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Dejó la construcción tras diez años y armó su propio restaurante: la historia detrás de Mesura, una de las aperturas del año en el barrio Bustamante"
+        "value": "Carta a la directora: Apuestas en línea"
       }
     }
   },
@@ -106,13 +116,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Natalia Hess",
+      "author": "Patricia Schüller Gamboa",
       "author_detail": {
-        "name": "Natalia Hess"
+        "name": "Patricia Schüller Gamboa"
       },
       "authors": [
         {
-          "name": "Natalia Hess"
+          "name": "Patricia Schüller Gamboa"
         }
       ],
       "content": [
@@ -120,37 +130,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Concepción cuenta con distintos espacios dedicados a los amantes de la lectura, desde librerías independientes con catálogos de editoriales nacionales e internacionales hasta tiendas con alternativas para quienes buscan libros a precios más convenientes.</p>\n\n\n\n<p>Si buscas <strong><a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Concepción,</a></strong> en estas librerías puedes descubrir nuevos autores, encontrar títulos de distintos géneros o comprar varios libros de tu gusto.&nbsp;</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Concepción:</a> librerías con una amplia variedad de títulos y géneros</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Página 128</strong></h3>\n\n\n\n<p><strong>Dirección: Paicaví 128, Concepción, BioBío.</strong></p>\n\n\n\n<p>Si buscas <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\"><strong>qué hacer en Concepción</strong>,</a> Página 128 es una librería independiente, que entre su catálogo reúne distintas categorías, entre ellas novelas, literatura chilena, fantasía, ciencia ficción, poesía, cómics, libros infantiles y juveniles, además de publicaciones de historia, arte y ciencias sociales. También cuenta con títulos de editoriales nacionales e internacionales.</p>\n\n\n\n<p>Además de su tienda física, dispone de una plataforma de venta en línea donde puedes revisar los libros disponibles, comprar y elegir entre retiro en tienda o despacho a domicilio.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/DL7qclIOs5N/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/DL7qclIOs5N/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Página 128 (@pagina128conce)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Librería Jerplaz</strong></h3>\n\n\n\n<p><strong>Dirección: Diag. Pedro Aguirre Cerda 1057, Concepción, BioBío.</strong></p>\n\n\n\n<p>Con una amplia variedad de títulos y material educativo, la Librería Jerplaz es una alternativa para quienes buscan nuevos libros y quieren explorar distintos géneros literarios. Su catálogo incluye literatura chilena y contemporánea, novelas juveniles, fantasía, manga, clásicos, biografías, autoayuda y libros infantiles. También cuenta con secciones dedicadas a historia, actualidad, ciencias sociales y textos especializados.</p>\n\n\n\n<p>Además, dispone de una tienda online donde es posible revisar sus novedades, ofertas y títulos disponibles.&nbsp;</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DAuDO1Hug04/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DAuDO1Hug04/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Fabian Rivas (@fabrivas)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Concepción:</a> descubre librerías independientes y alternativas para lectores</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>El Lugar Aquel</strong></h3>\n\n\n\n<p><strong>Dirección: Bernardo O&#8217;Higgins 882, Loc 5, Concepción, BioBío.</strong></p>\n\n\n\n<p>El Lugar Aquel es una librería independiente que destaca por su variedad de títulos. Su catálogo reúne novelas románticas, fantasía, ciencia ficción, literatura infantil, clásicos universales, novela gráfica, poesía, terror y narrativa latinoamericana, entre otros géneros.</p>\n\n\n\n<p>Asimismo, la librería comercializa artículos relacionados con el mundo literario, como tazones, bolsas de género, poleras y marcapáginas. A esto se suman actividades culturales, entre ellas encuentros con escritores y jornadas para conversar sobre literatura.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/C9qK37kvp6e/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/C9qK37kvp6e/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por El Lugar Aquel (@ellugaraquel_libros)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Librería Bookfail</strong></h3>\n\n\n\n<p><strong>Dirección: Castellón 366, Concepción, BioBío.</strong></p>\n\n\n\n<p>En sus estanterías es posible encontrar novelas, literatura chilena e internacional, fantasía, ciencia ficción, sagas, clásicos, libros infantiles, desarrollo personal e historia, entre otras categorías.&nbsp;</p>\n\n\n\n<p>Además, cuenta con una tienda online donde se puede revisar el catálogo, consultar los títulos disponibles y comprar con despacho a distintas regiones del país. También ofrece la opción de retiro presencial en su sucursal penquista.</p>\n\n\n\n<p>Si buscas<strong> <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Concepción</a></strong>, Bookfail es una alternativa para encontrar títulos a precios más convenientes. Asimismo, durante diciembre mantiene una promoción, por compras superiores a $20.000 en el outlet, los clientes pueden llevarse un libro de regalo.&nbsp;</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/DgyV2eZxg9P/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/DgyV2eZxg9P/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por BookFail (@bookfail.chile)</a></p></div></blockquote>\n\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/\" rel=\"nofollow\">Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>Diversas muestras de pesar y condolencias ha generado entre la comunidad médica de la Región del Biobío el <strong>fallecimiento de Katia Schulten, profesional de 29 años que desarrollaba su labor en la atención primaria de salud en la comuna de Lota.<br /></strong><br /><strong>La joven doctora murió durante las últimas horas en Brasil,</strong> país en el que se encontraba de vacaciones, según informó el <strong>alcalde de Lota, Jaime Vásquez</strong>, a través de su cuenta de Instagram. Hasta el momento, no se han dado a conocer las causas de su fallecimiento.<br /><br /><strong>La noticia fue confirmada por el Colegio Médico</strong>, organismo que destacó el compromiso de la profesional con la salud pública y lamentó su partida mediante una publicación en Facebook.<br /><br /><strong>“Su partida enluta a la comunidad médica y, especialmente, a sus compañeros y compañeras de trabajo y de la agrupación MGZ Chile</strong>, con quienes compartió su vocación de servicio y compromiso con la salud de la comunidad desde la atención primaria”, indicaron desde el gremio.<br /><br />A las muestras de pesar también se sumó el jefe comunal, quien manifestó su solidaridad con el entorno cercano de la joven médica.<br /><br />“Quiero expresar nuestras sinceras condolencias a su familia, a sus amigos, a sus colegas de trabajo”, señaló Vásquez.<br /><br />Oriunda de Concepción, Schulten realizó sus estudios escolares en el Colegio Alemán y posteriormente cursó su formación profesional en la Universidad San Sebastián.<br /><br />Actualmente, se encontraba en Etapa de Destinación y Formación (EDF) en el Cesfam SAR Dr. Juan Cartes Arias de Lota, establecimiento desde el cual también dedicaron palabras en su memoria.<br /><br />“Agradecemos su vocación de servicio, su entrega y el recuerdo humano que deja en quienes tuvieron la dicha de conocerla y compartir con ella”, señaló el recinto asistencial a través de Facebook.</p>\n<p>The post <a href=\"https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/\" rel=\"nofollow\">Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=423172",
-      "link": "https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/",
+      "id": "https://www.lanacion.cl/?p=423202",
+      "link": "https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/"
+          "href": "https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/"
         }
       ],
-      "published": "Fri, 11 Dec 2026 21:17:09 +0000",
+      "published": "Mon, 14 Dec 2026 12:39:32 +0000",
       "published_parsed": [
         2026,
         12,
-        11,
-        21,
-        17,
-        9,
-        4,
-        345,
+        14,
+        12,
+        39,
+        32,
+        0,
+        348,
         0
       ],
-      "summary": "<p>Concepción cuenta con distintos espacios dedicados a los amantes de la lectura, desde librerías independientes con catálogos de editoriales nacionales e internacionales hasta tiendas con alternativas para quienes buscan libros a precios más convenientes. Si buscas qué hacer en Concepción, en estas librerías puedes descubrir nuevos autores, encontrar títulos de distintos géneros o comprar varios [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/\" rel=\"nofollow\">Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Diversas muestras de pesar y condolencias ha generado entre la comunidad médica de la Región del Biobío el fallecimiento de Katia Schulten, profesional de 29 años que desarrollaba su labor en la atención primaria de salud en la comuna de Lota.La joven doctora murió durante las últimas horas en Brasil, país en el que se [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/\" rel=\"nofollow\">Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Concepción cuenta con distintos espacios dedicados a los amantes de la lectura, desde librerías independientes con catálogos de editoriales nacionales e internacionales hasta tiendas con alternativas para quienes buscan libros a precios más convenientes. Si buscas qué hacer en Concepción, en estas librerías puedes descubrir nuevos autores, encontrar títulos de distintos géneros o comprar varios [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-concepcion-donde-encontrar-las-mejores-librerias-de-la-ciudad/\" rel=\"nofollow\">Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Diversas muestras de pesar y condolencias ha generado entre la comunidad médica de la Región del Biobío el fallecimiento de Katia Schulten, profesional de 29 años que desarrollaba su labor en la atención primaria de salud en la comuna de Lota.La joven doctora murió durante las últimas horas en Brasil, país en el que se [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/\" rel=\"nofollow\">Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
@@ -159,62 +169,52 @@
           "label": null
         },
         {
-          "term": "Panoramas",
+          "term": "Internacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Viajes",
+          "term": "Nacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Concepción",
+          "term": "Brasil",
           "scheme": null,
           "label": null
         },
         {
-          "term": "lectura",
+          "term": "Lota",
           "scheme": null,
           "label": null
         },
         {
-          "term": "librerías en Concepción",
+          "term": "médica",
           "scheme": null,
           "label": null
         },
         {
-          "term": "librerías independientes",
+          "term": "muerte",
           "scheme": null,
           "label": null
         },
         {
-          "term": "librerías independientes en Concepción",
+          "term": "pesar",
           "scheme": null,
           "label": null
         },
         {
-          "term": "qué hacer en Concepción",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Región del Biobío",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "turismo cultural",
+          "term": "vacaciones",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad",
+      "title": "Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Qué hacer en Concepción: donde encontrar  las mejores librerías de la ciudad"
+        "value": "Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil"
       }
     }
   },
@@ -243,55 +243,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261212",
-      "df_fechapl": "Sábado 12 de diciembre de 2026",
+      "df_fechap": "20261214",
+      "df_fechapl": "Lunes 14 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261211/imag/foto_0000002320261211202731/RicardoLabarca.jpeg",
-      "df_horap": "21:00",
-      "df_tagnames": "Azucena González",
-      "df_ts": "20261211202731",
+      "df_foto600": "/noticias/site/artic/20261214/imag/foto_0000000820261214092353/AlexParnasCentrodeInnovacinUCAnacletoAngelini2_edi.jpg",
+      "df_horap": "09:20",
+      "df_tagnames": "Innovación,Ciencia,Centro de Innovación UC,singapur",
+      "df_ts": "20261214092353",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261211/pags/20261211202731.html",
-      "link": "http://www.df.cl/df-mas/por-dentro/maximo-ejecutivo-de-las-salinas-si-el-plan-regulador-queda-de-la-manera",
+      "id": "http://www.df.cl/noticias/site/artic/20261214/pags/20261214092353.html",
+      "link": "http://www.df.cl/df-lab-opinion-mirar-chile-en-singapur",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/df-mas/por-dentro/maximo-ejecutivo-de-las-salinas-si-el-plan-regulador-queda-de-la-manera"
+          "href": "http://www.df.cl/df-lab-opinion-mirar-chile-en-singapur"
         }
       ],
-      "published": "Sat, 12 Dec 2026 14:43:15 GMT",
+      "published": "Mon, 14 Dec 2026 12:28:36 GMT",
       "published_parsed": [
         2026,
         12,
-        12,
         14,
-        43,
-        15,
-        5,
-        346,
+        12,
+        28,
+        36,
+        0,
+        348,
         0
       ],
-      "summary": "“El proyecto da soluciones a necesidades profundas que tiene la región: inversión y empleo”, dice el gerente general de la sociedad tras el proyecto inmobiliario, Ricardo Labarca.",
+      "summary": "\"La primera lección es la continuidad. Desde 1991, Singapur financia la investigación con planes quinquenales que sobreviven a los ciclos políticos\".",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "“El proyecto da soluciones a necesidades profundas que tiene la región: inversión y empleo”, dice el gerente general de la sociedad tras el proyecto inmobiliario, Ricardo Labarca."
+        "value": "\"La primera lección es la continuidad. Desde 1991, Singapur financia la investigación con planes quinquenales que sobreviven a los ciclos políticos\"."
       },
       "tags": [
         {
-          "term": "DF MAS",
+          "term": "DF LAB",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”",
+      "title": "DF Lab Opinión/ Mirar Chile en Singapur",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Máximo ejecutivo de Las Salinas: “Si el plan regulador queda de la manera que el municipio lo está planteando, hace inviable el proyecto”"
+        "value": "DF Lab Opinión/ Mirar Chile en Singapur"
       }
     }
   },
@@ -317,13 +317,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Felipe Delgado",
+      "author": "Pablo Velozo",
       "author_detail": {
-        "name": "Felipe Delgado"
+        "name": "Pablo Velozo"
       },
       "authors": [
         {
-          "name": "Felipe Delgado"
+          "name": "Pablo Velozo"
         }
       ],
       "content": [
@@ -331,71 +331,131 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Tesla</strong> anunció esta semana la llegada a <strong>Chile</strong> de su sistema de <strong>conducción autónoma total</strong> (Full Self-Driving o FSD, su sigla en inglés), aunque en la versión supervisada. Gracias a ello, ya es posible ver autos conduciéndose a sí mismos en la capital.</p>\n<p>El usuario de X @CesarCidG subió un video realizando una prueba de este servicio, que <strong>se paga mediante una suscripción mensual</strong> de $110.999.</p>\n<p>El clip muestra al vehículo circulando por la zona oriente de Santiago, específicamente el sector de Cantagallo. Quien va sentado en el asiento del conductor, lleva sus manos en las piernas y el vehículo realiza todo por sí mismo.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/12/videos-tesla-realiza-primeras-pruebas-en-chile-de-sus-vehiculos-que-se-conducen-solos.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/12/videos-tesla-realiza-primeras-pruebas-en-chile-de-sus-vehiculos-que-se-conducen-solos.shtml\">VIDEO | Tesla realiza primeras pruebas en Chile de sus vehículos que se conducen solos</a>\n\t\t<span style=\"display: none;\">Sábado 12 Diciembre, 2026 | 14:36</span>\n\t</div>\n</div>\n<h2>Mira el video:</h2>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#Fsd en Chile!! @Tesla @elonmusk  probando #Fsd en Chile!!! https://t.co/EEFxhrYYqw</p>\n<p>&mdash; Cesar Cid G <img alt=\"🇨🇱\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f1e8-1f1f1.png\" style=\"height: 1em;\" /> (@CesarCidG) <a href=\"https://x.com/CesarCidG/status/2131771373445947722?ref_src=twsrc%5Etfw\">December 12, 2026</a></p></blockquote>\n<p></p>\n<p>Si bien en Chile ya comenzaron las pruebas de la conducción autónoma,<strong> el servicio aún no está abierto</strong> para todo público. Por ahora, aún no hay fecha oficial de cuándo el sistema FSD estará disponible.</p>\n<p>Además, se trata de una versión supervisada. &#8220;Las funciones actualmente habilitadas requieren <strong>la supervisión activa del conductor</strong> y no convierten al vehículo en autónomo. La activación y el uso de estas funciones dependen de su desarrollo y de la aprobación de los organismos reguladores, lo cual podría llevar más tiempo en algunas jurisdicciones&#8221;, señaló la marca en su web.</p>\n<p>Para tener en consideración, para utilizar este sistema es necesario tener <strong>un Tesla modelo 3 o modelo Y</strong>, con un valor mínimo de $30 millones.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\" rel=\"nofollow\">VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El francés <strong>Frédéric Vasseur</strong> anunció este lunes su dimisión<strong> &#8220;por motivos personales&#8221; </strong>como director de equipo y director general <strong>de la escudería Ferrari de Fórmula 1</strong>, después de cuatro temporadas al frente del equipo, entre 2023 y 2026.</p>\n<p>&#8220;Ferrari anuncia que ha aceptado la dimisión de Frédéric Vasseur de su cargo como director del equipo y director general de la Scuderia Ferrari HP,<span class=\"destacador\"> con efecto inmediato&#8221;</span>, anunció la marca de Maranello en un comunicado.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/12/fia-elimina-el-limite-de-edad-para-postular-a-sus-cargos-y-sulayem-podra-seguir-presentandose.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/12/fia-elimina-el-limite-de-edad-para-postular-a-sus-cargos-y-sulayem-podra-seguir-presentandose.shtml\">FIA elimina el límite de edad para postular a sus cargos y Sulayem podrá seguir presentándose</a>\n\t\t<span style=\"display: none;\">Sábado 12 Diciembre, 2026 | 18:39</span>\n\t</div>\n</div>\n<p>Por tanto, Vasseur cierra una etapa de cuatro años (2023-2026) en la escudería italiana, después de que sustituyera a Mattia Binotto, con 8 victorias en Grandes Premios hasta el cierre de la temporada 2026 en Abu Dabi, <span class=\"destacador\">con tensión interna entre pilotos, y sin títulos de Constructores ni Pilotos.</span></p>\n<p>El ingeniero, de 58 años, explicó que deja Ferrari &#8220;por motivos personales&#8221;. &#8220;Me gustaría dar las gracias a Ferrari por la confianza que ha depositado en mí, a todas las personas con las que he tenido el privilegio de trabajar y a los &#8216;tifosi&#8217; por su apoyo.<strong> Llevaré esta experiencia conmigo y le deseo a Ferrari todo lo mejor para el futuro&#8221;</strong>, expresó.</p>\n<p><strong>John Elkann</strong>, presidente de Ferrari, agradeció a Vasseur &#8220;su dedicación y su contribución&#8221; durante los últimos cuatro años al frente de la &#8216;Scuderia&#8217;.<strong> &#8220;Respetamos su decisión y le deseamos lo mejor para el futuro&#8221;</strong>, agregó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/10/aston-martin-oficializa-a-wheatley-como-nuevo-director-de-equipo-de-f1-se-reencuentra-con-newey.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/10/aston-martin-oficializa-a-wheatley-como-nuevo-director-de-equipo-de-f1-se-reencuentra-con-newey.shtml\">Aston Martin oficializa a Wheatley como nuevo director de equipo de F1: se reencuentra con Newey</a>\n\t\t<span style=\"display: none;\">Jueves 10 Diciembre, 2026 | 19:10</span>\n\t</div>\n</div>\n<p>&#8220;Creo firmemente en el talento y la experiencia de las personas que forman parte de Ferrari. Todos somos plenamente conscientes de las expectativas de quienes aman a Ferrari, y compartimos con nuestros &#8216;tifosi&#8217; la misma pasión y ambición por construir un equipo ganador, en consonancia con las mejores tradiciones de Ferrari&#8221;, señaló Elkann.</p>\n<p>Ahora será <span class=\"destacador\">Benedetto Vigna, director ejecutivo de Ferrari, quien asuma de forma interina las funciones que desempeñaba el francés</span>, supervisando &#8220;todas las actividades del equipo de cara a la temporada 2027&#8221;.</p>\n<p>Y es que el proceso de selección del nuevo director del equipo de Ferrari tendrá en cuenta candidatos &#8220;tanto internos como externos&#8221; y comenzará &#8220;de inmediato&#8221; para concluir antes del inicio del próximo Campeonato del Mundo, que arrancará de manera oficial con el primer Gran Premio en Baréin, del 12 al 14 de marzo de 2027, aunque el primer y único test de la categoría se llevará a cabo, también en Sakhir, del 24 al 27 de febrero.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\" rel=\"nofollow\">Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por &quot;motivos personales&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7051849",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml",
+      "id": "https://www.biobiochile.cl/?p=7052585",
+      "link": "https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml"
+          "href": "https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml"
         }
       ],
-      "published": "Sun, 13 Dec 2026 11:49:58 +0000",
+      "published": "Mon, 14 Dec 2026 12:44:29 +0000",
       "published_parsed": [
         2026,
         12,
-        13,
-        11,
-        49,
-        58,
-        6,
-        347,
+        14,
+        12,
+        44,
+        29,
+        0,
+        348,
         0
       ],
-      "summary": "<p>Tesla anunció esta semana la llegada a Chile de su sistema de conducción autónoma total (Full Self-Driving o FSD, su sigla en inglés), aunque en la versión supervisada. Gracias a ello, ya es posible ver autos conduciéndose a sí mismos en la capital. El usuario de X @CesarCidG subió un video realizando una prueba de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"VIDEO &#124; Así se ve un Tesla conduciéndose a sí mismo por Santiago\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\" rel=\"nofollow\">VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El francés Frédéric Vasseur anunció este lunes su dimisión &#8220;por motivos personales&#8221; como director de equipo y director general de la escudería Ferrari de Fórmula 1, después de cuatro temporadas al frente del equipo, entre 2023 y 2026. &#8220;Ferrari anuncia que ha aceptado la dimisión de Frédéric Vasseur de su cargo como director del equipo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\" rel=\"nofollow\">Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por &quot;motivos personales&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Tesla anunció esta semana la llegada a Chile de su sistema de conducción autónoma total (Full Self-Driving o FSD, su sigla en inglés), aunque en la versión supervisada. Gracias a ello, ya es posible ver autos conduciéndose a sí mismos en la capital. El usuario de X @CesarCidG subió un video realizando una prueba de &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"VIDEO &#124; Así se ve un Tesla conduciéndose a sí mismo por Santiago\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/13/video-asi-se-ve-un-tesla-conduciendose-a-si-mismo-por-santiago.shtml\" rel=\"nofollow\">VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El francés Frédéric Vasseur anunció este lunes su dimisión &#8220;por motivos personales&#8221; como director de equipo y director general de la escudería Ferrari de Fórmula 1, después de cuatro temporadas al frente del equipo, entre 2023 y 2026. &#8220;Ferrari anuncia que ha aceptado la dimisión de Frédéric Vasseur de su cargo como director del equipo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\" rel=\"nofollow\">Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por &quot;motivos personales&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Región Metropolitana",
+          "term": "Motor",
           "scheme": null,
           "label": null
         },
         {
-          "term": "conducción autónoma",
+          "term": "Notas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "FSD",
+          "term": "Automovilismo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Santiago",
+          "term": "Benedetto Vigna.",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Tesla",
+          "term": "Bío Bío Tuercas",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "deporte motor",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Dimisión de Vasseur",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "director de equipo",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "escudería Ferrari",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Ferrari",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Fórmula 1",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Frédéric Vasseur",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Gran Premio",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Italia",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "John Elkann",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Maranello",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "temporada 2027",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago",
+      "title": "Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "VIDEO | Así se ve un Tesla conduciéndose a sí mismo por Santiago"
+        "value": "Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\""
       }
     }
   }
