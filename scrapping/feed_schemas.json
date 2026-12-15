@@ -20,77 +20,67 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "The Clinic",
+      "author": "Jorge Palacios",
       "author_detail": {
-        "name": "The Clinic"
+        "name": "Jorge Palacios"
       },
       "authors": [
         {
-          "name": "The Clinic"
+          "name": "Jorge Palacios"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1833730",
-      "link": "https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/",
+      "id": "https://www.theclinic.cl/?p=1834152",
+      "link": "https://www.theclinic.cl/2026/12/15/elizalde-allana-su-camino-de-retorno-al-poder-en-el-ps-reaparecera-en-cierre-de-conferencia-nacional-con-historicos-dirigentes-del-partido/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/"
+          "href": "https://www.theclinic.cl/2026/12/15/elizalde-allana-su-camino-de-retorno-al-poder-en-el-ps-reaparecera-en-cierre-de-conferencia-nacional-con-historicos-dirigentes-del-partido/"
         }
       ],
-      "published": "Mon, 14 Dec 2026 12:12:47 +0000",
+      "published": "Tue, 15 Dec 2026 17:53:10 +0000",
       "published_parsed": [
         2026,
         12,
-        14,
-        12,
-        12,
-        47,
-        0,
-        348,
+        15,
+        17,
+        53,
+        10,
+        1,
+        349,
         0
       ],
-      "summary": "<p>Este lunes, la Comisión de Economía del Senado votará indicaciones sustitutivas refundidas que buscan prohibir la operación de las plataformas de apuestas en línea en el país. Creemos que es una señal política valiosa y necesaria frente al grave costo social que genera esta industria, así como a su abierto desacato al Estado de derecho [&#8230;]</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/\">Carta a la directora: Apuestas en línea</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>El exministro del Interior está considerado para el último conversatorio de la conferencia nacional del PS, donde compartirá panel con Osvaldo Andrade, Gonzalo Martner, Isabel Allende, Ricardo Núñez y la actual timonel de la colectividad, Paulina Vodanovic. La actividad tendrá lugar en momentos en que el nombre del exsenador comienza a tomar fuerza como el favorito como propuesta de consenso para suceder a Vodanovic. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/15/elizalde-allana-su-camino-de-retorno-al-poder-en-el-ps-reaparecera-en-cierre-de-conferencia-nacional-con-historicos-dirigentes-del-partido/\">Elizalde allana su camino de retorno al poder en el PS: reaparecerá en cierre de conferencia nacional con históricos dirigentes del partido</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Este lunes, la Comisión de Economía del Senado votará indicaciones sustitutivas refundidas que buscan prohibir la operación de las plataformas de apuestas en línea en el país. Creemos que es una señal política valiosa y necesaria frente al grave costo social que genera esta industria, así como a su abierto desacato al Estado de derecho [&#8230;]</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/14/carta-a-la-directora-apuestas-en-linea/\">Carta a la directora: Apuestas en línea</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>El exministro del Interior está considerado para el último conversatorio de la conferencia nacional del PS, donde compartirá panel con Osvaldo Andrade, Gonzalo Martner, Isabel Allende, Ricardo Núñez y la actual timonel de la colectividad, Paulina Vodanovic. La actividad tendrá lugar en momentos en que el nombre del exsenador comienza a tomar fuerza como el favorito como propuesta de consenso para suceder a Vodanovic. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/15/elizalde-allana-su-camino-de-retorno-al-poder-en-el-ps-reaparecera-en-cierre-de-conferencia-nacional-con-historicos-dirigentes-del-partido/\">Elizalde allana su camino de retorno al poder en el PS: reaparecerá en cierre de conferencia nacional con históricos dirigentes del partido</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Correo",
+          "term": "Política",
           "scheme": null,
           "label": null
         },
         {
-          "term": "apuestas",
+          "term": "Álvaro Elizalde",
           "scheme": null,
           "label": null
         },
         {
-          "term": "apuestas en línea",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "carta a la directora",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "correo",
+          "term": "partido socialista",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Carta a la directora: Apuestas en línea",
+      "title": "Elizalde allana su camino de retorno al poder en el PS: reaparecerá en cierre de conferencia nacional con históricos dirigentes del partido",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Carta a la directora: Apuestas en línea"
+        "value": "Elizalde allana su camino de retorno al poder en el PS: reaparecerá en cierre de conferencia nacional con históricos dirigentes del partido"
       }
     }
   },
@@ -116,13 +106,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Patricia Schüller Gamboa",
+      "author": "Eduardo Córdova",
       "author_detail": {
-        "name": "Patricia Schüller Gamboa"
+        "name": "Eduardo Córdova"
       },
       "authors": [
         {
-          "name": "Patricia Schüller Gamboa"
+          "name": "Eduardo Córdova"
         }
       ],
       "content": [
@@ -130,37 +120,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Diversas muestras de pesar y condolencias ha generado entre la comunidad médica de la Región del Biobío el <strong>fallecimiento de Katia Schulten, profesional de 29 años que desarrollaba su labor en la atención primaria de salud en la comuna de Lota.<br /></strong><br /><strong>La joven doctora murió durante las últimas horas en Brasil,</strong> país en el que se encontraba de vacaciones, según informó el <strong>alcalde de Lota, Jaime Vásquez</strong>, a través de su cuenta de Instagram. Hasta el momento, no se han dado a conocer las causas de su fallecimiento.<br /><br /><strong>La noticia fue confirmada por el Colegio Médico</strong>, organismo que destacó el compromiso de la profesional con la salud pública y lamentó su partida mediante una publicación en Facebook.<br /><br /><strong>“Su partida enluta a la comunidad médica y, especialmente, a sus compañeros y compañeras de trabajo y de la agrupación MGZ Chile</strong>, con quienes compartió su vocación de servicio y compromiso con la salud de la comunidad desde la atención primaria”, indicaron desde el gremio.<br /><br />A las muestras de pesar también se sumó el jefe comunal, quien manifestó su solidaridad con el entorno cercano de la joven médica.<br /><br />“Quiero expresar nuestras sinceras condolencias a su familia, a sus amigos, a sus colegas de trabajo”, señaló Vásquez.<br /><br />Oriunda de Concepción, Schulten realizó sus estudios escolares en el Colegio Alemán y posteriormente cursó su formación profesional en la Universidad San Sebastián.<br /><br />Actualmente, se encontraba en Etapa de Destinación y Formación (EDF) en el Cesfam SAR Dr. Juan Cartes Arias de Lota, establecimiento desde el cual también dedicaron palabras en su memoria.<br /><br />“Agradecemos su vocación de servicio, su entrega y el recuerdo humano que deja en quienes tuvieron la dicha de conocerla y compartir con ella”, señaló el recinto asistencial a través de Facebook.</p>\n<p>The post <a href=\"https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/\" rel=\"nofollow\">Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p><strong>Daniela Aránguiz negó haber perdido la disputa judicial con la tarotista Sonia Valenzuela</strong>, quien la había querellado por injurias y calumnias. <strong>La exintegrante de &#8220;Mekano&#8221; aseguró que ambas llegaron a un acuerdo que contempla disculpas públicas en Instagram.</strong></p>\n\n\n\n<p>La controversia terminó mediante una salida alternativa, luego de que el tribunal fallara a favor de Valenzuela. Sin embargo, la médium presentó el acuerdo como un triunfo y agradeció a sus seguidores por el apoyo, recogió <em>La Hora</em>. </p>\n\n\n\n<p><strong>&#8220;Así que gracias a todos y bueno, no quise seguir con un juicio porque adoro las vacaciones y quiero seguir con vacaciones, </strong>así que muchas gracias a todos mis seguidores que estaban muy atentos a lo que estaba buscando. ¡Ganamos!&#8221;, expresó.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>Daniela Aránguiz explica el acuerdo judicial</strong></h2>\n\n\n\n<p>Desde el jardín de su casa, Aránguiz publicó un video para responder a quienes interpretaron el desenlace como una derrota judicial.</p>\n\n\n\n<p><strong>&#8220;Ella no me ganó ni un juicio, nosotras llegamos a un acuerdo y el acuerdo es que tengo que pedirle disculpas públicas en mi Instagram&#8221;</strong>, explicó la ex panelista de &#8220;Only Fama&#8221;.</p>\n\n\n\n<p>Además, detalló que Valenzuela exigió que las disculpas fueran publicadas en su cuenta verificada y no en su perfil privado.</p>\n\n\n\n<p><strong>&#8220;Ella pidió que tenía que ser mi Instagram verificado, porque yo tengo otro que es familiar, que es privado, </strong>entonces me dijo ella tiene que ser el Instagram verificado y me tiene que etiquetar, o sea yo la tengo etiqueta, al final le voy a dar publicidad por 10 días, le van a subir los seguidores y yo creo que eso es lo que ella quería&#8221;, señaló.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong>La respuesta de Aránguiz a Sonia Valenzuela</strong></h2>\n\n\n\n<p>La exintegrante de &#8220;Mekano&#8221; insistió en que no considera haber salido derrotada del proceso judicial. Asimismo, cuestionó que la tarotista presentara el acuerdo como una victoria.</p>\n\n\n\n<p><strong>&#8220;Ella no me ganó, porque ni presa estoy ni tampoco me sacó ni un peso&#8221;</strong>, afirmó.</p>\n\n\n\n<p>Finalmente, Aránguiz explicó que sus dichos se originaron en su molestia por declaraciones de Valenzuela sobre Javiera. &#8220;Me dolió mucho que haya dicho lo que dijo de la Javiera porque siento que ella está en otro plano, que descanse en paz y quizás por defender a gente me pasan estas cosas&#8221;, concluyó.</p>\n\n\n\n<p></p>\n<p>The post <a href=\"https://www.lanacion.cl/ni-presa-estoy-ni-tampoco-me-saco-ni-un-peso-daniela-aranguiz-apunto-contra-tarotista-que-la-demando/\" rel=\"nofollow\">&#8220;Ni presa estoy ni tampoco me sacó ni un peso&#8221;: Daniela Aránguiz apuntó contra tarotista que la demandó</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=423202",
-      "link": "https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/",
+      "id": "https://www.lanacion.cl/?p=423358",
+      "link": "https://www.lanacion.cl/ni-presa-estoy-ni-tampoco-me-saco-ni-un-peso-daniela-aranguiz-apunto-contra-tarotista-que-la-demando/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/"
+          "href": "https://www.lanacion.cl/ni-presa-estoy-ni-tampoco-me-saco-ni-un-peso-daniela-aranguiz-apunto-contra-tarotista-que-la-demando/"
         }
       ],
-      "published": "Mon, 14 Dec 2026 12:39:32 +0000",
+      "published": "Tue, 15 Dec 2026 14:47:05 +0000",
       "published_parsed": [
         2026,
         12,
+        15,
         14,
-        12,
-        39,
-        32,
-        0,
-        348,
+        47,
+        5,
+        1,
+        349,
         0
       ],
-      "summary": "<p>Diversas muestras de pesar y condolencias ha generado entre la comunidad médica de la Región del Biobío el fallecimiento de Katia Schulten, profesional de 29 años que desarrollaba su labor en la atención primaria de salud en la comuna de Lota.La joven doctora murió durante las últimas horas en Brasil, país en el que se [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/\" rel=\"nofollow\">Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Daniela Aránguiz negó haber perdido la disputa judicial con la tarotista Sonia Valenzuela, quien la había querellado por injurias y calumnias. La exintegrante de &#8220;Mekano&#8221; aseguró que ambas llegaron a un acuerdo que contempla disculpas públicas en Instagram. La controversia terminó mediante una salida alternativa, luego de que el tribunal fallara a favor de Valenzuela. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/ni-presa-estoy-ni-tampoco-me-saco-ni-un-peso-daniela-aranguiz-apunto-contra-tarotista-que-la-demando/\" rel=\"nofollow\">&#8220;Ni presa estoy ni tampoco me sacó ni un peso&#8221;: Daniela Aránguiz apuntó contra tarotista que la demandó</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Diversas muestras de pesar y condolencias ha generado entre la comunidad médica de la Región del Biobío el fallecimiento de Katia Schulten, profesional de 29 años que desarrollaba su labor en la atención primaria de salud en la comuna de Lota.La joven doctora murió durante las últimas horas en Brasil, país en el que se [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/pesar-en-lota-por-muerte-de-medica-de-29-anos-durante-vacaciones-en-brasil/\" rel=\"nofollow\">Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Daniela Aránguiz negó haber perdido la disputa judicial con la tarotista Sonia Valenzuela, quien la había querellado por injurias y calumnias. La exintegrante de &#8220;Mekano&#8221; aseguró que ambas llegaron a un acuerdo que contempla disculpas públicas en Instagram. La controversia terminó mediante una salida alternativa, luego de que el tribunal fallara a favor de Valenzuela. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/ni-presa-estoy-ni-tampoco-me-saco-ni-un-peso-daniela-aranguiz-apunto-contra-tarotista-que-la-demando/\" rel=\"nofollow\">&#8220;Ni presa estoy ni tampoco me sacó ni un peso&#8221;: Daniela Aránguiz apuntó contra tarotista que la demandó</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
@@ -169,52 +159,47 @@
           "label": null
         },
         {
-          "term": "Internacional",
+          "term": "Nación Indiscreta",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Nacional",
+          "term": "Vanguardia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Brasil",
+          "term": "acuerdo judicial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Lota",
+          "term": "Daniela Aránguiz",
           "scheme": null,
           "label": null
         },
         {
-          "term": "médica",
+          "term": "farándula chilena",
           "scheme": null,
           "label": null
         },
         {
-          "term": "muerte",
+          "term": "querella",
           "scheme": null,
           "label": null
         },
         {
-          "term": "pesar",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "vacaciones",
+          "term": "Sonia Valenzuela",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil",
+      "title": "“Ni presa estoy ni tampoco me sacó ni un peso”: Daniela Aránguiz apuntó contra tarotista que la demandó",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Pesar en Lota por muerte de médica de 29 años durante vacaciones en Brasil"
+        "value": "“Ni presa estoy ni tampoco me sacó ni un peso”: Daniela Aránguiz apuntó contra tarotista que la demandó"
       }
     }
   },
@@ -243,55 +228,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261214",
-      "df_fechapl": "Lunes 14 de diciembre de 2026",
+      "df_fechap": "20261215",
+      "df_fechapl": "Martes 15 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261214/imag/foto_0000000820261214092353/AlexParnasCentrodeInnovacinUCAnacletoAngelini2_edi.jpg",
-      "df_horap": "09:20",
-      "df_tagnames": "Innovación,Ciencia,Centro de Innovación UC,singapur",
-      "df_ts": "20261214092353",
+      "df_foto600": "/noticias/site/artic/20261215/imag/foto_0000000320261215152051/quebrada_blanca.jpeg",
+      "df_horap": "15:15",
+      "df_tagnames": "empresas,Minera,Minería,Teck,Quebrada Blanca,regulador",
+      "df_ts": "20261215152051",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261214/pags/20261214092353.html",
-      "link": "http://www.df.cl/df-lab-opinion-mirar-chile-en-singapur",
+      "id": "http://www.df.cl/noticias/site/artic/20261215/pags/20261215152051.html",
+      "link": "http://www.df.cl/empresas/mineria/regulador-chileno-acusa-a-teck-por-incumplir-seguridad-en-relaves-de-mina",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/df-lab-opinion-mirar-chile-en-singapur"
+          "href": "http://www.df.cl/empresas/mineria/regulador-chileno-acusa-a-teck-por-incumplir-seguridad-en-relaves-de-mina"
         }
       ],
-      "published": "Mon, 14 Dec 2026 12:28:36 GMT",
+      "published": "Tue, 15 Dec 2026 18:38:34 GMT",
       "published_parsed": [
         2026,
         12,
-        14,
-        12,
-        28,
-        36,
-        0,
-        348,
+        15,
+        18,
+        38,
+        34,
+        1,
+        349,
         0
       ],
-      "summary": "\"La primera lección es la continuidad. Desde 1991, Singapur financia la investigación con planes quinquenales que sobreviven a los ciclos políticos\".",
+      "summary": "Presuntas infracciones van desde modificaciones no autorizadas y supervisión deficiente hasta la falta de controles de seguridad, según resoluciones fechadas en agosto y septiembre de 2026.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "\"La primera lección es la continuidad. Desde 1991, Singapur financia la investigación con planes quinquenales que sobreviven a los ciclos políticos\"."
+        "value": "Presuntas infracciones van desde modificaciones no autorizadas y supervisión deficiente hasta la falta de controles de seguridad, según resoluciones fechadas en agosto y septiembre de 2026."
       },
       "tags": [
         {
-          "term": "DF LAB",
+          "term": "Empresas",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "DF Lab Opinión/ Mirar Chile en Singapur",
+      "title": "Sernageomin acusa a Teck por incumplir seguridad en relaves de mina Quebrada Blanca",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "DF Lab Opinión/ Mirar Chile en Singapur"
+        "value": "Sernageomin acusa a Teck por incumplir seguridad en relaves de mina Quebrada Blanca"
       }
     }
   },
@@ -317,13 +302,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Pablo Velozo",
+      "author": "Franco López",
       "author_detail": {
-        "name": "Pablo Velozo"
+        "name": "Franco López"
       },
       "authors": [
         {
-          "name": "Pablo Velozo"
+          "name": "Franco López"
         }
       ],
       "content": [
@@ -331,131 +316,166 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El francés <strong>Frédéric Vasseur</strong> anunció este lunes su dimisión<strong> &#8220;por motivos personales&#8221; </strong>como director de equipo y director general <strong>de la escudería Ferrari de Fórmula 1</strong>, después de cuatro temporadas al frente del equipo, entre 2023 y 2026.</p>\n<p>&#8220;Ferrari anuncia que ha aceptado la dimisión de Frédéric Vasseur de su cargo como director del equipo y director general de la Scuderia Ferrari HP,<span class=\"destacador\"> con efecto inmediato&#8221;</span>, anunció la marca de Maranello en un comunicado.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/12/fia-elimina-el-limite-de-edad-para-postular-a-sus-cargos-y-sulayem-podra-seguir-presentandose.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/12/fia-elimina-el-limite-de-edad-para-postular-a-sus-cargos-y-sulayem-podra-seguir-presentandose.shtml\">FIA elimina el límite de edad para postular a sus cargos y Sulayem podrá seguir presentándose</a>\n\t\t<span style=\"display: none;\">Sábado 12 Diciembre, 2026 | 18:39</span>\n\t</div>\n</div>\n<p>Por tanto, Vasseur cierra una etapa de cuatro años (2023-2026) en la escudería italiana, después de que sustituyera a Mattia Binotto, con 8 victorias en Grandes Premios hasta el cierre de la temporada 2026 en Abu Dabi, <span class=\"destacador\">con tensión interna entre pilotos, y sin títulos de Constructores ni Pilotos.</span></p>\n<p>El ingeniero, de 58 años, explicó que deja Ferrari &#8220;por motivos personales&#8221;. &#8220;Me gustaría dar las gracias a Ferrari por la confianza que ha depositado en mí, a todas las personas con las que he tenido el privilegio de trabajar y a los &#8216;tifosi&#8217; por su apoyo.<strong> Llevaré esta experiencia conmigo y le deseo a Ferrari todo lo mejor para el futuro&#8221;</strong>, expresó.</p>\n<p><strong>John Elkann</strong>, presidente de Ferrari, agradeció a Vasseur &#8220;su dedicación y su contribución&#8221; durante los últimos cuatro años al frente de la &#8216;Scuderia&#8217;.<strong> &#8220;Respetamos su decisión y le deseamos lo mejor para el futuro&#8221;</strong>, agregó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/10/aston-martin-oficializa-a-wheatley-como-nuevo-director-de-equipo-de-f1-se-reencuentra-con-newey.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/10/aston-martin-oficializa-a-wheatley-como-nuevo-director-de-equipo-de-f1-se-reencuentra-con-newey.shtml\">Aston Martin oficializa a Wheatley como nuevo director de equipo de F1: se reencuentra con Newey</a>\n\t\t<span style=\"display: none;\">Jueves 10 Diciembre, 2026 | 19:10</span>\n\t</div>\n</div>\n<p>&#8220;Creo firmemente en el talento y la experiencia de las personas que forman parte de Ferrari. Todos somos plenamente conscientes de las expectativas de quienes aman a Ferrari, y compartimos con nuestros &#8216;tifosi&#8217; la misma pasión y ambición por construir un equipo ganador, en consonancia con las mejores tradiciones de Ferrari&#8221;, señaló Elkann.</p>\n<p>Ahora será <span class=\"destacador\">Benedetto Vigna, director ejecutivo de Ferrari, quien asuma de forma interina las funciones que desempeñaba el francés</span>, supervisando &#8220;todas las actividades del equipo de cara a la temporada 2027&#8221;.</p>\n<p>Y es que el proceso de selección del nuevo director del equipo de Ferrari tendrá en cuenta candidatos &#8220;tanto internos como externos&#8221; y comenzará &#8220;de inmediato&#8221; para concluir antes del inicio del próximo Campeonato del Mundo, que arrancará de manera oficial con el primer Gran Premio en Baréin, del 12 al 14 de marzo de 2027, aunque el primer y único test de la categoría se llevará a cabo, también en Sakhir, del 24 al 27 de febrero.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\" rel=\"nofollow\">Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por &quot;motivos personales&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p><strong>Colette Kress</strong> quizás no resonaba mucho fuera de los aficionados al mundo de Nvidia, pero su nombre tomó protagonismo global tras la estrepitosa caída de Jensen Huang como CEO y presidente del mayor diseñador de chips de IA en el mundo.</p>\n<p>El despido de Jensen -una de las mayores fortunas del mundo- sucedió luego que se revelara su infidelidad con Alice Huang, una empresaria china acusada de espiar para el gigante asiático e intentar desviar chips de frontera a territorio chino. A eso se sumó un segundo romance extramatrimonial con una alta directiva de Nvidia que reportaba directo al CEO.</p>\n<p>Y con esa salida, Colette -vicepresidenta ejecutiva y directora financiera- fue nombrada CEO interina, lo que días después conllevó el pago de jugosos bonos en efectivo y acciones.</p>\n<h2>Fortuna de Colette Kress</h2>\n<p>Kress es una analista financiera que, antes de llegar a Nvidia, trabajó 13 años en Microsoft. En septiembre de 2013 llegó a la empresa que, tiempo después, lideró aunque solo fuera por casi dos semanas.</p>\n<p><a href=\"https://www.forbes.com/profile/colette-kress/\" rel=\"noopener\" target=\"_blank\">Forbes</a> estima su fortuna en unos US$1,2 mil millones de dólares.</p>\n<p>Según un artículo de <a href=\"https://www.infobae.com/tecno/2026/12/14/como-colette-kress-se-convirtio-multimillonaria-tras-llegar-a-nvidia-como-ceo-y-vender-acciones/\" rel=\"noopener\" target=\"_blank\">Infobae,</a> a marzo de 2026, la ejecutiva poseía más de 4,44 millones de acciones de Nvidia, luego que a lo largo del tiempo, casi el 90% de las compensaciones anuales se les pagara en papeles de la tecnologíca.</p>\n<p>Solo en el año fiscal 2026 de la empresa, su compensación regular fue de US$14,3 milones, mientras que <strong>su salario base ascendía a US$900 mil dólares,</strong> equivalentes a unos $76 millones de pesos chilenos al mes.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/nvidia-se-desinfla-y-llega-a-minimos-de-mas-de-ano-y-medio-tras-repunte-por-el-retorno-de-jensen-huang.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/nvidia-se-desinfla-y-llega-a-minimos-de-mas-de-ano-y-medio-tras-repunte-por-el-retorno-de-jensen-huang.shtml\">Nvidia se desinfla y llega a mínimos de más de año y medio tras repunte por el retorno de Jensen Huang</a>\n\t\t<span style=\"display: none;\">Viernes 11 Diciembre, 2026 | 17:23</span>\n\t</div>\n</div>\n<p>Luego, el 11 de noviembre el Consejo decidió la salida de Jensen y Kress quedó como CEO interina, mientras la compañía buscaba a un nuevo gerente general. La búsqueda duró poco ya que a los 11 días después -sumado un desplome en bolsa y telefonazos desde la Casa Blanca-, Huang volvió a tomar las riendas de la compañía tanto como CEO y presidente.</p>\n<h2>Bonos</h2>\n<p>Para Colette, esto significó volver a sus labores de directora financiera, pero también el pago de, por una parte, <strong>un paquete de US$20,2 millones de dólares,</strong> dividido en US$250 mil en efectivo y US$20 millones en acciones restringidas que se entregaran en cuotas trimestrales durante dos años, siempre que siga en la empresa, según reveló Infobae.</p>\n<p>También se suma <strong>un bono de US$15 millones</strong> para que continuara como vicepresidenta ejecutiva y directoria financiera.</p>\n<p>Finalmente, Colette Kress liquidó 7.451 acciones de Nvidia el 10 de diciembre de 2026 a precios entre US$130,84 y US$132,28 por papel, según un plan automático ya adoptado en junio. Desde el citado medio remarcaron que la ejecutiva sigue conservando más de 4,9 millones de acciones entre su propiedad personal, fideicomisos y una sociedad de responsabilidad limitada. </p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml\" rel=\"nofollow\">Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7052585",
-      "link": "https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml",
+      "id": "https://www.biobiochile.cl/?p=7054631",
+      "link": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml"
+          "href": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml"
         }
       ],
-      "published": "Mon, 14 Dec 2026 12:44:29 +0000",
+      "published": "Tue, 15 Dec 2026 18:32:39 +0000",
       "published_parsed": [
         2026,
         12,
-        14,
-        12,
-        44,
-        29,
-        0,
-        348,
+        15,
+        18,
+        32,
+        39,
+        1,
+        349,
         0
       ],
-      "summary": "<p>El francés Frédéric Vasseur anunció este lunes su dimisión &#8220;por motivos personales&#8221; como director de equipo y director general de la escudería Ferrari de Fórmula 1, después de cuatro temporadas al frente del equipo, entre 2023 y 2026. &#8220;Ferrari anuncia que ha aceptado la dimisión de Frédéric Vasseur de su cargo como director del equipo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\" rel=\"nofollow\">Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por &quot;motivos personales&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Colette Kress quizás no resonaba mucho fuera de los aficionados al mundo de Nvidia, pero su nombre tomó protagonismo global tras la estrepitosa caída de Jensen Huang como CEO y presidente del mayor diseñador de chips de IA en el mundo. El despido de Jensen -una de las mayores fortunas del mundo- sucedió luego que &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml\" rel=\"nofollow\">Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El francés Frédéric Vasseur anunció este lunes su dimisión &#8220;por motivos personales&#8221; como director de equipo y director general de la escudería Ferrari de Fórmula 1, después de cuatro temporadas al frente del equipo, entre 2023 y 2026. &#8220;Ferrari anuncia que ha aceptado la dimisión de Frédéric Vasseur de su cargo como director del equipo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/especial/bio-bio-tuercas/noticias/2026/12/14/remezon-en-ferrari-frederic-vasseur-renuncia-a-la-direccion-del-equipo-por-motivos-personales.shtml\" rel=\"nofollow\">Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por &quot;motivos personales&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Colette Kress quizás no resonaba mucho fuera de los aficionados al mundo de Nvidia, pero su nombre tomó protagonismo global tras la estrepitosa caída de Jensen Huang como CEO y presidente del mayor diseñador de chips de IA en el mundo. El despido de Jensen -una de las mayores fortunas del mundo- sucedió luego que &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/colette-kress-la-ejecutiva-que-fue-ceo-de-nvidia-por-11-dias-y-se-embolso-millones-de-dolares.shtml\" rel=\"nofollow\">Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Motor",
+          "term": "Actualidad Económica",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Notas",
+          "term": "Empresas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Automovilismo",
+          "term": "acciones de Nvidia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Benedetto Vigna.",
+          "term": "Acciones restringidas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Bío Bío Tuercas",
+          "term": "acciones tecnológicas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "deporte motor",
+          "term": "bonos Corporativos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Dimisión de Vasseur",
+          "term": "CEO interina",
           "scheme": null,
           "label": null
         },
         {
-          "term": "director de equipo",
+          "term": "chips de IA",
           "scheme": null,
           "label": null
         },
         {
-          "term": "escudería Ferrari",
+          "term": "chips de inteligencia artificial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ferrari",
+          "term": "Colette Kress",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fórmula 1",
+          "term": "Compensación ejecutiva",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Frédéric Vasseur",
+          "term": "directora financiera",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gran Premio",
+          "term": "economía digital",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Italia",
+          "term": "ejecutivos tecnológicos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "John Elkann",
+          "term": "empresas tecnológicas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Maranello",
+          "term": "Fortuna de Colette Kress",
           "scheme": null,
           "label": null
         },
         {
-          "term": "temporada 2027",
+          "term": "fortuna personal",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "industria tecnologica",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "inteligencia artificial",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Jensen Huang",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Microsoft",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Nvidia",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Salario ejecutivo",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Venta de acciones Nvidia",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\"",
+      "title": "Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Remezón en Ferrari: Frédéric Vasseur renuncia a la dirección del equipo por \"motivos personales\""
+        "value": "Colette Kress: la ejecutiva que fue CEO de Nvidia por 11 días y se embolsó millones de dólares"
       }
     }
   }
