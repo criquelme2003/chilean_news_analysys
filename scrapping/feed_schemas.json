@@ -20,67 +20,57 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Sebastián Palma",
+      "author": "Felipe Betancour",
       "author_detail": {
-        "name": "Sebastián Palma"
+        "name": "Felipe Betancour"
       },
       "authors": [
         {
-          "name": "Sebastián Palma"
+          "name": "Felipe Betancour"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1836381",
-      "link": "https://www.theclinic.cl/2026/12/19/la-fiesta-de-navidad-esta-en-problemas-menos-regalos-por-recesion-familias-con-menos-ninos-y-una-celebracion-que-despierta-mas-nostalgia-que-alegria/",
+      "id": "https://www.theclinic.cl/?p=1836415",
+      "link": "https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/19/la-fiesta-de-navidad-esta-en-problemas-menos-regalos-por-recesion-familias-con-menos-ninos-y-una-celebracion-que-despierta-mas-nostalgia-que-alegria/"
+          "href": "https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/"
         }
       ],
-      "published": "Sat, 19 Dec 2026 21:14:11 +0000",
+      "published": "Sun, 20 Dec 2026 20:46:00 +0000",
       "published_parsed": [
         2026,
         12,
-        19,
-        21,
-        14,
-        11,
-        5,
-        353,
+        20,
+        20,
+        46,
+        0,
+        6,
+        354,
         0
       ],
-      "summary": "<p>La Navidad es una fecha que despierta más nostalgia (38%) que alegría (29%) entre los chilenos, según la última encuesta Cadem. A las restricciones económicas de este año se suman transformaciones: los cambios en la composición de las familias, la ausencia de niños en las celebraciones y la dificultad de los adultos para reencontrarse con aquello que hacía especial esta fecha durante su infancia.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/19/la-fiesta-de-navidad-esta-en-problemas-menos-regalos-por-recesion-familias-con-menos-ninos-y-una-celebracion-que-despierta-mas-nostalgia-que-alegria/\">La fiesta de Navidad está en problemas: menos regalos por recesión, familias con menos niños y una celebración que despierta más nostalgia que alegría</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Tras la visita inspectiva encabezada por el ministro de Minería, Daniel Mas, la compañía informó que espera detener prontamente las descargas hacia el estero San Francisco. Sin embargo, advirtió que su planta aún presenta vulnerabilidades y que los deshielos se extenderán durante las próximas semanas.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/\">“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La Navidad es una fecha que despierta más nostalgia (38%) que alegría (29%) entre los chilenos, según la última encuesta Cadem. A las restricciones económicas de este año se suman transformaciones: los cambios en la composición de las familias, la ausencia de niños en las celebraciones y la dificultad de los adultos para reencontrarse con aquello que hacía especial esta fecha durante su infancia.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/19/la-fiesta-de-navidad-esta-en-problemas-menos-regalos-por-recesion-familias-con-menos-ninos-y-una-celebracion-que-despierta-mas-nostalgia-que-alegria/\">La fiesta de Navidad está en problemas: menos regalos por recesión, familias con menos niños y una celebración que despierta más nostalgia que alegría</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Tras la visita inspectiva encabezada por el ministro de Minería, Daniel Mas, la compañía informó que espera detener prontamente las descargas hacia el estero San Francisco. Sin embargo, advirtió que su planta aún presenta vulnerabilidades y que los deshielos se extenderán durante las próximas semanas.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/\">“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Tendencias",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "fiestas de fin de año",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "navidad",
+          "term": "Ciudad",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "La fiesta de Navidad está en problemas: menos regalos por recesión, familias con menos niños y una celebración que despierta más nostalgia que alegría",
+      "title": "“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "La fiesta de Navidad está en problemas: menos regalos por recesión, familias con menos niños y una celebración que despierta más nostalgia que alegría"
+        "value": "“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería"
       }
     }
   },
@@ -248,55 +238,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261219",
-      "df_fechapl": "Sábado 19 de diciembre de 2026",
+      "df_fechap": "20261220",
+      "df_fechapl": "Domingo 20 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261219/imag/foto_0000001320261219133044/Aton_1218624.jpg",
-      "df_horap": "21:00",
-      "df_tagnames": "Política,Cambio de gabinete,José Antonio Kast,Jorge Quiroz,gobierno",
-      "df_ts": "20261219133044",
+      "df_foto600": "/noticias/site/artic/20261220/imag/foto_0000000720261220210927.jpg",
+      "df_horap": "21:05",
+      "df_tagnames": "medioambiente,desastre,Anglo American,Chile,Minería,contaminación,Agua",
+      "df_ts": "20261220210927",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261219/pags/20261219133044.html",
-      "link": "http://www.df.cl/df-mas/politica/el-fin-del-primer-tiempo-de-quiroz-y-otros-coletazos-del-cambio-de",
+      "id": "http://www.df.cl/noticias/site/artic/20261220/pags/20261220210927.html",
+      "link": "http://www.df.cl/empresas/energia/paralizacion-de-la-mina-estiman-impacto-productivo-de-casi-us-80-millones",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/df-mas/politica/el-fin-del-primer-tiempo-de-quiroz-y-otros-coletazos-del-cambio-de"
+          "href": "http://www.df.cl/empresas/energia/paralizacion-de-la-mina-estiman-impacto-productivo-de-casi-us-80-millones"
         }
       ],
-      "published": "Sat, 19 Dec 2026 16:58:33 GMT",
+      "published": "Mon, 21 Dec 2026 00:42:18 GMT",
       "published_parsed": [
         2026,
         12,
-        19,
-        16,
-        58,
-        33,
-        5,
-        353,
+        21,
+        0,
+        42,
+        18,
+        0,
+        355,
         0
       ],
-      "summary": "En dos semanas se ha quitado de en medio a dos ministros y rivales. Un tercero perdió una de las dos carteras que tenía y otro biministro estaría en la lista corta del próximo cambio de gabinete. Que ahora el ministro de Hacienda tenga que ceder poder ante la irrupción de Diego Schalper (Trabajo), Ximena Rincón (Economía) y Guillermo Ramírez (Energía) es una de las tantas derivadas del último cambio de gabinete… que pronto será seguido por otro más.",
+      "summary": "El director ejecutivo de Núcleo Minero, Álvaro Merino, estima que la detención de diez días de la operación implicaría una menor producción de unas 6.400 toneladas de cobre.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "En dos semanas se ha quitado de en medio a dos ministros y rivales. Un tercero perdió una de las dos carteras que tenía y otro biministro estaría en la lista corta del próximo cambio de gabinete. Que ahora el ministro de Hacienda tenga que ceder poder ante la irrupción de Diego Schalper (Trabajo), Ximena Rincón (Economía) y Guillermo Ramírez (Energía) es una de las tantas derivadas del último cambio de gabinete… que pronto será seguido por otro más."
+        "value": "El director ejecutivo de Núcleo Minero, Álvaro Merino, estima que la detención de diez días de la operación implicaría una menor producción de unas 6.400 toneladas de cobre."
       },
       "tags": [
         {
-          "term": "DF MAS",
+          "term": "Empresas",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "¿El fin del primer tiempo de Quiroz? (y otros coletazos del cambio de gabinete)",
+      "title": "Paralización de Los Bronces: estiman impacto productivo de casi US$ 80 millones y advierten de efectos en Codelco",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "¿El fin del primer tiempo de Quiroz? (y otros coletazos del cambio de gabinete)"
+        "value": "Paralización de Los Bronces: estiman impacto productivo de casi US$ 80 millones y advierten de efectos en Codelco"
       }
     }
   },
@@ -322,13 +312,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Lindy Sandoval",
+      "author": "Nicolás Díaz",
       "author_detail": {
-        "name": "Lindy Sandoval"
+        "name": "Nicolás Díaz"
       },
       "authors": [
         {
-          "name": "Lindy Sandoval"
+          "name": "Nicolás Díaz"
         }
       ],
       "content": [
@@ -336,86 +326,131 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><span class=\"destacador\">Estados Unidos concluyó que la agencia de inteligencia militar rusa, conocida como GRU, fue la responsable de las deflagraciones en una fábrica de explosivos militares en Serbia</span> el pasado 12 de diciembre, en las que murieron 14 personas, según The New York Times.</p>\n<p>El rotativo cita en su artículo a funcionarios estadounidenses y a un responsable de inteligencia aliado cercano a la investigación, que hablaron en condición de anonimato, y no aporta más detalles al respecto.</p>\n<p><strong>Las potentes detonaciones arrasaron la factoría de Prva Iskra y la localidad de Baric, destruyendo más de 2.000 edificios en un radio de dos kilómetros</strong>, según cálculos de la emisora británica BBC que recoge el diario serbio Danas.</p>\n<p>Además, más de cien edificios a una distancia de 375 metros han quedado totalmente arrasados, según esas estimaciones, y el portal informativo serbio kurir.rs afirma que cientos de familias han perdido sus hogares.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/europa/2026/12/14/serbia-declara-el-estado-de-desastre-por-explosion-que-dejo-14-muertos-y-pide-ayuda-a-la-ue.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/europa/2026/12/14/serbia-declara-el-estado-de-desastre-por-explosion-que-dejo-14-muertos-y-pide-ayuda-a-la-ue.shtml\">Serbia declara el estado de desastre por explosión que dejó 14 muertos y pide ayuda a la UE</a>\n\t\t<span style=\"display: none;\">Lunes 14 Diciembre, 2026 | 13:49</span>\n\t</div>\n</div>\n<p>Las explosiones también dejaron más de 1.700 heridos.</p>\n<p>En la fábrica se elaboraban explosivos químicos como el TNT, el hexógeno, el octógeno y la pentrita, muy contaminantes.</p>\n<p>A raíz del suceso, <strong>Serbia declaró el estado de desastre natural en Baric y pidió asistencia a la Unión Europea.</strong></p>\n<p>Las autoridades de Obrenovac, la ciudad de 65.000 habitantes a la que pertenece Baric, han alertado además de la presencia de formaldehído, un compuesto gaseoso muy irritante.</p>\n<p>El Ejecutivo serbio está en funciones a la espera de que se constituya uno nuevo tras las elecciones del pasado octubre, que fueron ganadas por mayoría absoluta por la Lista de Estudiantes, una candidatura anticorrupción creada por los universitarios que llevaban dos años protestando contra el anterior Gobierno nacionalista.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml\" rel=\"nofollow\">EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>La noche del domingo, distintos usuarios reportaron la <strong>aparición de un &#8220;ovni&#8221; sobre los cielos nocturnos de Iquique, Calama</strong> y otras ciudades del norte del país.</p>\n<p>El objeto <strong>pudo ser presenciado a simple vista debido a su alta luminosidad</strong> y su curiosa forma &#8220;triangular&#8221;, según describieron algunas personas.</p>\n<p>Sin embargo, el objeto volador no identificado estaría lejos de ser una nave visitante de otro planeta. De acuerdo con la <strong>Red Geocientífica de Chile</strong>, dicho &#8220;ovni&#8221; corresponde a un cohete chino.</p>\n<p>A través de su <a href=\"https://x.com/RedGeoChile/status/2134837348676329928\" rel=\"noopener\" target=\"_blank\">cuenta de X</a>, explicaron que <strong>el llamativo objeto luminoso se trata de Long March 8A, un cohete que fue lanzado a las 21:40</strong> (hora de Chile continental) de este domingo 20 de diciembre.</p>\n<p>Al mismo tiempo, indicaron que el &#8220;desplazamiento y comportamiento durante su trayectoria pueden generar efectos luminosos visibles desde grandes distancias&#8221;, agregando que el fenómeno pude ser apreciable desde el territorio chileno debido a &#8220;la <strong>interacción de los gases de escape con la atmósfera y la iluminación de los componentes del vehículo por la luz solar,</strong> especialmente cuando se encuentra a gran altitud&#8221;.</p>\n<p>De esta manera, se descartó que se tratase de un &#8220;meteorito&#8221;, como teorizaron algunos usuarios y, mucho menos, de un platillo volador.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#Ovni en #Iquique 22:35 aprox  #Cavancha ..luego unos minutos después q desapareció, pasa de cerro a mar una figura triangular gigante muy rápido&#8230; https://t.co/ZMojV1ur7V</p>\n<p>&mdash; MvrceloIQQ (@MarcelolNicolas) <a href=\"https://x.com/MarcelolNicolas/status/2134831677289517085?ref_src=twsrc%5Etfw\">December 21, 2026</a></p></blockquote>\n<p></p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#Iquique meteorito https://t.co/QuAdsAnJ1j</p>\n<p>&mdash; Luis Alejandro Lagos (@el_lucho_iqq) <a href=\"https://x.com/el_lucho_iqq/status/2134829783292711214?ref_src=twsrc%5Etfw\">December 21, 2026</a></p></blockquote>\n<p></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\" rel=\"nofollow\">Reportan avistamiento de &quot;ovni&quot; en ciudades del norte de Chile: se trataría de cohete chino</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7060182",
-      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml",
+      "id": "https://www.biobiochile.cl/?p=7060601",
+      "link": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml"
+          "href": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml"
         }
       ],
-      "published": "Sun, 20 Dec 2026 03:41:20 +0000",
+      "published": "Mon, 21 Dec 2026 03:48:55 +0000",
       "published_parsed": [
         2026,
         12,
-        20,
+        21,
         3,
-        41,
-        20,
-        6,
-        354,
+        48,
+        55,
+        0,
+        355,
         0
       ],
-      "summary": "<p>el pasado 12 de diciembre, en las que murieron 14 personas, según The New York Times. El rotativo cita en su artículo a funcionarios estadounidenses y a un responsable de inteligencia aliado cercano a la investigación, que hablaron en condición de anonimato, y no aporta más detalles al respecto. Las potentes detonaciones arrasaron la factoría &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml\" rel=\"nofollow\">EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>La noche del domingo, distintos usuarios reportaron la aparición de un &#8220;ovni&#8221; sobre los cielos nocturnos de Iquique, Calama y otras ciudades del norte del país. El objeto pudo ser presenciado a simple vista debido a su alta luminosidad y su curiosa forma &#8220;triangular&#8221;, según describieron algunas personas. Sin embargo, el objeto volador no identificado &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\" rel=\"nofollow\">Reportan avistamiento de &quot;ovni&quot; en ciudades del norte de Chile: se trataría de cohete chino</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>el pasado 12 de diciembre, en las que murieron 14 personas, según The New York Times. El rotativo cita en su artículo a funcionarios estadounidenses y a un responsable de inteligencia aliado cercano a la investigación, que hablaron en condición de anonimato, y no aporta más detalles al respecto. Las potentes detonaciones arrasaron la factoría &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/20/eeuu-apunta-a-inteligencia-militar-rusa-por-explosiones-que-dejaron-14-muertos-en-serbia-segun-el-nyt.shtml\" rel=\"nofollow\">EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>La noche del domingo, distintos usuarios reportaron la aparición de un &#8220;ovni&#8221; sobre los cielos nocturnos de Iquique, Calama y otras ciudades del norte del país. El objeto pudo ser presenciado a simple vista debido a su alta luminosidad y su curiosa forma &#8220;triangular&#8221;, según describieron algunas personas. Sin embargo, el objeto volador no identificado &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\" rel=\"nofollow\">Reportan avistamiento de &quot;ovni&quot; en ciudades del norte de Chile: se trataría de cohete chino</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "EE.UU.",
+          "term": "Curiosidades",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Estados Unidos",
+          "term": "Región de Tarapacá",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gru",
+          "term": "Astronomía",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Prva Iskra",
+          "term": "Avistamiento de ovnis",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Rusia",
+          "term": "Calama",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Serbia",
+          "term": "cohete chino",
           "scheme": null,
           "label": null
         },
         {
-          "term": "The New York Times",
+          "term": "Cohetes chinos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Unión Europea",
+          "term": "Exploración Espacial",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Fenómeno luminoso",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "gases de escape",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Iquique",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Lanzamiento espacial",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Long March 8A",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Norte de Chile",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Ovni en Chile",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Red Geocientífica de Chile",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Reingreso atmosférico",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT",
+      "title": "Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "EEUU apunta a inteligencia militar rusa por explosiones que dejaron 14 muertos en Serbia, según el NYT"
+        "value": "Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino"
       }
     }
   }
