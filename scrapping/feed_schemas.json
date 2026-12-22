@@ -20,57 +20,62 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Felipe Betancour",
+      "author": "Marcelo Silva",
       "author_detail": {
-        "name": "Felipe Betancour"
+        "name": "Marcelo Silva"
       },
       "authors": [
         {
-          "name": "Felipe Betancour"
+          "name": "Marcelo Silva"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1836415",
-      "link": "https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/",
+      "id": "https://www.theclinic.cl/?p=1836899",
+      "link": "https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/"
+          "href": "https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/"
         }
       ],
-      "published": "Sun, 20 Dec 2026 20:46:00 +0000",
+      "published": "Tue, 22 Dec 2026 02:57:01 +0000",
       "published_parsed": [
         2026,
         12,
-        20,
-        20,
-        46,
-        0,
-        6,
-        354,
+        22,
+        2,
+        57,
+        1,
+        1,
+        356,
         0
       ],
-      "summary": "<p>Tras la visita inspectiva encabezada por el ministro de Minería, Daniel Mas, la compañía informó que espera detener prontamente las descargas hacia el estero San Francisco. Sin embargo, advirtió que su planta aún presenta vulnerabilidades y que los deshielos se extenderán durante las próximas semanas.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/\">“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>La Cámara también rechazó la capitalización de Televisión Nacional de Chile (TVN). El Senado proponía reponerla y elevar su monto de 3 a 15 millones de dólares. El reajuste de 4,6%, en dos tramos, se mantuvo como lo había definido la Cámara, al igual que los beneficios para los funcionarios y el sector pasivo. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/\">Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Tras la visita inspectiva encabezada por el ministro de Minería, Daniel Mas, la compañía informó que espera detener prontamente las descargas hacia el estero San Francisco. Sin embargo, advirtió que su planta aún presenta vulnerabilidades y que los deshielos se extenderán durante las próximas semanas.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/20/estamos-haciendo-todo-lo-posible-con-todos-los-recursos-disponibles-anglo-american-aborda-la-emergencia-en-los-bronces-tras-visita-del-ministro-de-mineria/\">“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>La Cámara también rechazó la capitalización de Televisión Nacional de Chile (TVN). El Senado proponía reponerla y elevar su monto de 3 a 15 millones de dólares. El reajuste de 4,6%, en dos tramos, se mantuvo como lo había definido la Cámara, al igual que los beneficios para los funcionarios y el sector pasivo. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/\">Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Ciudad",
+          "term": "Negocios",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "reajuste al sector público",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería",
+      "title": "Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "“Estamos haciendo todo lo posible, con todos los recursos disponibles”: Anglo American aborda la emergencia en Los Bronces tras visita del ministro de Minería"
+        "value": "Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales"
       }
     }
   },
@@ -96,13 +101,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Natalia Hess",
+      "author": "Patricia Schüller Gamboa",
       "author_detail": {
-        "name": "Natalia Hess"
+        "name": "Patricia Schüller Gamboa"
       },
       "authors": [
         {
-          "name": "Natalia Hess"
+          "name": "Patricia Schüller Gamboa"
         }
       ],
       "content": [
@@ -110,106 +115,86 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Arica cuenta con distintos espacios dedicados a la entretención infantil, ideales para disfrutar de actividades recreativas junto a los más pequeños. Desde parques con camas elásticas hasta centros de juegos electrónicos, la ciudad ofrece alternativas para compartir en familia.&nbsp;</p>\n\n\n\n<p>Por lo que, si buscas <strong><a href=\"https://www.lanacion.cl/que-hacer-en-arica-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Arica,</a></strong> te presentamos cuatro lugares que puedes visitar con opciones de diversión para niños y niñas.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-arica-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Arica:</a> descubre espacios de entretención con juegos y actividades recreativas</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Magic Kids Club</strong></h3>\n\n\n\n<p><strong>Dirección: Av. Chile 1204, Arica, Arica y Parinacota.</strong></p>\n\n\n\n<p>Magic Kids Club es un centro de entretención infantil que busca ofrecer experiencias recreativas para niños y niñas. El recinto también cuenta con alternativas para celebrar cumpleaños y una cafetería para acompañar las visitas familiares.</p>\n\n\n\n<p>Además, dispone de un sistema de inscripción de socios que permite agilizar el ingreso al establecimiento.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DNu8zRGXK__/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DNu8zRGXK__/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Magic Kids Club (@magickids.arica)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Trampoline Planet Arica</strong></h3>\n\n\n\n<p><strong>Dirección: Avenida Santa María 2426, Arica.</strong></p>\n\n\n\n<p>Trampoline Planet Arica es un parque de entretención bajo techo enfocado en actividades que combinan movimiento y diversión. Entre sus instalaciones destacan las camas elásticas, una pared de escalada y espacios para realizar distintos desafíos físicos.</p>\n\n\n\n<p>También es una alternativa para compartir con amigos o familiares, especialmente para quienes prefieren actividades dinámicas. Por eso, si buscas <strong><a href=\"https://www.lanacion.cl/que-hacer-en-arica-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Arica</a> </strong>y quieres que los niños disfruten de juegos que impliquen movimiento, este recinto puede ser una opción.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DeHnn1XiZD3/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DeHnn1XiZD3/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Trampoline Planet Arica (@trampolineplanetoficial)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-arica-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Arica:</a> encuentra alternativas para disfrutar de juegos en familia</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Happyland Arica</strong></h3>\n\n\n\n<p><strong>Dirección: Mallplaza Arica, avenida Diego Portales 640, Arica.</strong></p>\n\n\n\n<p>Happyland Arica es otro espacio de entretención familiar ubicado al interior de Mallplaza Arica. Su propuesta reúne máquinas de juegos electrónicos y alternativas recreativas para niños y jóvenes.</p>\n\n\n\n<p>El recinto funciona con una tarjeta recargable que permite utilizar las distintas máquinas disponibles. De esta manera, quienes buscan donde llevar a sus hijos o hermanos pequeños, pueden incorporar una visita a este espacio de entretención.</p>\n\n\n\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Puky Kids</strong></h3>\n\n\n\n<p><strong>Dirección: Robinson Rojas 4457, Arica.</strong></p>\n\n\n\n<p>Puky Kids es una alternativa de entretención infantil que ofrece un espacio para que niños y niñas disfruten de diferentes juegos. Su propuesta está orientada a las visitas familiares y cuenta con alternativas recreativas para los más pequeños.</p>\n\n\n\n<p>Por lo que, si buscas <strong><a href=\"https://www.lanacion.cl/que-hacer-en-arica-guia-completa-de-los-mejores-panoramas-y-lugares-turisticos-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Arica</a></strong> con niños y quieres conocer otros espacios dedicados al entretenimiento infantil, Puky Kids es otro lugar que puedes considerar como un gran panorama familiar.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/Dgh8abMCQ1t/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/Dgh8abMCQ1t/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida de Puky Kids (@pukykids.cl)</a></p></div></blockquote>\n\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-arica-conoce-los-centros-de-entretencion-infantil-para-visitar-en-familia/\" rel=\"nofollow\">Qué hacer en Arica: conoce los centros de entretención infantil para visitar en familia </a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p><strong>Manifestantes se congregaron en horas de la tarde de este lunes en las afueras de las oficinas de la minera Anglo American en la comuna de Las Condes para protestar por la contaminación de la minera Los Bronces al río Mapocho.<br /></strong><br /><strong>La convocatoria fue realizada a través de redes sociales para las 18:30 horas de este lunes en la Torre Titanium La Portada</strong>, en la intersección de avenida Vitacura con Isidora Goyenechea, donde un grupo de personas llegó con diversos carteles.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Exigen la paralización indefinida de Los Bronces</h2>\n\n\n\n<p>Desde la <strong>Organización No + Zonas de Sacrificio</strong> indicaron que el fin de esta manifestación es exigir la paralización indefinida de la minera Los Bronces, que Anglo American pague los costos de su contaminación. Que la empresa financie la recuperación y limpieza del río Mapocho y todos los ecosistemas afectados.<br /><br />Además, piden un plan de rescate para la fauna nativa afectada por la contaminación y el programa de apoyo para los agricultores perjudicados por la contaminación.<br /><br />&#8220;Una empresa transnacional extranjera no puede valer más que las vidas de la mitad de la población chilena&#8221;, indicaron desde la organización.<br /><br />Asimismo, criticaron que &#8220;la contaminación que ha generado Anglo American perjudica a la Región Metropolitana y a la Región de Valparaíso enteras. Eso significa casi 9 millones de personas amenazas en su salud&#8221;.</p>\n<p>The post <a href=\"https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/\" rel=\"nofollow\">Manifestantes protestan en el exterior de las oficinas de Anglo American</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=423675",
-      "link": "https://www.lanacion.cl/que-hacer-en-arica-conoce-los-centros-de-entretencion-infantil-para-visitar-en-familia/",
+      "id": "https://www.lanacion.cl/?p=423826",
+      "link": "https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/que-hacer-en-arica-conoce-los-centros-de-entretencion-infantil-para-visitar-en-familia/"
+          "href": "https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/"
         }
       ],
-      "published": "Fri, 18 Dec 2026 21:19:00 +0000",
+      "published": "Tue, 22 Dec 2026 00:52:01 +0000",
       "published_parsed": [
         2026,
         12,
-        18,
-        21,
-        19,
+        22,
         0,
-        4,
-        352,
+        52,
+        1,
+        1,
+        356,
         0
       ],
-      "summary": "<p>Arica cuenta con distintos espacios dedicados a la entretención infantil, ideales para disfrutar de actividades recreativas junto a los más pequeños. Desde parques con camas elásticas hasta centros de juegos electrónicos, la ciudad ofrece alternativas para compartir en familia.&#160; Por lo que, si buscas qué hacer en Arica, te presentamos cuatro lugares que puedes visitar [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-arica-conoce-los-centros-de-entretencion-infantil-para-visitar-en-familia/\" rel=\"nofollow\">Qué hacer en Arica: conoce los centros de entretención infantil para visitar en familia </a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Manifestantes se congregaron en horas de la tarde de este lunes en las afueras de las oficinas de la minera Anglo American en la comuna de Las Condes para protestar por la contaminación de la minera Los Bronces al río Mapocho.La convocatoria fue realizada a través de redes sociales para las 18:30 horas de este [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/\" rel=\"nofollow\">Manifestantes protestan en el exterior de las oficinas de Anglo American</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Arica cuenta con distintos espacios dedicados a la entretención infantil, ideales para disfrutar de actividades recreativas junto a los más pequeños. Desde parques con camas elásticas hasta centros de juegos electrónicos, la ciudad ofrece alternativas para compartir en familia.&#160; Por lo que, si buscas qué hacer en Arica, te presentamos cuatro lugares que puedes visitar [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-arica-conoce-los-centros-de-entretencion-infantil-para-visitar-en-familia/\" rel=\"nofollow\">Qué hacer en Arica: conoce los centros de entretención infantil para visitar en familia </a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Manifestantes se congregaron en horas de la tarde de este lunes en las afueras de las oficinas de la minera Anglo American en la comuna de Las Condes para protestar por la contaminación de la minera Los Bronces al río Mapocho.La convocatoria fue realizada a través de redes sociales para las 18:30 horas de este [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/\" rel=\"nofollow\">Manifestantes protestan en el exterior de las oficinas de Anglo American</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
-          "term": "Actualidad",
+          "term": "Nacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Panoramas",
+          "term": "Portada",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Viajes",
+          "term": "american",
           "scheme": null,
           "label": null
         },
         {
-          "term": "actividades recreativas",
+          "term": "anglo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Arica",
+          "term": "exterior",
           "scheme": null,
           "label": null
         },
         {
-          "term": "centros de entretención infantil",
+          "term": "manifestantes",
           "scheme": null,
           "label": null
         },
         {
-          "term": "panoramas con niños",
+          "term": "oficinas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "panoramas en Arica",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "panoramas familiares",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "parques infantiles",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "qué hacer en Arica",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Región de Arica y Parinacota",
+          "term": "protestas",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Qué hacer en Arica: conoce los centros de entretención infantil para visitar en familia",
+      "title": "Manifestantes protestan en el exterior de las oficinas de Anglo American",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Qué hacer en Arica: conoce los centros de entretención infantil para visitar en familia"
+        "value": "Manifestantes protestan en el exterior de las oficinas de Anglo American"
       }
     }
   },
@@ -238,55 +223,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261220",
-      "df_fechapl": "Domingo 20 de diciembre de 2026",
+      "df_fechap": "20261221",
+      "df_fechapl": "Lunes 21 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261220/imag/foto_0000000720261220210927.jpg",
-      "df_horap": "21:05",
-      "df_tagnames": "medioambiente,desastre,Anglo American,Chile,Minería,contaminación,Agua",
-      "df_ts": "20261220210927",
+      "df_foto600": "/noticias/site/artic/20261221/imag/foto_0000000220261221215209.jpg",
+      "df_horap": "21:48",
+      "df_tagnames": "Anglo American,gobierno,emergencia sanitaria,Rodolfo Carrasco",
+      "df_ts": "20261221215209",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261220/pags/20261220210927.html",
-      "link": "http://www.df.cl/empresas/energia/paralizacion-de-la-mina-estiman-impacto-productivo-de-casi-us-80-millones",
+      "id": "http://www.df.cl/noticias/site/artic/20261221/pags/20261221215209.html",
+      "link": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/energia/paralizacion-de-la-mina-estiman-impacto-productivo-de-casi-us-80-millones"
+          "href": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de"
         }
       ],
-      "published": "Mon, 21 Dec 2026 00:42:18 GMT",
+      "published": "Tue, 22 Dec 2026 02:15:04 GMT",
       "published_parsed": [
         2026,
         12,
-        21,
-        0,
-        42,
-        18,
-        0,
-        355,
+        22,
+        2,
+        15,
+        4,
+        1,
+        356,
         0
       ],
-      "summary": "El director ejecutivo de Núcleo Minero, Álvaro Merino, estima que la detención de diez días de la operación implicaría una menor producción de unas 6.400 toneladas de cobre.",
+      "summary": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la posibilidad de restringir el suministro en alguna comuna, lo que avisaremos con anticipación”.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "El director ejecutivo de Núcleo Minero, Álvaro Merino, estima que la detención de diez días de la operación implicaría una menor producción de unas 6.400 toneladas de cobre."
+        "value": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la posibilidad de restringir el suministro en alguna comuna, lo que avisaremos con anticipación”."
       },
       "tags": [
         {
-          "term": "Empresas",
+          "term": "Economía y Política",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Paralización de Los Bronces: estiman impacto productivo de casi US$ 80 millones y advierten de efectos en Codelco",
+      "title": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Paralización de Los Bronces: estiman impacto productivo de casi US$ 80 millones y advierten de efectos en Codelco"
+        "value": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes"
       }
     }
   },
@@ -312,13 +297,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Nicolás Díaz",
+      "author": "Antonio Gonzalez",
       "author_detail": {
-        "name": "Nicolás Díaz"
+        "name": "Antonio Gonzalez"
       },
       "authors": [
         {
-          "name": "Nicolás Díaz"
+          "name": "Antonio Gonzalez"
         }
       ],
       "content": [
@@ -326,131 +311,131 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>La noche del domingo, distintos usuarios reportaron la <strong>aparición de un &#8220;ovni&#8221; sobre los cielos nocturnos de Iquique, Calama</strong> y otras ciudades del norte del país.</p>\n<p>El objeto <strong>pudo ser presenciado a simple vista debido a su alta luminosidad</strong> y su curiosa forma &#8220;triangular&#8221;, según describieron algunas personas.</p>\n<p>Sin embargo, el objeto volador no identificado estaría lejos de ser una nave visitante de otro planeta. De acuerdo con la <strong>Red Geocientífica de Chile</strong>, dicho &#8220;ovni&#8221; corresponde a un cohete chino.</p>\n<p>A través de su <a href=\"https://x.com/RedGeoChile/status/2134837348676329928\" rel=\"noopener\" target=\"_blank\">cuenta de X</a>, explicaron que <strong>el llamativo objeto luminoso se trata de Long March 8A, un cohete que fue lanzado a las 21:40</strong> (hora de Chile continental) de este domingo 20 de diciembre.</p>\n<p>Al mismo tiempo, indicaron que el &#8220;desplazamiento y comportamiento durante su trayectoria pueden generar efectos luminosos visibles desde grandes distancias&#8221;, agregando que el fenómeno pude ser apreciable desde el territorio chileno debido a &#8220;la <strong>interacción de los gases de escape con la atmósfera y la iluminación de los componentes del vehículo por la luz solar,</strong> especialmente cuando se encuentra a gran altitud&#8221;.</p>\n<p>De esta manera, se descartó que se tratase de un &#8220;meteorito&#8221;, como teorizaron algunos usuarios y, mucho menos, de un platillo volador.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#Ovni en #Iquique 22:35 aprox  #Cavancha ..luego unos minutos después q desapareció, pasa de cerro a mar una figura triangular gigante muy rápido&#8230; https://t.co/ZMojV1ur7V</p>\n<p>&mdash; MvrceloIQQ (@MarcelolNicolas) <a href=\"https://x.com/MarcelolNicolas/status/2134831677289517085?ref_src=twsrc%5Etfw\">December 21, 2026</a></p></blockquote>\n<p></p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">#Iquique meteorito https://t.co/QuAdsAnJ1j</p>\n<p>&mdash; Luis Alejandro Lagos (@el_lucho_iqq) <a href=\"https://x.com/el_lucho_iqq/status/2134829783292711214?ref_src=twsrc%5Etfw\">December 21, 2026</a></p></blockquote>\n<p></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\" rel=\"nofollow\">Reportan avistamiento de &quot;ovni&quot; en ciudades del norte de Chile: se trataría de cohete chino</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>Un grupo importante de personas se manifestó en el exterior de las oficinas corporativas de Anglo American en Vitacura a raíz de la contaminación del río Mapocho.</p>\n<p>Fueron distintas organizaciones sociales que se convocaron desde las 18:00 horas de ayer en la intersección de Isidora Goyenechea con Avenida Vitacura, quienes principalmente con cánticos y pancartas, enfatizando la responsabilidad de la minera y del Ejecutivo.</p>\n<p>Algunos de los asistentes indicaron la importancia de que la normativa se haga respetar y la empresa responsable del daño ambiental que causó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-manifestantes-llegan-a-oficinas-de-anglo-american-en-las-condes-por-crisis-del-rio-mapocho.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-manifestantes-llegan-a-oficinas-de-anglo-american-en-las-condes-por-crisis-del-rio-mapocho.shtml\">VIDEOS | Manifestantes llegan a oficinas de Anglo American en Las Condes por crisis del río Mapocho</a>\n\t\t<span style=\"display: none;\">Lunes 21 Diciembre, 2026 | 19:07</span>\n\t</div>\n</div>\n<p>Debido a la gran cantidad de personas, en primera instancia se tomaron la intersección, cortando la normal circulación vehicular. Debido a esto, debió intervenir con gases lacrimógenos y el carro lanza aguas para dispersar a los manifestantes.</p>\n<blockquote><p>Además, <strong>un grupo de desconocidos vandalizó dos locales comerciales en Avenida Vitacura</strong>. Imagen similar en Nueva Providencia con Guardia Vieja, donde dos locales de comida rápida y algunas dependencias del mall Vivo Panorámico <strong>resultaron principalmente con daños en sus mamparas</strong>.</p></blockquote>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-vecinos-se-manifiestan-con-cacerolazos-en-distintos-puntos-de-rm-en-plena-crisis-del-mapocho.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-vecinos-se-manifiestan-con-cacerolazos-en-distintos-puntos-de-rm-en-plena-crisis-del-mapocho.shtml\">VIDEOS | Vecinos se manifiestan con cacerolazos en distintos puntos de RM en plena crisis del Mapocho</a>\n\t\t<span style=\"display: none;\">Lunes 21 Diciembre, 2026 | 22:05</span>\n\t</div>\n</div>\n<p>La molestia en contra de Anglo American incluso llevó a distintas personas a manifestarse con cacerolazos que fueron registrados principalmente en comunas como Providencia, Ñuñoa y Santiago.</p>\n<p>Carabineros cifró en 600 los asistentes, donde confirmó los daños a locales comerciales y la detención de personas por desórdenes públicos, en un número aún por confirmar.</p>\n<h2>Registros:</h2>\n<p><strong>Fotografías de Agencia UNO</strong></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062098\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-5.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062099\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-4.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062100\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-3.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062101\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-2.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062102\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-1.jpg\" width=\"1200\" /></p>\n<p><strong>Videos de Jaime Sepúlveda &#8211; RBB</strong></p>\n\n\n\n\n\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml\" rel=\"nofollow\">Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7060601",
-      "link": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml",
+      "id": "https://www.biobiochile.cl/?p=7062070",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml"
         }
       ],
-      "published": "Mon, 21 Dec 2026 03:48:55 +0000",
+      "published": "Tue, 22 Dec 2026 03:56:31 +0000",
       "published_parsed": [
         2026,
         12,
-        21,
+        22,
         3,
-        48,
-        55,
-        0,
-        355,
+        56,
+        31,
+        1,
+        356,
         0
       ],
-      "summary": "<p>La noche del domingo, distintos usuarios reportaron la aparición de un &#8220;ovni&#8221; sobre los cielos nocturnos de Iquique, Calama y otras ciudades del norte del país. El objeto pudo ser presenciado a simple vista debido a su alta luminosidad y su curiosa forma &#8220;triangular&#8221;, según describieron algunas personas. Sin embargo, el objeto volador no identificado &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\" rel=\"nofollow\">Reportan avistamiento de &quot;ovni&quot; en ciudades del norte de Chile: se trataría de cohete chino</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Con incidentes y daños a locales comerciales, finalizó una manifestación en contra de la minera Anglo American, que convocó, según carabineros, a 600 personas.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml\" rel=\"nofollow\">Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La noche del domingo, distintos usuarios reportaron la aparición de un &#8220;ovni&#8221; sobre los cielos nocturnos de Iquique, Calama y otras ciudades del norte del país. El objeto pudo ser presenciado a simple vista debido a su alta luminosidad y su curiosa forma &#8220;triangular&#8221;, según describieron algunas personas. Sin embargo, el objeto volador no identificado &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml\" rel=\"nofollow\">Reportan avistamiento de &quot;ovni&quot; en ciudades del norte de Chile: se trataría de cohete chino</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Con incidentes y daños a locales comerciales, finalizó una manifestación en contra de la minera Anglo American, que convocó, según carabineros, a 600 personas.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml\" rel=\"nofollow\">Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Curiosidades",
+          "term": "Región Metropolitana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Región de Tarapacá",
+          "term": "Videos Prensa",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Astronomía",
+          "term": "Anglo American",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Avistamiento de ovnis",
+          "term": "Cacerolazos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Calama",
+          "term": "Carabineros de Chile",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cohete chino",
+          "term": "Contaminación Ambiental",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cohetes chinos",
+          "term": "crisis ambiental",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Exploración Espacial",
+          "term": "daño ambiental",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fenómeno luminoso",
+          "term": "Desordenes públicos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "gases de escape",
+          "term": "manifestaciones",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Iquique",
+          "term": "Organizaciones Sociales",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Lanzamiento espacial",
+          "term": "protesta anglo american",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Long March 8A",
+          "term": "protesta ciudadana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Norte de Chile",
+          "term": "responsabilidad empresarial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ovni en Chile",
+          "term": "Rio Mapocho",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Red Geocientífica de Chile",
+          "term": "Vandalismo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Reingreso atmosférico",
+          "term": "Vitacura",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino",
+      "title": "Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino"
+        "value": "Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales"
       }
     }
   }
