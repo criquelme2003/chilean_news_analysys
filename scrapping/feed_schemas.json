@@ -20,43 +20,43 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Marcelo Silva",
+      "author": "Miriam Leiva",
       "author_detail": {
-        "name": "Marcelo Silva"
+        "name": "Miriam Leiva"
       },
       "authors": [
         {
-          "name": "Marcelo Silva"
+          "name": "Miriam Leiva"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1836899",
-      "link": "https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/",
+      "id": "https://www.theclinic.cl/?p=1837342",
+      "link": "https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/"
+          "href": "https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/"
         }
       ],
-      "published": "Tue, 22 Dec 2026 02:57:01 +0000",
+      "published": "Wed, 23 Dec 2026 03:03:40 +0000",
       "published_parsed": [
         2026,
         12,
-        22,
+        23,
+        3,
+        3,
+        40,
         2,
-        57,
-        1,
-        1,
-        356,
+        357,
         0
       ],
-      "summary": "<p>La Cámara también rechazó la capitalización de Televisión Nacional de Chile (TVN). El Senado proponía reponerla y elevar su monto de 3 a 15 millones de dólares. El reajuste de 4,6%, en dos tramos, se mantuvo como lo había definido la Cámara, al igual que los beneficios para los funcionarios y el sector pasivo. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/\">Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Con el fin de no demorar en la entrega de bonos a los funcionarios público, el Ejecutivo hizo un llamado a los parlamentarios a no impugnar lo aprobado en la ley de reajuste al sector público lo aprobado este martes en el Congreso Nacional. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/\">Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La Cámara también rechazó la capitalización de Televisión Nacional de Chile (TVN). El Senado proponía reponerla y elevar su monto de 3 a 15 millones de dólares. El reajuste de 4,6%, en dos tramos, se mantuvo como lo había definido la Cámara, al igual que los beneficios para los funcionarios y el sector pasivo. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/21/reajuste-al-sector-publico-pasa-a-comision-mixta-camara-repone-ife-para-cesantes-y-aprueba-prohibicion-de-casas-de-apuestas-ilegales/\">Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Con el fin de no demorar en la entrega de bonos a los funcionarios público, el Ejecutivo hizo un llamado a los parlamentarios a no impugnar lo aprobado en la ley de reajuste al sector público lo aprobado este martes en el Congreso Nacional. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/\">Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
@@ -65,17 +65,62 @@
           "label": null
         },
         {
-          "term": "reajuste al sector público",
+          "term": "apuestas en línea",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Casas de apuestas",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Diego Ibáñez",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Eduardo Cretton",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Iván Flores",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Jorge Quiroz",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Marco Antonio Sulantay",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Mesa del Sector Público",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "proyecto de reajuste del sector público",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "tribunal constitucional",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales",
+      "title": "Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Reajuste al sector público pasa a comisión mixta: Cámara repone IFE para cesantes y aprueba prohibición de casas de apuestas ilegales"
+        "value": "Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile"
       }
     }
   },
@@ -115,41 +160,46 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>Manifestantes se congregaron en horas de la tarde de este lunes en las afueras de las oficinas de la minera Anglo American en la comuna de Las Condes para protestar por la contaminación de la minera Los Bronces al río Mapocho.<br /></strong><br /><strong>La convocatoria fue realizada a través de redes sociales para las 18:30 horas de este lunes en la Torre Titanium La Portada</strong>, en la intersección de avenida Vitacura con Isidora Goyenechea, donde un grupo de personas llegó con diversos carteles.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Exigen la paralización indefinida de Los Bronces</h2>\n\n\n\n<p>Desde la <strong>Organización No + Zonas de Sacrificio</strong> indicaron que el fin de esta manifestación es exigir la paralización indefinida de la minera Los Bronces, que Anglo American pague los costos de su contaminación. Que la empresa financie la recuperación y limpieza del río Mapocho y todos los ecosistemas afectados.<br /><br />Además, piden un plan de rescate para la fauna nativa afectada por la contaminación y el programa de apoyo para los agricultores perjudicados por la contaminación.<br /><br />&#8220;Una empresa transnacional extranjera no puede valer más que las vidas de la mitad de la población chilena&#8221;, indicaron desde la organización.<br /><br />Asimismo, criticaron que &#8220;la contaminación que ha generado Anglo American perjudica a la Región Metropolitana y a la Región de Valparaíso enteras. Eso significa casi 9 millones de personas amenazas en su salud&#8221;.</p>\n<p>The post <a href=\"https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/\" rel=\"nofollow\">Manifestantes protestan en el exterior de las oficinas de Anglo American</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>El <strong>ministro de Minería, Daniel Mas</strong>, señaló la tarde de este martes, tras participar de una sesión en el Senado para abordar la contaminación en el río Mapocho desde la faena minera Los Bronces, que <strong>no puede asegurar que los deshielos que ocurran de aquí al 29 de enero debido al calor, no produzcan nuevas descargas.</strong></p>\n\n\n\n<p>En un punto de prensa, Mas comenzó enfatizando. &#8220;Hemos reiterado la gravedad de la situación, hemos reiterado lo inaceptable de la situación. Y <strong>hemos reiterado también que no queremos recibir disculpas, sino que queremos recibir soluciones</strong>. El pueblo de Chile necesita soluciones. No solo todos los habitantes de la orilla del río Mapocho, sino que también todos los agricultores que riegan con las aguas del río&#8221;, consignó <em>24Horas.</em></p>\n\n\n\n<p>Al ser requerido por eventuales nuevas descargas, dijo que &#8220;<strong>yo no le puedo asegurar que con los deshielos que vengan de aquí al 29 de enero no se produzcan nuevas descargas</strong>. Pero estamos haciendo todo lo posible y visitando diariamente el avance de las obras para que eso no ocurra&#8221;.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Ministerios de Minería y Medio Ambiente remitieron antecedentes a Fiscalía</h2>\n\n\n\n<p>Informó que <strong>los ministerios de Minería y Medio Ambiente remitieron antecedentes a Fiscalía para indagar presuntas responsabilidades penales por descargas de PLS en el tranque.</strong></p>\n\n\n\n<p> &#8220;Considerando lo informado por Sernageomin especialmente, y el hecho que ni el tranque ni las descargas cuentan con autorizaciones sectoriales aplicables. <strong>Es otra señal que el Gobierno de Chile está persiguiendo hasta las últimas consecuencias estas responsabilidades</strong> de una empresa que ha sido tremendamente irresponsable&#8221;, indicó.</p>\n\n\n\n<p>&#8220;Hoy día están tomando muchas medidas de mitigación, obligados por este Gobierno, para tratar de minimizar ese efecto. El segundo problema es <strong>la falla de muchas bombas, de muchas cañerías</strong>. También parte de los 11 proyectos están respondiendo a darle más resiliencia al sistema&#8221;, sostuvo.</p>\n\n\n\n<p>Mas agregó que el Gobierno evaluó seis propuestas junto a expertos públicos y privados, de las cuales dos son analizadas por la empresa.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Fiscalizadores reunieron respaldo fotográfico</h2>\n\n\n\n<p>La <strong>ministra del Medio Ambiente, Francisca Toledo,</strong> refutó el comunicado de la compañía sobre el término del vertido. La secretaria de Estado sostuvo que<strong> fiscalizadores reunieron respaldo fotográfico de descargas activas</strong> y derivaron esa contradicción a Fiscalía, consignó <em>24Hora</em>s.</p>\n\n\n\n<p>&#8220;Se puso nuevamente en antecedente al Ministerio Público la información de que lo que señaló la empresa de que las descargas habían terminado el día de ayer, luego de que los fiscalizadores de la superintendencia concurrieran nuevamente a las faenas —porque van a concurrir todos los días que sea necesario para tener claridad y garantía técnica de que las condiciones de las descargas se detengan—, <strong>detectaron en terreno, con respaldo fotográfico, de que eso no era así</strong>. Y como corresponde, ante una diferencia entre la información que se entregó, públicamente a la superintendencia se pusieron antecedentes en conocimiento del Ministerio Público, que finalmente tendrá que resolver ahora lo que proceda&#8221;.</p>\n\n\n\n<p>La ministra de Salud, May Chomali, sostuvo que el Consejo de Ministros no ha descartado declarar medidas excepcionales si el escenario sanitario se agrava pero que de momento, declarar Estado de Catástrofe, <strong>como lo recomendó el extitular de la cartera, Jaime Mañalich, no es una opción.</strong></p>\n\n\n\n<p>&#8220;Vuelvo a insistir, no ha descartado tomar ninguna medida en la medida en que esto esté evolucionando. Esto es una noticia en desarrollo y las medidas se van a tomar con toda la información disponible. <strong>No sé qué antecedentes pueda tener el doctor Mañalich, pero por ahora, hasta ahora, en este minuto, no se consideraban necesarias</strong>&#8220;, explicó.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/aguas-andinas-y-crisis-ambiental-nadie-puede-asegurar-que-no-vamos-a-tener-racionamiento-de-agua/\">Aguas Andinas y crisis ambiental: &#8220;Nadie puede asegurar que no vamos a tener racionamiento de agua&#8221;</a></blockquote>\n</div></figure>\n<p>The post <a href=\"https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/\" rel=\"nofollow\">Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=423826",
-      "link": "https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/",
+      "id": "https://www.lanacion.cl/?p=423927",
+      "link": "https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/"
+          "href": "https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/"
         }
       ],
-      "published": "Tue, 22 Dec 2026 00:52:01 +0000",
+      "published": "Tue, 22 Dec 2026 21:44:44 +0000",
       "published_parsed": [
         2026,
         12,
         22,
-        0,
-        52,
-        1,
+        21,
+        44,
+        44,
         1,
         356,
         0
       ],
-      "summary": "<p>Manifestantes se congregaron en horas de la tarde de este lunes en las afueras de las oficinas de la minera Anglo American en la comuna de Las Condes para protestar por la contaminación de la minera Los Bronces al río Mapocho.La convocatoria fue realizada a través de redes sociales para las 18:30 horas de este [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/\" rel=\"nofollow\">Manifestantes protestan en el exterior de las oficinas de Anglo American</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>El ministro de Minería, Daniel Mas, señaló la tarde de este martes, tras participar de una sesión en el Senado para abordar la contaminación en el río Mapocho desde la faena minera Los Bronces, que no puede asegurar que los deshielos que ocurran de aquí al 29 de enero debido al calor, no produzcan nuevas [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/\" rel=\"nofollow\">Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Manifestantes se congregaron en horas de la tarde de este lunes en las afueras de las oficinas de la minera Anglo American en la comuna de Las Condes para protestar por la contaminación de la minera Los Bronces al río Mapocho.La convocatoria fue realizada a través de redes sociales para las 18:30 horas de este [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/manifestantes-protestan-en-el-exterior-de-las-oficinas-de-anglo-american/\" rel=\"nofollow\">Manifestantes protestan en el exterior de las oficinas de Anglo American</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>El ministro de Minería, Daniel Mas, señaló la tarde de este martes, tras participar de una sesión en el Senado para abordar la contaminación en el río Mapocho desde la faena minera Los Bronces, que no puede asegurar que los deshielos que ocurran de aquí al 29 de enero debido al calor, no produzcan nuevas [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/\" rel=\"nofollow\">Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
           "term": "Nacional",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Política",
           "scheme": null,
           "label": null
         },
@@ -159,42 +209,37 @@
           "label": null
         },
         {
-          "term": "american",
+          "term": "descargas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "anglo",
+          "term": "deshielos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "exterior",
+          "term": "Gobierno",
           "scheme": null,
           "label": null
         },
         {
-          "term": "manifestantes",
+          "term": "mas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "oficinas",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "protestas",
+          "term": "ministro",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Manifestantes protestan en el exterior de las oficinas de Anglo American",
+      "title": "Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Manifestantes protestan en el exterior de las oficinas de Anglo American"
+        "value": "Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos"
       }
     }
   },
@@ -223,55 +268,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261221",
-      "df_fechapl": "Lunes 21 de diciembre de 2026",
+      "df_fechap": "20261223",
+      "df_fechapl": "Miércoles 23 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261221/imag/foto_0000000220261221215209.jpg",
-      "df_horap": "21:48",
-      "df_tagnames": "Anglo American,gobierno,emergencia sanitaria,Rodolfo Carrasco",
-      "df_ts": "20261221215209",
+      "df_foto600": "/noticias/site/artic/20261223/imag/foto_0000001220261223001445/Capturadepantalla20261222234940.png",
+      "df_horap": "00:13",
+      "df_tagnames": "Anglo American,Minería,medioambiente,gobierno",
+      "df_ts": "20261223001445",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261221/pags/20261221215209.html",
-      "link": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
+      "id": "http://www.df.cl/noticias/site/artic/20261223/pags/20261223001445.html",
+      "link": "http://www.df.cl/empresas/medio-ambiente/ahora-ministro-mas-se-reune-esta-noche-con-el-ceo-global-de-anglo-american",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de"
+          "href": "http://www.df.cl/empresas/medio-ambiente/ahora-ministro-mas-se-reune-esta-noche-con-el-ceo-global-de-anglo-american"
         }
       ],
-      "published": "Tue, 22 Dec 2026 02:15:04 GMT",
+      "published": "Wed, 23 Dec 2026 04:17:52 GMT",
       "published_parsed": [
         2026,
         12,
-        22,
-        2,
-        15,
+        23,
         4,
-        1,
-        356,
+        17,
+        52,
+        2,
+        357,
         0
       ],
-      "summary": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la posibilidad de restringir el suministro en alguna comuna, lo que avisaremos con anticipación”.",
+      "summary": "Duncan Wanblad acudió anoche a la cita junto a la presidenta ejecutiva interina de la firma en Chile, Tzveta Tchorbadjieva. El ministro de Minería volverá a Los Bronces este miércoles y allá se encontrará con el máximo ejecutivo de la compañía.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "El ministro de Minería, Daniel Mas, planteó que “el agua de la llave se puede tomar, lo quiero reiterar. Si es que llegara a existir un peak de calor en los próximos días del verano, existe la posibilidad de restringir el suministro en alguna comuna, lo que avisaremos con anticipación”."
+        "value": "Duncan Wanblad acudió anoche a la cita junto a la presidenta ejecutiva interina de la firma en Chile, Tzveta Tchorbadjieva. El ministro de Minería volverá a Los Bronces este miércoles y allá se encontrará con el máximo ejecutivo de la compañía."
       },
       "tags": [
         {
-          "term": "Economía y Política",
+          "term": "Empresas",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
+      "title": "El primer cara a cara de Mas con CEO global de Anglo por Los Bronces: minera asume responsabilidades y compromete reparación para agricultores afectados",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes"
+        "value": "El primer cara a cara de Mas con CEO global de Anglo por Los Bronces: minera asume responsabilidades y compromete reparación para agricultores afectados"
       }
     }
   },
@@ -297,13 +342,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Antonio Gonzalez",
+      "author": "Jean Valencia",
       "author_detail": {
-        "name": "Antonio Gonzalez"
+        "name": "Jean Valencia"
       },
       "authors": [
         {
-          "name": "Antonio Gonzalez"
+          "name": "Jean Valencia"
         }
       ],
       "content": [
@@ -311,131 +356,136 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Un grupo importante de personas se manifestó en el exterior de las oficinas corporativas de Anglo American en Vitacura a raíz de la contaminación del río Mapocho.</p>\n<p>Fueron distintas organizaciones sociales que se convocaron desde las 18:00 horas de ayer en la intersección de Isidora Goyenechea con Avenida Vitacura, quienes principalmente con cánticos y pancartas, enfatizando la responsabilidad de la minera y del Ejecutivo.</p>\n<p>Algunos de los asistentes indicaron la importancia de que la normativa se haga respetar y la empresa responsable del daño ambiental que causó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-manifestantes-llegan-a-oficinas-de-anglo-american-en-las-condes-por-crisis-del-rio-mapocho.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-manifestantes-llegan-a-oficinas-de-anglo-american-en-las-condes-por-crisis-del-rio-mapocho.shtml\">VIDEOS | Manifestantes llegan a oficinas de Anglo American en Las Condes por crisis del río Mapocho</a>\n\t\t<span style=\"display: none;\">Lunes 21 Diciembre, 2026 | 19:07</span>\n\t</div>\n</div>\n<p>Debido a la gran cantidad de personas, en primera instancia se tomaron la intersección, cortando la normal circulación vehicular. Debido a esto, debió intervenir con gases lacrimógenos y el carro lanza aguas para dispersar a los manifestantes.</p>\n<blockquote><p>Además, <strong>un grupo de desconocidos vandalizó dos locales comerciales en Avenida Vitacura</strong>. Imagen similar en Nueva Providencia con Guardia Vieja, donde dos locales de comida rápida y algunas dependencias del mall Vivo Panorámico <strong>resultaron principalmente con daños en sus mamparas</strong>.</p></blockquote>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-vecinos-se-manifiestan-con-cacerolazos-en-distintos-puntos-de-rm-en-plena-crisis-del-mapocho.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/videos-vecinos-se-manifiestan-con-cacerolazos-en-distintos-puntos-de-rm-en-plena-crisis-del-mapocho.shtml\">VIDEOS | Vecinos se manifiestan con cacerolazos en distintos puntos de RM en plena crisis del Mapocho</a>\n\t\t<span style=\"display: none;\">Lunes 21 Diciembre, 2026 | 22:05</span>\n\t</div>\n</div>\n<p>La molestia en contra de Anglo American incluso llevó a distintas personas a manifestarse con cacerolazos que fueron registrados principalmente en comunas como Providencia, Ñuñoa y Santiago.</p>\n<p>Carabineros cifró en 600 los asistentes, donde confirmó los daños a locales comerciales y la detención de personas por desórdenes públicos, en un número aún por confirmar.</p>\n<h2>Registros:</h2>\n<p><strong>Fotografías de Agencia UNO</strong></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062098\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-5.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062099\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-4.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062100\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-3.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062101\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-2.jpg\" width=\"1200\" /></p>\n<p><img alt=\"\" class=\"alignnone size-large wp-image-7062102\" height=\"633\" src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales-1.jpg\" width=\"1200\" /></p>\n<p><strong>Videos de Jaime Sepúlveda &#8211; RBB</strong></p>\n\n\n\n\n\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml\" rel=\"nofollow\">Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El <span class=\"destacador\">alcalde subrogante (s) de la Municipalidad de Coronel, Javier Valencia, se refirió a los efectos que está teniendo la ausencia del jefe comunal titular, Boris Chamorro</span>, a raíz del <strong>arresto domiciliario total que cumple como imputado en el caso Embotelladora Llacolén</strong>.</p>\n<p>Valencia, quien ocupa el cargo de administrador municipal, subrayó que como alcalde subrogante está preocupado de que la corporación edilicia siga trabajando de la misma forma como si estuviera al frente la autoridad titular.</p>\n<p>&#8220;<strong>Hay una subrogancia que se está ejecutando</strong>, implementando de acuerdo a la ley y con las facultades que el cargo estima y considera. Y todo sigue normalidad; hoy tenemos concejo municipal, están las citaciones ahí, están todos los procesos administrativos su curso. <strong>Eso es lo que tenemos que preocuparnos nosotros; tenemos que darle la continuidad al municipio</strong>&#8220;, aseveró.</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-0-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/dkfrxnjz4ubwo3z2z52jmsdviyjw0qckphvhxylo.mp3?_=1\" type=\"audio/mpeg\" /><a href=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/dkfrxnjz4ubwo3z2z52jmsdviyjw0qckphvhxylo.mp3\">https://media.biobiochile.cl/wp-content/uploads/2026/12/dkfrxnjz4ubwo3z2z52jmsdviyjw0qckphvhxylo.mp3</a></audio>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/embotelladora-llacolen-fiscalia-y-cde-apelan-contra-arresto-domiciliario-total-de-alcalde-de-coronel.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/embotelladora-llacolen-fiscalia-y-cde-apelan-contra-arresto-domiciliario-total-de-alcalde-de-coronel.shtml\">Embotelladora Llacolén: Fiscalía y CDE apelan contra arresto domiciliario total de alcalde de Coronel</a>\n\t\t<span style=\"display: none;\">Martes 22 Diciembre, 2026 | 15:35</span>\n\t</div>\n</div>\n<p>Sobre la posibilidad que su subrogancia se extienda hasta el 29 de enero, cuando podría cesar en funciones el alcalde Chamorro, Valencia señaló que entonces se verá lo que estipula la ley, y que es elegir un alcalde suplente.</p>\n<p>&#8220;Nosotros seguimos trabajando con total normalidad; <strong>a fines de enero terminan estos 45 días que están determinados por ley</strong>, y <span class=\"destacador\">luego tenemos otros 10 días para poder llamar a un concejo extraordinario que va a determinar quién eventualmente podría ocupar el cargo de alcalde suplente</span>&#8220;, detalló. </p>\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-0-2\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/wiotnj2wjurlgkioyzgjyap4eqayacfnrwqqkiad.mp3?_=2\" type=\"audio/mpeg\" /><a href=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/wiotnj2wjurlgkioyzgjyap4eqayacfnrwqqkiad.mp3\">https://media.biobiochile.cl/wp-content/uploads/2026/12/wiotnj2wjurlgkioyzgjyap4eqayacfnrwqqkiad.mp3</a></audio>\n<p>Y es que, explicó el alcalde (s) de Coronel, en caso que Boris Chamorro sortee su situación penal podría regresar a sus funciones como jefe comunal; por eso la calidad de suplente de quien lo reemplace tras los 45 días alejado del cargo.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\" rel=\"nofollow\">Alcalde (s) de Coronel por ausencia de Boris Chamorro: &quot;Tenemos que dar continuidad al municipio&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7062070",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml",
+      "id": "https://www.biobiochile.cl/?p=7063699",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml"
         }
       ],
-      "published": "Tue, 22 Dec 2026 03:56:31 +0000",
+      "published": "Wed, 23 Dec 2026 04:00:09 +0000",
       "published_parsed": [
         2026,
         12,
-        22,
-        3,
-        56,
-        31,
-        1,
-        356,
+        23,
+        4,
+        0,
+        9,
+        2,
+        357,
         0
       ],
-      "summary": "<p>Con incidentes y daños a locales comerciales, finalizó una manifestación en contra de la minera Anglo American, que convocó, según carabineros, a 600 personas.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml\" rel=\"nofollow\">Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El , a raíz del arresto domiciliario total que cumple como imputado en el caso Embotelladora Llacolén. Valencia, quien ocupa el cargo de administrador municipal, subrayó que como alcalde subrogante está preocupado de que la corporación edilicia siga trabajando de la misma forma como si estuviera al frente la autoridad titular. &#8220;Hay una subrogancia que &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\" rel=\"nofollow\">Alcalde (s) de Coronel por ausencia de Boris Chamorro: &quot;Tenemos que dar continuidad al municipio&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Con incidentes y daños a locales comerciales, finalizó una manifestación en contra de la minera Anglo American, que convocó, según carabineros, a 600 personas.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/protesta-frente-a-oficinas-de-anglo-american-en-vitacura-deja-detenidos-y-danos-en-locales-comerciales.shtml\" rel=\"nofollow\">Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El , a raíz del arresto domiciliario total que cumple como imputado en el caso Embotelladora Llacolén. Valencia, quien ocupa el cargo de administrador municipal, subrayó que como alcalde subrogante está preocupado de que la corporación edilicia siga trabajando de la misma forma como si estuviera al frente la autoridad titular. &#8220;Hay una subrogancia que &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\" rel=\"nofollow\">Alcalde (s) de Coronel por ausencia de Boris Chamorro: &quot;Tenemos que dar continuidad al municipio&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Región Metropolitana",
+          "term": "Región del Bío Bío",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Videos Prensa",
+          "term": "administración municipal",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Anglo American",
+          "term": "Alcalde subrogante",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cacerolazos",
+          "term": "alcalde suplente",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Carabineros de Chile",
+          "term": "Arresto Domiciliario",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Contaminación Ambiental",
+          "term": "Boris Chamorro",
           "scheme": null,
           "label": null
         },
         {
-          "term": "crisis ambiental",
+          "term": "caso Embotelladora Llacolén",
           "scheme": null,
           "label": null
         },
         {
-          "term": "daño ambiental",
+          "term": "concejo municipal",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Desordenes públicos",
+          "term": "Concepción",
           "scheme": null,
           "label": null
         },
         {
-          "term": "manifestaciones",
+          "term": "Continuidad municipal",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Organizaciones Sociales",
+          "term": "Coronel",
           "scheme": null,
           "label": null
         },
         {
-          "term": "protesta anglo american",
+          "term": "Gobierno Comunal",
           "scheme": null,
           "label": null
         },
         {
-          "term": "protesta ciudadana",
+          "term": "Javier Valencia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "responsabilidad empresarial",
+          "term": "Justicia Chilena",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Rio Mapocho",
+          "term": "Municipalidad de Coronel",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Vandalismo",
+          "term": "region del bio bio",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Vitacura",
+          "term": "situación penal",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Subrogancia municipal",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales",
+      "title": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Protesta frente a oficinas de Anglo American en Vitacura deja detenidos y daños en locales comerciales"
+        "value": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\""
       }
     }
   }
