@@ -20,107 +20,57 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Miriam Leiva",
+      "author": "Marianne Mathieu",
       "author_detail": {
-        "name": "Miriam Leiva"
+        "name": "Marianne Mathieu"
       },
       "authors": [
         {
-          "name": "Miriam Leiva"
+          "name": "Marianne Mathieu"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1837342",
-      "link": "https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/",
+      "id": "https://www.theclinic.cl/?p=1837963",
+      "link": "https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/"
+          "href": "https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/"
         }
       ],
-      "published": "Wed, 23 Dec 2026 03:03:40 +0000",
+      "published": "Thu, 24 Dec 2026 01:57:01 +0000",
       "published_parsed": [
         2026,
         12,
-        23,
+        24,
+        1,
+        57,
+        1,
         3,
-        3,
-        40,
-        2,
-        357,
+        358,
         0
       ],
-      "summary": "<p>Con el fin de no demorar en la entrega de bonos a los funcionarios público, el Ejecutivo hizo un llamado a los parlamentarios a no impugnar lo aprobado en la ley de reajuste al sector público lo aprobado este martes en el Congreso Nacional. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/\">Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Las Naciones Unidas emitieron un informe donde dan cuenta de una serie de riesgos por la contaminación, incluyendo mayor probabilidades de protestas si la información \"sigue siendo insuficiente o si aumentan las pérdidas agrícolas\". </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/\">Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Con el fin de no demorar en la entrega de bonos a los funcionarios público, el Ejecutivo hizo un llamado a los parlamentarios a no impugnar lo aprobado en la ley de reajuste al sector público lo aprobado este martes en el Congreso Nacional. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/quiroz-confirmo-que-gobierno-no-ira-al-tc-plataformas-de-apuestas-en-linea-y-publicidad-en-recintos-y-vestimentas-deportivas-quedan-prohibidas-en-chile/\">Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Las Naciones Unidas emitieron un informe donde dan cuenta de una serie de riesgos por la contaminación, incluyendo mayor probabilidades de protestas si la información \"sigue siendo insuficiente o si aumentan las pérdidas agrícolas\". </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/\">Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Negocios",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "apuestas en línea",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Casas de apuestas",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Diego Ibáñez",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Eduardo Cretton",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Iván Flores",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Jorge Quiroz",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Marco Antonio Sulantay",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Mesa del Sector Público",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "proyecto de reajuste del sector público",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "tribunal constitucional",
+          "term": "Ciudad",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile",
+      "title": "Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Quiroz confirmó que Gobierno no irá al TC: plataformas de apuestas en línea y publicidad en recintos y vestimentas deportivas quedan prohibidas en Chile"
+        "value": "Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho"
       }
     }
   },
@@ -160,37 +110,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El <strong>ministro de Minería, Daniel Mas</strong>, señaló la tarde de este martes, tras participar de una sesión en el Senado para abordar la contaminación en el río Mapocho desde la faena minera Los Bronces, que <strong>no puede asegurar que los deshielos que ocurran de aquí al 29 de enero debido al calor, no produzcan nuevas descargas.</strong></p>\n\n\n\n<p>En un punto de prensa, Mas comenzó enfatizando. &#8220;Hemos reiterado la gravedad de la situación, hemos reiterado lo inaceptable de la situación. Y <strong>hemos reiterado también que no queremos recibir disculpas, sino que queremos recibir soluciones</strong>. El pueblo de Chile necesita soluciones. No solo todos los habitantes de la orilla del río Mapocho, sino que también todos los agricultores que riegan con las aguas del río&#8221;, consignó <em>24Horas.</em></p>\n\n\n\n<p>Al ser requerido por eventuales nuevas descargas, dijo que &#8220;<strong>yo no le puedo asegurar que con los deshielos que vengan de aquí al 29 de enero no se produzcan nuevas descargas</strong>. Pero estamos haciendo todo lo posible y visitando diariamente el avance de las obras para que eso no ocurra&#8221;.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Ministerios de Minería y Medio Ambiente remitieron antecedentes a Fiscalía</h2>\n\n\n\n<p>Informó que <strong>los ministerios de Minería y Medio Ambiente remitieron antecedentes a Fiscalía para indagar presuntas responsabilidades penales por descargas de PLS en el tranque.</strong></p>\n\n\n\n<p> &#8220;Considerando lo informado por Sernageomin especialmente, y el hecho que ni el tranque ni las descargas cuentan con autorizaciones sectoriales aplicables. <strong>Es otra señal que el Gobierno de Chile está persiguiendo hasta las últimas consecuencias estas responsabilidades</strong> de una empresa que ha sido tremendamente irresponsable&#8221;, indicó.</p>\n\n\n\n<p>&#8220;Hoy día están tomando muchas medidas de mitigación, obligados por este Gobierno, para tratar de minimizar ese efecto. El segundo problema es <strong>la falla de muchas bombas, de muchas cañerías</strong>. También parte de los 11 proyectos están respondiendo a darle más resiliencia al sistema&#8221;, sostuvo.</p>\n\n\n\n<p>Mas agregó que el Gobierno evaluó seis propuestas junto a expertos públicos y privados, de las cuales dos son analizadas por la empresa.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Fiscalizadores reunieron respaldo fotográfico</h2>\n\n\n\n<p>La <strong>ministra del Medio Ambiente, Francisca Toledo,</strong> refutó el comunicado de la compañía sobre el término del vertido. La secretaria de Estado sostuvo que<strong> fiscalizadores reunieron respaldo fotográfico de descargas activas</strong> y derivaron esa contradicción a Fiscalía, consignó <em>24Hora</em>s.</p>\n\n\n\n<p>&#8220;Se puso nuevamente en antecedente al Ministerio Público la información de que lo que señaló la empresa de que las descargas habían terminado el día de ayer, luego de que los fiscalizadores de la superintendencia concurrieran nuevamente a las faenas —porque van a concurrir todos los días que sea necesario para tener claridad y garantía técnica de que las condiciones de las descargas se detengan—, <strong>detectaron en terreno, con respaldo fotográfico, de que eso no era así</strong>. Y como corresponde, ante una diferencia entre la información que se entregó, públicamente a la superintendencia se pusieron antecedentes en conocimiento del Ministerio Público, que finalmente tendrá que resolver ahora lo que proceda&#8221;.</p>\n\n\n\n<p>La ministra de Salud, May Chomali, sostuvo que el Consejo de Ministros no ha descartado declarar medidas excepcionales si el escenario sanitario se agrava pero que de momento, declarar Estado de Catástrofe, <strong>como lo recomendó el extitular de la cartera, Jaime Mañalich, no es una opción.</strong></p>\n\n\n\n<p>&#8220;Vuelvo a insistir, no ha descartado tomar ninguna medida en la medida en que esto esté evolucionando. Esto es una noticia en desarrollo y las medidas se van a tomar con toda la información disponible. <strong>No sé qué antecedentes pueda tener el doctor Mañalich, pero por ahora, hasta ahora, en este minuto, no se consideraban necesarias</strong>&#8220;, explicó.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/aguas-andinas-y-crisis-ambiental-nadie-puede-asegurar-que-no-vamos-a-tener-racionamiento-de-agua/\">Aguas Andinas y crisis ambiental: &#8220;Nadie puede asegurar que no vamos a tener racionamiento de agua&#8221;</a></blockquote>\n</div></figure>\n<p>The post <a href=\"https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/\" rel=\"nofollow\">Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>El <strong>ministro de Minería, Daniel Mas,</strong> confirmó la tarde de este miércoles que <strong>se dictó el cierre de la faena en la minera Los Bronces hasta que se solucionen los cuatro mandatos ordenados por el Servicio Nacional de Geología y Minería (Sernageomin).</strong><br /><br />&#8220;No se cumplieron los mandatos. Hemos avanzado en el que era más complejo. <strong>Hoy día se detuvo el vertimiento al Tranque Pérez Caldera, lo cual nos importaba mucho, pero en general los cuatro puntos que había puesto Sernageomin como perentorios de cumplimiento para el día de ayer no se cumplieron</strong>&#8220;, indicó.<br /><br />Mas explicó que la disposición de Sernageomin <strong>&#8220;no solo implicaba cortar los flujos, sino que bombear todo lo que está hoy día acumulado hacia otro sector</strong>. La segunda parte de esa disposición no se ha cumplido, por eso la damos como incumplida&#8221;.<br /><br />El secretario de Estado detalló que debido a ello, <strong>&#8220;el fiscal está dictando una medida provisional que va a ser el cierre de la faena hasta que se solucionen los cuatro puntos&#8221;.</strong><br /><br />&#8220;El Estado de Chile va a imponer con toda su fuerza el orden. En Chile se cumplen las normas, es eso lo que estamos resguardando y vamos a seguir resguardando, porque ese es el mandato que nos han dado todos los chilenos&#8221;, subrayó.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/crisis-medioambiental-ceo-mundial-de-anglo-american-declaro-por-casi-cuatro-horas-en-la-fiscalia-metropolitana-oriente/\">Crisis medioambiental: CEO mundial de Anglo American declaró por casi cuatro horas en la Fiscalía Metropolitana Oriente</a></blockquote>\n</div></figure>\n<p>The post <a href=\"https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/\" rel=\"nofollow\">Ministro Mas anunció cierre de las operaciones en minera Los Bronces</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=423927",
-      "link": "https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/",
+      "id": "https://www.lanacion.cl/?p=424050",
+      "link": "https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/"
+          "href": "https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/"
         }
       ],
-      "published": "Tue, 22 Dec 2026 21:44:44 +0000",
+      "published": "Wed, 23 Dec 2026 21:35:54 +0000",
       "published_parsed": [
         2026,
         12,
-        22,
+        23,
         21,
-        44,
-        44,
-        1,
-        356,
+        35,
+        54,
+        2,
+        357,
         0
       ],
-      "summary": "<p>El ministro de Minería, Daniel Mas, señaló la tarde de este martes, tras participar de una sesión en el Senado para abordar la contaminación en el río Mapocho desde la faena minera Los Bronces, que no puede asegurar que los deshielos que ocurran de aquí al 29 de enero debido al calor, no produzcan nuevas [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/\" rel=\"nofollow\">Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>El ministro de Minería, Daniel Mas, confirmó la tarde de este miércoles que se dictó el cierre de la faena en la minera Los Bronces hasta que se solucionen los cuatro mandatos ordenados por el Servicio Nacional de Geología y Minería (Sernageomin). &#8220;No se cumplieron los mandatos. Hemos avanzado en el que era más complejo. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/\" rel=\"nofollow\">Ministro Mas anunció cierre de las operaciones en minera Los Bronces</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El ministro de Minería, Daniel Mas, señaló la tarde de este martes, tras participar de una sesión en el Senado para abordar la contaminación en el río Mapocho desde la faena minera Los Bronces, que no puede asegurar que los deshielos que ocurran de aquí al 29 de enero debido al calor, no produzcan nuevas [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/gobierno-admite-que-no-puede-garantizar-que-los-bronces-evite-nuevas-descargas-en-el-mapocho-a-causa-de-los-deshielos/\" rel=\"nofollow\">Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>El ministro de Minería, Daniel Mas, confirmó la tarde de este miércoles que se dictó el cierre de la faena en la minera Los Bronces hasta que se solucionen los cuatro mandatos ordenados por el Servicio Nacional de Geología y Minería (Sernageomin). &#8220;No se cumplieron los mandatos. Hemos avanzado en el que era más complejo. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/\" rel=\"nofollow\">Ministro Mas anunció cierre de las operaciones en minera Los Bronces</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
@@ -209,17 +159,12 @@
           "label": null
         },
         {
-          "term": "descargas",
+          "term": "cierre",
           "scheme": null,
           "label": null
         },
         {
-          "term": "deshielos",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Gobierno",
+          "term": "los bronces",
           "scheme": null,
           "label": null
         },
@@ -229,17 +174,27 @@
           "label": null
         },
         {
+          "term": "minera",
+          "scheme": null,
+          "label": null
+        },
+        {
           "term": "ministro",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "operaciones",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos",
+      "title": "Ministro Mas anunció cierre de las operaciones en minera Los Bronces",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Gobierno admite que no puede garantizar que Los Bronces evite nuevas descargas en el Mapocho a causa de los deshielos"
+        "value": "Ministro Mas anunció cierre de las operaciones en minera Los Bronces"
       }
     }
   },
@@ -271,38 +226,38 @@
       "df_fechap": "20261223",
       "df_fechapl": "Miércoles 23 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261223/imag/foto_0000001220261223001445/Capturadepantalla20261222234940.png",
-      "df_horap": "00:13",
-      "df_tagnames": "Anglo American,Minería,medioambiente,gobierno",
-      "df_ts": "20261223001445",
+      "df_foto600": "/noticias/site/artic/20261223/imag/foto_0000001420261223160200/Aton_1220407.jpeg",
+      "df_horap": "21:00",
+      "df_tagnames": "empresas,Minera,Minería,Anglo American,cobre",
+      "df_ts": "20261223160200",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261223/pags/20261223001445.html",
-      "link": "http://www.df.cl/empresas/medio-ambiente/ahora-ministro-mas-se-reune-esta-noche-con-el-ceo-global-de-anglo-american",
+      "id": "http://www.df.cl/noticias/site/artic/20261223/pags/20261223160200.html",
+      "link": "http://www.df.cl/empresas/mineria/sernageomin-decreta-clausura-de-los-bronces-ministro-mas-dijo-que-no-se",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/medio-ambiente/ahora-ministro-mas-se-reune-esta-noche-con-el-ceo-global-de-anglo-american"
+          "href": "http://www.df.cl/empresas/mineria/sernageomin-decreta-clausura-de-los-bronces-ministro-mas-dijo-que-no-se"
         }
       ],
-      "published": "Wed, 23 Dec 2026 04:17:52 GMT",
+      "published": "Thu, 24 Dec 2026 00:11:31 GMT",
       "published_parsed": [
         2026,
         12,
-        23,
-        4,
-        17,
-        52,
-        2,
-        357,
+        24,
+        0,
+        11,
+        31,
+        3,
+        358,
         0
       ],
-      "summary": "Duncan Wanblad acudió anoche a la cita junto a la presidenta ejecutiva interina de la firma en Chile, Tzveta Tchorbadjieva. El ministro de Minería volverá a Los Bronces este miércoles y allá se encontrará con el máximo ejecutivo de la compañía.",
+      "summary": "A la paralización ordenada por la SMA, que vence el próximo lunes y sería prorrogada, se suma la decisión de Sernageomin de cerrar la faena hasta que se cumplan las exigencias.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "Duncan Wanblad acudió anoche a la cita junto a la presidenta ejecutiva interina de la firma en Chile, Tzveta Tchorbadjieva. El ministro de Minería volverá a Los Bronces este miércoles y allá se encontrará con el máximo ejecutivo de la compañía."
+        "value": "A la paralización ordenada por la SMA, que vence el próximo lunes y sería prorrogada, se suma la decisión de Sernageomin de cerrar la faena hasta que se cumplan las exigencias."
       },
       "tags": [
         {
@@ -311,12 +266,12 @@
           "label": null
         }
       ],
-      "title": "El primer cara a cara de Mas con CEO global de Anglo por Los Bronces: minera asume responsabilidades y compromete reparación para agricultores afectados",
+      "title": "Escala presión sobre Anglo por contingencia ambiental y autoridad técnica ordena clausura temporal de Los Bronces",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "El primer cara a cara de Mas con CEO global de Anglo por Los Bronces: minera asume responsabilidades y compromete reparación para agricultores afectados"
+        "value": "Escala presión sobre Anglo por contingencia ambiental y autoridad técnica ordena clausura temporal de Los Bronces"
       }
     }
   },
@@ -342,13 +297,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Jean Valencia",
+      "author": "Antonio Gonzalez",
       "author_detail": {
-        "name": "Jean Valencia"
+        "name": "Antonio Gonzalez"
       },
       "authors": [
         {
-          "name": "Jean Valencia"
+          "name": "Antonio Gonzalez"
         }
       ],
       "content": [
@@ -356,136 +311,131 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El <span class=\"destacador\">alcalde subrogante (s) de la Municipalidad de Coronel, Javier Valencia, se refirió a los efectos que está teniendo la ausencia del jefe comunal titular, Boris Chamorro</span>, a raíz del <strong>arresto domiciliario total que cumple como imputado en el caso Embotelladora Llacolén</strong>.</p>\n<p>Valencia, quien ocupa el cargo de administrador municipal, subrayó que como alcalde subrogante está preocupado de que la corporación edilicia siga trabajando de la misma forma como si estuviera al frente la autoridad titular.</p>\n<p>&#8220;<strong>Hay una subrogancia que se está ejecutando</strong>, implementando de acuerdo a la ley y con las facultades que el cargo estima y considera. Y todo sigue normalidad; hoy tenemos concejo municipal, están las citaciones ahí, están todos los procesos administrativos su curso. <strong>Eso es lo que tenemos que preocuparnos nosotros; tenemos que darle la continuidad al municipio</strong>&#8220;, aseveró.</p>\n<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-0-1\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/dkfrxnjz4ubwo3z2z52jmsdviyjw0qckphvhxylo.mp3?_=1\" type=\"audio/mpeg\" /><a href=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/dkfrxnjz4ubwo3z2z52jmsdviyjw0qckphvhxylo.mp3\">https://media.biobiochile.cl/wp-content/uploads/2026/12/dkfrxnjz4ubwo3z2z52jmsdviyjw0qckphvhxylo.mp3</a></audio>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/embotelladora-llacolen-fiscalia-y-cde-apelan-contra-arresto-domiciliario-total-de-alcalde-de-coronel.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/22/embotelladora-llacolen-fiscalia-y-cde-apelan-contra-arresto-domiciliario-total-de-alcalde-de-coronel.shtml\">Embotelladora Llacolén: Fiscalía y CDE apelan contra arresto domiciliario total de alcalde de Coronel</a>\n\t\t<span style=\"display: none;\">Martes 22 Diciembre, 2026 | 15:35</span>\n\t</div>\n</div>\n<p>Sobre la posibilidad que su subrogancia se extienda hasta el 29 de enero, cuando podría cesar en funciones el alcalde Chamorro, Valencia señaló que entonces se verá lo que estipula la ley, y que es elegir un alcalde suplente.</p>\n<p>&#8220;Nosotros seguimos trabajando con total normalidad; <strong>a fines de enero terminan estos 45 días que están determinados por ley</strong>, y <span class=\"destacador\">luego tenemos otros 10 días para poder llamar a un concejo extraordinario que va a determinar quién eventualmente podría ocupar el cargo de alcalde suplente</span>&#8220;, detalló. </p>\n<audio class=\"wp-audio-shortcode\" controls=\"controls\" id=\"audio-0-2\" preload=\"none\" style=\"width: 100%;\"><source src=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/wiotnj2wjurlgkioyzgjyap4eqayacfnrwqqkiad.mp3?_=2\" type=\"audio/mpeg\" /><a href=\"https://media.biobiochile.cl/wp-content/uploads/2026/12/wiotnj2wjurlgkioyzgjyap4eqayacfnrwqqkiad.mp3\">https://media.biobiochile.cl/wp-content/uploads/2026/12/wiotnj2wjurlgkioyzgjyap4eqayacfnrwqqkiad.mp3</a></audio>\n<p>Y es que, explicó el alcalde (s) de Coronel, en caso que Boris Chamorro sortee su situación penal podría regresar a sus funciones como jefe comunal; por eso la calidad de suplente de quien lo reemplace tras los 45 días alejado del cargo.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\" rel=\"nofollow\">Alcalde (s) de Coronel por ausencia de Boris Chamorro: &quot;Tenemos que dar continuidad al municipio&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El Gobierno de Bolivia confirmó el reciente miércoles que <span class=\"destacador\">26 mineros fueron rescatados con vida y uno falleció dentro de un yacimiento que quedó inundado por el desbordamiento de ríos</span> en el norte del departamento de La Paz, como consecuencia de las lluvias causadas por el fenómeno de El Niño.</p>\n<p>Los trabajadores quedaron atrapados desde el lunes en la noche en una mina en la localidad de San Lorenzo de Luriacana, en el municipio de Sorata, tras una inundación por el desbordamiento del río que anegó el yacimiento, cuyos ingresos también quedaron bloqueados por el lodo, troncos y otros materiales arrastrados por el agua.</p>\n<p>La información sobre la cantidad de mineros atrapados varió desde los reportes iniciales que dieron cuenta de más de una treintena, pero finalmente el ministro de Defensa, <strong>Ernesto Justiniano</strong>, precisó que eran 28 los trabajadores afectados por la inundación.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/inicia-el-rescate-de-27-mineros-atrapados-en-un-yacimiento-inundado-por-desborde-de-rios-en-bolivia.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/inicia-el-rescate-de-27-mineros-atrapados-en-un-yacimiento-inundado-por-desborde-de-rios-en-bolivia.shtml\">Inicia el rescate de 27 mineros atrapados en un yacimiento inundado por desborde de ríos en Bolivia</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 22:22</span>\n\t</div>\n</div>\n<p>Justiniano explicó que, según los relatos de los sobrevivientes, &#8220;cuando llegó la riada, una persona logró salir&#8221; y otro minero intentó seguirle, pero &#8220;no logró ganarle al turbión y lamentablemente ha fallecido&#8221;.</p>\n<h2>Búsqueda del minero fallecido</h2>\n<p>&#8220;<strong>Hemos logrado rescatar con vida a 26 personas</strong>&#8220;, indicó el ministro y agregó que los buzos especializados de la Armada de Bolivia <strong>continúan trabajando en el lugar para rescatar el cuerpo del fallecido</strong>.</p>\n<p>Destacó que el comandante de las Fuerzas Armadas, el vicealmirante Ernesto Alfaro, lideró en persona las labores de rescate en la mina.</p>\n<blockquote><p>Según Justiniano, en las próximas horas se evacuará del lugar en helicóptero a mujeres y niños, ya que el sitio está incomunicado por tierra debido a las inundaciones, lo que generó carencias &#8220;muy grandes&#8221;, como la falta de combustible.</p></blockquote>\n<p>Agregó que a futuro, se prevé trabajar para rehabilitar los puentes y vías dañadas en la zona, entre otras acciones.</p>\n<h2>Presidente de Bolivia realiza balance de emergencia en La Paz</h2>\n<p>En un mensaje en X, el presidente del país, <strong>Rodrigo Paz</strong>, expresó su solidaridad con la familia del minero fallecido.</p>\n<p>Paz también valoró el &#8220;despliegue colectivo, coordinado y lleno de compromiso&#8221; de militares, policías y funcionarios &#8220;que permitió salvar vidas&#8221;.</p>\n<p>Las autoridades nacionales y departamentales trabajaron desde la víspera junto a los representantes municipales de Sorata para rescatar a los trabajadores y atender también a otras familias afectadas por las inundaciones en esa y otras zonas del norte de La Paz.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">Gran trabajo de nuestras Fuerzas Armadas, especialmente de los buzos de la Armada, de la Policía Boliviana y de todo el equipo de Gobierno bajo la conducción del ministro de Defensa.<br />\nUn reconocimiento especial al comandante en jefe de las Fuerzas Armadas quien descendió personalmente para participar en el rescate de los mineros.<br />\nUn despliegue colectivo, coordinado y lleno de compromiso que permitió salvar vidas.</p>\n<p>Nos confirman también el fallecimiento de uno de los mineros, ocurrido al inicio de esta emergencia. Lamentamos profundamente esta pérdida y acompañamos a su familia en este difícil momento. Los equipos continúan trabajando para recuperar su cuerpo y entregarlo a sus seres queridos.</p>\n<p>Acompañamos y reconocemos a quienes siguen en el terreno hasta completar esta tarea y dar tranquilidad a las familias. Que Dios bendiga la Patria. <img alt=\"🇧🇴\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f1e7-1f1f4.png\" style=\"height: 1em;\" /></p>\n<p>&mdash; Rodrigo Paz Pereira (@Rodrigo_PazP) <a href=\"https://x.com/Rodrigo_PazP/status/2135894419970875746?ref_src=twsrc%5Etfw\">December 24, 2026</a></p></blockquote>\n<p></p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/al-menos-seis-muertos-35-mineros-atrapados-y-60-desaparecidos-dejan-riadas-en-bolivia.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/al-menos-seis-muertos-35-mineros-atrapados-y-60-desaparecidos-dejan-riadas-en-bolivia.shtml\">Al menos seis muertos, 35 mineros atrapados y 60 desaparecidos dejan riadas en Bolivia</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 07:26</span>\n\t</div>\n</div>\n<p>Según datos de la Gobernación de La Paz, al menos unas 700 familias resultaron afectadas en el norte del departamento por las lluvias, deslizamientos, inundaciones y desbordamientos de ríos que también destruyeron cultivos, dañaron infraestructura vial y hasta el momento dejaron nueve fallecidos en esa región.</p>\n<p>Unos 69 municipios de La Paz se declararon en emergencia ante estos eventos y los más afectados por ahora son Sorata, Tipuani, Mapiri y Guanay.</p>\n<p>En octubre, Paz declaró la &#8220;emergencia nacional&#8221; para habilitar recursos &#8220;económicos y humanos&#8221; debido a la sequía y como prevención ante los primeros efectos y posibles riesgos de &#8220;heladas, granizadas, incendios forestales, inundaciones, riadas y desbordes asociados al fenómeno de El Niño 2026-2027&#8221;.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\" rel=\"nofollow\">Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7063699",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml",
+      "id": "https://www.biobiochile.cl/?p=7065255",
+      "link": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml"
+          "href": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml"
         }
       ],
-      "published": "Wed, 23 Dec 2026 04:00:09 +0000",
+      "published": "Thu, 24 Dec 2026 04:38:20 +0000",
       "published_parsed": [
         2026,
         12,
-        23,
+        24,
         4,
-        0,
-        9,
-        2,
-        357,
+        38,
+        20,
+        3,
+        358,
         0
       ],
-      "summary": "<p>El , a raíz del arresto domiciliario total que cumple como imputado en el caso Embotelladora Llacolén. Valencia, quien ocupa el cargo de administrador municipal, subrayó que como alcalde subrogante está preocupado de que la corporación edilicia siga trabajando de la misma forma como si estuviera al frente la autoridad titular. &#8220;Hay una subrogancia que &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\" rel=\"nofollow\">Alcalde (s) de Coronel por ausencia de Boris Chamorro: &quot;Tenemos que dar continuidad al municipio&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El Gobierno de Bolivia confirmó el reciente miércoles que en el norte del departamento de La Paz, como consecuencia de las lluvias causadas por el fenómeno de El Niño. Los trabajadores quedaron atrapados desde el lunes en la noche en una mina en la localidad de San Lorenzo de Luriacana, en el municipio de Sorata, &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\" rel=\"nofollow\">Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El , a raíz del arresto domiciliario total que cumple como imputado en el caso Embotelladora Llacolén. Valencia, quien ocupa el cargo de administrador municipal, subrayó que como alcalde subrogante está preocupado de que la corporación edilicia siga trabajando de la misma forma como si estuviera al frente la autoridad titular. &#8220;Hay una subrogancia que &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/23/alcalde-s-de-coronel-por-ausencia-de-boris-chamorro-tenemos-que-dar-continuidad-al-municipio.shtml\" rel=\"nofollow\">Alcalde (s) de Coronel por ausencia de Boris Chamorro: &quot;Tenemos que dar continuidad al municipio&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El Gobierno de Bolivia confirmó el reciente miércoles que en el norte del departamento de La Paz, como consecuencia de las lluvias causadas por el fenómeno de El Niño. Los trabajadores quedaron atrapados desde el lunes en la noche en una mina en la localidad de San Lorenzo de Luriacana, en el municipio de Sorata, &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\" rel=\"nofollow\">Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Región del Bío Bío",
+          "term": "América Latina",
           "scheme": null,
           "label": null
         },
         {
-          "term": "administración municipal",
+          "term": "Armada de Bolivia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Alcalde subrogante",
+          "term": "búsqueda de desaparecidos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "alcalde suplente",
+          "term": "desborde de ríos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Arresto Domiciliario",
+          "term": "Emergencia en Bolivia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Boris Chamorro",
+          "term": "fenómeno de El Niño",
           "scheme": null,
           "label": null
         },
         {
-          "term": "caso Embotelladora Llacolén",
+          "term": "Inundaciones en Bolivia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "concejo municipal",
+          "term": "Inundaciones en Sorata",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Concepción",
+          "term": "La Paz",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Continuidad municipal",
+          "term": "Lluvias en Bolivia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Coronel",
+          "term": "mina inundada",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gobierno Comunal",
+          "term": "Mineros atrapados",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Javier Valencia",
+          "term": "mineros bolivia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Justicia Chilena",
+          "term": "Ministerio de Defensa",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Municipalidad de Coronel",
+          "term": "rescate de mineros",
           "scheme": null,
           "label": null
         },
         {
-          "term": "region del bio bio",
+          "term": "Rescate Minero",
           "scheme": null,
           "label": null
         },
         {
-          "term": "situación penal",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Subrogancia municipal",
+          "term": "Sorata",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\"",
+      "title": "Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Alcalde (s) de Coronel por ausencia de Boris Chamorro: \"Tenemos que dar continuidad al municipio\""
+        "value": "Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia"
       }
     }
   }
