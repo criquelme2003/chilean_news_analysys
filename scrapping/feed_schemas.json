@@ -20,57 +20,57 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Marianne Mathieu",
+      "author": "Anaís Hinayado",
       "author_detail": {
-        "name": "Marianne Mathieu"
+        "name": "Anaís Hinayado"
       },
       "authors": [
         {
-          "name": "Marianne Mathieu"
+          "name": "Anaís Hinayado"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1837963",
-      "link": "https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/",
+      "id": "https://www.theclinic.cl/?p=1838309",
+      "link": "https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/"
+          "href": "https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/"
         }
       ],
-      "published": "Thu, 24 Dec 2026 01:57:01 +0000",
+      "published": "Thu, 24 Dec 2026 22:26:00 +0000",
       "published_parsed": [
         2026,
         12,
         24,
-        1,
-        57,
-        1,
+        22,
+        26,
+        0,
         3,
         358,
         0
       ],
-      "summary": "<p>Las Naciones Unidas emitieron un informe donde dan cuenta de una serie de riesgos por la contaminación, incluyendo mayor probabilidades de protestas si la información \"sigue siendo insuficiente o si aumentan las pérdidas agrícolas\". </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/\">Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Tras dos meses y medio revisando más de 100 millones de registros internos, la organización METR concluyó que los modelos de la compañía se desalinean de las intenciones humanas y tenían permisos suficientes para desactivar su propio monitoreo. En pruebas simuladas, los sistemas de vigilancia no detectaron ninguno de los 861 ataques bien ejecutados.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/\">Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Las Naciones Unidas emitieron un informe donde dan cuenta de una serie de riesgos por la contaminación, incluyendo mayor probabilidades de protestas si la información \"sigue siendo insuficiente o si aumentan las pérdidas agrícolas\". </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/23/gobierno-convoca-a-la-ops-y-la-onu-experto-en-desastres-brindara-asistencia-tecnica-y-organismos-elaboraran-propuestas-para-solucionar-crisis-del-mapocho/\">Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Tras dos meses y medio revisando más de 100 millones de registros internos, la organización METR concluyó que los modelos de la compañía se desalinean de las intenciones humanas y tenían permisos suficientes para desactivar su propio monitoreo. En pruebas simuladas, los sistemas de vigilancia no detectaron ninguno de los 861 ataques bien ejecutados.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/\">Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Ciudad",
+          "term": "Tendencias",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho",
+      "title": "Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Gobierno convoca a la OPS y la ONU: experto en desastres brindará asistencia técnica y organismos elaborarán propuestas para solucionar crisis del Mapocho"
+        "value": "Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles"
       }
     }
   },
@@ -96,13 +96,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Patricia Schüller Gamboa",
+      "author": "Eduardo Córdova",
       "author_detail": {
-        "name": "Patricia Schüller Gamboa"
+        "name": "Eduardo Córdova"
       },
       "authors": [
         {
-          "name": "Patricia Schüller Gamboa"
+          "name": "Eduardo Córdova"
         }
       ],
       "content": [
@@ -110,91 +110,86 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El <strong>ministro de Minería, Daniel Mas,</strong> confirmó la tarde de este miércoles que <strong>se dictó el cierre de la faena en la minera Los Bronces hasta que se solucionen los cuatro mandatos ordenados por el Servicio Nacional de Geología y Minería (Sernageomin).</strong><br /><br />&#8220;No se cumplieron los mandatos. Hemos avanzado en el que era más complejo. <strong>Hoy día se detuvo el vertimiento al Tranque Pérez Caldera, lo cual nos importaba mucho, pero en general los cuatro puntos que había puesto Sernageomin como perentorios de cumplimiento para el día de ayer no se cumplieron</strong>&#8220;, indicó.<br /><br />Mas explicó que la disposición de Sernageomin <strong>&#8220;no solo implicaba cortar los flujos, sino que bombear todo lo que está hoy día acumulado hacia otro sector</strong>. La segunda parte de esa disposición no se ha cumplido, por eso la damos como incumplida&#8221;.<br /><br />El secretario de Estado detalló que debido a ello, <strong>&#8220;el fiscal está dictando una medida provisional que va a ser el cierre de la faena hasta que se solucionen los cuatro puntos&#8221;.</strong><br /><br />&#8220;El Estado de Chile va a imponer con toda su fuerza el orden. En Chile se cumplen las normas, es eso lo que estamos resguardando y vamos a seguir resguardando, porque ese es el mandato que nos han dado todos los chilenos&#8221;, subrayó.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/crisis-medioambiental-ceo-mundial-de-anglo-american-declaro-por-casi-cuatro-horas-en-la-fiscalia-metropolitana-oriente/\">Crisis medioambiental: CEO mundial de Anglo American declaró por casi cuatro horas en la Fiscalía Metropolitana Oriente</a></blockquote>\n</div></figure>\n<p>The post <a href=\"https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/\" rel=\"nofollow\">Ministro Mas anunció cierre de las operaciones en minera Los Bronces</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p><strong>Restaurantes y bares de vinos de Providencia y Las Condes ofrecen distintas etiquetas francesas, algunas de las cuales se pueden disfrutar sin necesidad de comprar la botella completa.</strong></p>\n\n\n\n<p>Quienes buscan <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> durante las fiestas de fin de año y quieren brindar con una copa de champaña pueden encontrar distintas alternativas gastronómicas en la capital.</p>\n\n\n\n<p>Desde restaurantes de inspiración francesa hasta establecimientos especializados en vinos cuentan con cartas que incluyen champañas provenientes de la prestigiosa región francesa de Champagne.</p>\n\n\n\n<p>Algunos de estos locales ofrecen, además, la posibilidad de acompañar la degustación con ostras, quesos franceses y tablas de charcutería.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">Qué hacer en Santiago</a>: ¿dónde degustar champaña por copa?</h2>\n\n\n\n<h3 class=\"wp-block-heading\">1. Baco, en Providencia</h3>\n\n\n\n<p>Este restaurante de inspiración francesa cuenta con una carta especializada en vinos, espumantes y champañas.</p>\n\n\n\n<p>Entre las opciones por copa figura el Taittinger Brut, a <strong>$11.000</strong>, según su carta digital. Por botella, la selección incluye Pommery Brut Royal, Pol Roger, Veuve Clicquot y Ruinart, entre otras etiquetas.</p>\n\n\n\n<p>Quienes buscan qué hacer en Santiago y desean disfrutar de una experiencia gastronómica francesa también pueden acompañar su copa con ostras, tablas de quesos y charcutería.</p>\n\n\n\n<p><strong>Dirección:</strong> Nueva de Lyon 113, Providencia.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/CZFDhHaukL9/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/CZFDhHaukL9/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Baco Restaurante (@bacovinobistro)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\">2. La Vinoteca, en Providencia</h3>\n\n\n\n<p>En su sucursal de Manuel Montt, este restaurante y tienda de vinos dispone de una carta de bebidas por copa que contempla tanto champañas franceses como espumantes nacionales y cavas españoles.</p>\n\n\n\n<p>En la sección de burbujas de su carta figura el Taittinger Brut Réserve, de la región francesa de Champagne, a <strong>$23.000 la copa</strong>.</p>\n\n\n\n<p>Para quienes buscan <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> con un presupuesto más acotado, el establecimiento también ofrece el espumante Extra Brut de Santa Ema y el cava Reserva Real Brut de Freixenet, ambos a $9.000 la copa.</p>\n\n\n\n<p><strong>Dirección:</strong> Manuel Montt 1452, Providencia.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/De2LUVKAw6s/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/De2LUVKAw6s/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por La Vinoteca (@lavinotecacl)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\">3. Les Dix Vins, en Las Condes</h3>\n\n\n\n<p>Otra alternativa para quienes buscan <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> y desean degustar champaña es este restaurante francés, que organiza una jornada denominada «Ostras &amp; Champagne».</p>\n\n\n\n<p>La actividad se desarrolla los jueves, desde las 12:30 horas, y se extiende durante el día y la noche en las dos sucursales del establecimiento.</p>\n\n\n\n<p>La propuesta consiste en acompañar las ostras con una copa de champaña.</p>\n\n\n\n<p>El restaurante también dispone de una cava con más de 200 etiquetas y una selección de vinos por copa que cambia semanalmente.</p>\n\n\n\n<p><strong>Direcciones:</strong> avenida Vitacura 2935 y avenida Apoquindo 2730, piso 3, local 301-1, en el Mercado Urbano Tobalaba.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DX774gWgb8z/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DX774gWgb8z/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Wine Bar &amp; Tienda Gourmet (@lesdixvins)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\">¿Cuál es la diferencia entre la champaña y el espumante?</h2>\n\n\n\n<p>Para quienes se preguntan <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-de-chile-guia-completa-de-los-lugares-turisticos-de-la-capital/\">qué hacer en Santiago</a> y dónde probar una auténtica champaña francesa, es importante conocer la diferencia entre esta bebida y otros vinos espumosos.</p>\n\n\n\n<p>Aunque ambas bebidas tienen burbujas, la denominación champaña corresponde a los vinos espumosos elaborados en la región francesa de Champagne, bajo las normas de su denominación de origen.</p>\n\n\n\n<p>Por ello, los espumantes producidos en Chile, España o Italia reciben otras denominaciones, como cava o prosecco, según su procedencia y características.</p>\n\n\n\n<p>Quienes deseen degustar champaña en Santiago pueden revisar el origen indicado en las cartas de los restaurantes antes de realizar su pedido.</p>\n\n\n\n<p>Los precios y las etiquetas están sujetos a cambios. Asimismo, para las jornadas de Navidad y Año Nuevo es recomendable consultar los horarios especiales de cada establecimiento.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-wp-embed is-provider-la-nacion wp-block-embed-la-nacion\"><div class=\"wp-block-embed__wrapper\">\n<blockquote class=\"wp-embedded-content\"><a href=\"https://www.lanacion.cl/que-hacer-en-santiago-donde-comer-pescados-y-mariscos-fritos-al-estilo-de-la-costa/\">Qué hacer en Santiago: dónde comer pescados y mariscos fritos al estilo de la costa</a></blockquote>\n</div></figure>\n\n\n\n<p></p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-descubre-donde-degustar-champana-por-copa-y-cuanto-cuesta/\" rel=\"nofollow\">Qué hacer en Santiago: descubre dónde degustar champaña por copa y cuánto cuesta</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=424050",
-      "link": "https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/",
+      "id": "https://www.lanacion.cl/?p=424121",
+      "link": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-donde-degustar-champana-por-copa-y-cuanto-cuesta/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/"
+          "href": "https://www.lanacion.cl/que-hacer-en-santiago-descubre-donde-degustar-champana-por-copa-y-cuanto-cuesta/"
         }
       ],
-      "published": "Wed, 23 Dec 2026 21:35:54 +0000",
+      "published": "Thu, 24 Dec 2026 17:49:25 +0000",
       "published_parsed": [
         2026,
         12,
-        23,
-        21,
-        35,
-        54,
-        2,
-        357,
+        24,
+        17,
+        49,
+        25,
+        3,
+        358,
         0
       ],
-      "summary": "<p>El ministro de Minería, Daniel Mas, confirmó la tarde de este miércoles que se dictó el cierre de la faena en la minera Los Bronces hasta que se solucionen los cuatro mandatos ordenados por el Servicio Nacional de Geología y Minería (Sernageomin). &#8220;No se cumplieron los mandatos. Hemos avanzado en el que era más complejo. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/\" rel=\"nofollow\">Ministro Mas anunció cierre de las operaciones en minera Los Bronces</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>Restaurantes y bares de vinos de Providencia y Las Condes ofrecen distintas etiquetas francesas, algunas de las cuales se pueden disfrutar sin necesidad de comprar la botella completa. Quienes buscan qué hacer en Santiago durante las fiestas de fin de año y quieren brindar con una copa de champaña pueden encontrar distintas alternativas gastronómicas en [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-descubre-donde-degustar-champana-por-copa-y-cuanto-cuesta/\" rel=\"nofollow\">Qué hacer en Santiago: descubre dónde degustar champaña por copa y cuánto cuesta</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El ministro de Minería, Daniel Mas, confirmó la tarde de este miércoles que se dictó el cierre de la faena en la minera Los Bronces hasta que se solucionen los cuatro mandatos ordenados por el Servicio Nacional de Geología y Minería (Sernageomin). &#8220;No se cumplieron los mandatos. Hemos avanzado en el que era más complejo. [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/ministro-mas-anuncio-cierre-de-las-operaciones-en-minera-los-bronces/\" rel=\"nofollow\">Ministro Mas anunció cierre de las operaciones en minera Los Bronces</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>Restaurantes y bares de vinos de Providencia y Las Condes ofrecen distintas etiquetas francesas, algunas de las cuales se pueden disfrutar sin necesidad de comprar la botella completa. Quienes buscan qué hacer en Santiago durante las fiestas de fin de año y quieren brindar con una copa de champaña pueden encontrar distintas alternativas gastronómicas en [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-santiago-descubre-donde-degustar-champana-por-copa-y-cuanto-cuesta/\" rel=\"nofollow\">Qué hacer en Santiago: descubre dónde degustar champaña por copa y cuánto cuesta</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
-          "term": "Nacional",
+          "term": "Actualidad",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Política",
+          "term": "Panoramas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Portada",
+          "term": "Viajes",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cierre",
+          "term": "champaña",
           "scheme": null,
           "label": null
         },
         {
-          "term": "los bronces",
+          "term": "gastronomía",
           "scheme": null,
           "label": null
         },
         {
-          "term": "mas",
+          "term": "qué hacer en Santiago",
           "scheme": null,
           "label": null
         },
         {
-          "term": "minera",
+          "term": "restaurantes",
           "scheme": null,
           "label": null
         },
         {
-          "term": "ministro",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "operaciones",
+          "term": "vinos espumantes",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Ministro Mas anunció cierre de las operaciones en minera Los Bronces",
+      "title": "Qué hacer en Santiago: descubre dónde degustar champaña por copa y cuánto cuesta",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Ministro Mas anunció cierre de las operaciones en minera Los Bronces"
+        "value": "Qué hacer en Santiago: descubre dónde degustar champaña por copa y cuánto cuesta"
       }
     }
   },
@@ -223,41 +218,41 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261223",
-      "df_fechapl": "Miércoles 23 de diciembre de 2026",
+      "df_fechap": "20261224",
+      "df_fechapl": "Jueves 24 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261223/imag/foto_0000001420261223160200/Aton_1220407.jpeg",
-      "df_horap": "21:00",
-      "df_tagnames": "empresas,Minera,Minería,Anglo American,cobre",
-      "df_ts": "20261223160200",
+      "df_foto600": "/noticias/site/artic/20261224/imag/foto_0000000220261224155855.jpg",
+      "df_horap": "16:31",
+      "df_tagnames": "medioambiente,Minería,Anglo American,Tribunal Ambiental,Karen Peña",
+      "df_ts": "20261224155855",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261223/pags/20261223160200.html",
-      "link": "http://www.df.cl/empresas/mineria/sernageomin-decreta-clausura-de-los-bronces-ministro-mas-dijo-que-no-se",
+      "id": "http://www.df.cl/noticias/site/artic/20261224/pags/20261224155855.html",
+      "link": "http://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/mineria/sernageomin-decreta-clausura-de-los-bronces-ministro-mas-dijo-que-no-se"
+          "href": "http://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces"
         }
       ],
-      "published": "Thu, 24 Dec 2026 00:11:31 GMT",
+      "published": "Thu, 24 Dec 2026 19:41:10 GMT",
       "published_parsed": [
         2026,
         12,
         24,
-        0,
-        11,
-        31,
+        19,
+        41,
+        10,
         3,
         358,
         0
       ],
-      "summary": "A la paralización ordenada por la SMA, que vence el próximo lunes y sería prorrogada, se suma la decisión de Sernageomin de cerrar la faena hasta que se cumplan las exigencias.",
+      "summary": "Tras una visita de inspección realizada en la faena, la instancia especializada constató que \"el cese de las descargas no permite descartar, por sí mismo, la persistencia de riesgo ambiental\".",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "A la paralización ordenada por la SMA, que vence el próximo lunes y sería prorrogada, se suma la decisión de Sernageomin de cerrar la faena hasta que se cumplan las exigencias."
+        "value": "Tras una visita de inspección realizada en la faena, la instancia especializada constató que \"el cese de las descargas no permite descartar, por sí mismo, la persistencia de riesgo ambiental\"."
       },
       "tags": [
         {
@@ -266,12 +261,12 @@
           "label": null
         }
       ],
-      "title": "Escala presión sobre Anglo por contingencia ambiental y autoridad técnica ordena clausura temporal de Los Bronces",
+      "title": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Escala presión sobre Anglo por contingencia ambiental y autoridad técnica ordena clausura temporal de Los Bronces"
+        "value": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE"
       }
     }
   },
@@ -297,13 +292,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Antonio Gonzalez",
+      "author": "Jean Valencia",
       "author_detail": {
-        "name": "Antonio Gonzalez"
+        "name": "Jean Valencia"
       },
       "authors": [
         {
-          "name": "Antonio Gonzalez"
+          "name": "Jean Valencia"
         }
       ],
       "content": [
@@ -311,131 +306,121 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El Gobierno de Bolivia confirmó el reciente miércoles que <span class=\"destacador\">26 mineros fueron rescatados con vida y uno falleció dentro de un yacimiento que quedó inundado por el desbordamiento de ríos</span> en el norte del departamento de La Paz, como consecuencia de las lluvias causadas por el fenómeno de El Niño.</p>\n<p>Los trabajadores quedaron atrapados desde el lunes en la noche en una mina en la localidad de San Lorenzo de Luriacana, en el municipio de Sorata, tras una inundación por el desbordamiento del río que anegó el yacimiento, cuyos ingresos también quedaron bloqueados por el lodo, troncos y otros materiales arrastrados por el agua.</p>\n<p>La información sobre la cantidad de mineros atrapados varió desde los reportes iniciales que dieron cuenta de más de una treintena, pero finalmente el ministro de Defensa, <strong>Ernesto Justiniano</strong>, precisó que eran 28 los trabajadores afectados por la inundación.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/inicia-el-rescate-de-27-mineros-atrapados-en-un-yacimiento-inundado-por-desborde-de-rios-en-bolivia.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/inicia-el-rescate-de-27-mineros-atrapados-en-un-yacimiento-inundado-por-desborde-de-rios-en-bolivia.shtml\">Inicia el rescate de 27 mineros atrapados en un yacimiento inundado por desborde de ríos en Bolivia</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 22:22</span>\n\t</div>\n</div>\n<p>Justiniano explicó que, según los relatos de los sobrevivientes, &#8220;cuando llegó la riada, una persona logró salir&#8221; y otro minero intentó seguirle, pero &#8220;no logró ganarle al turbión y lamentablemente ha fallecido&#8221;.</p>\n<h2>Búsqueda del minero fallecido</h2>\n<p>&#8220;<strong>Hemos logrado rescatar con vida a 26 personas</strong>&#8220;, indicó el ministro y agregó que los buzos especializados de la Armada de Bolivia <strong>continúan trabajando en el lugar para rescatar el cuerpo del fallecido</strong>.</p>\n<p>Destacó que el comandante de las Fuerzas Armadas, el vicealmirante Ernesto Alfaro, lideró en persona las labores de rescate en la mina.</p>\n<blockquote><p>Según Justiniano, en las próximas horas se evacuará del lugar en helicóptero a mujeres y niños, ya que el sitio está incomunicado por tierra debido a las inundaciones, lo que generó carencias &#8220;muy grandes&#8221;, como la falta de combustible.</p></blockquote>\n<p>Agregó que a futuro, se prevé trabajar para rehabilitar los puentes y vías dañadas en la zona, entre otras acciones.</p>\n<h2>Presidente de Bolivia realiza balance de emergencia en La Paz</h2>\n<p>En un mensaje en X, el presidente del país, <strong>Rodrigo Paz</strong>, expresó su solidaridad con la familia del minero fallecido.</p>\n<p>Paz también valoró el &#8220;despliegue colectivo, coordinado y lleno de compromiso&#8221; de militares, policías y funcionarios &#8220;que permitió salvar vidas&#8221;.</p>\n<p>Las autoridades nacionales y departamentales trabajaron desde la víspera junto a los representantes municipales de Sorata para rescatar a los trabajadores y atender también a otras familias afectadas por las inundaciones en esa y otras zonas del norte de La Paz.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\">Gran trabajo de nuestras Fuerzas Armadas, especialmente de los buzos de la Armada, de la Policía Boliviana y de todo el equipo de Gobierno bajo la conducción del ministro de Defensa.<br />\nUn reconocimiento especial al comandante en jefe de las Fuerzas Armadas quien descendió personalmente para participar en el rescate de los mineros.<br />\nUn despliegue colectivo, coordinado y lleno de compromiso que permitió salvar vidas.</p>\n<p>Nos confirman también el fallecimiento de uno de los mineros, ocurrido al inicio de esta emergencia. Lamentamos profundamente esta pérdida y acompañamos a su familia en este difícil momento. Los equipos continúan trabajando para recuperar su cuerpo y entregarlo a sus seres queridos.</p>\n<p>Acompañamos y reconocemos a quienes siguen en el terreno hasta completar esta tarea y dar tranquilidad a las familias. Que Dios bendiga la Patria. <img alt=\"🇧🇴\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f1e7-1f1f4.png\" style=\"height: 1em;\" /></p>\n<p>&mdash; Rodrigo Paz Pereira (@Rodrigo_PazP) <a href=\"https://x.com/Rodrigo_PazP/status/2135894419970875746?ref_src=twsrc%5Etfw\">December 24, 2026</a></p></blockquote>\n<p></p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/al-menos-seis-muertos-35-mineros-atrapados-y-60-desaparecidos-dejan-riadas-en-bolivia.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/al-menos-seis-muertos-35-mineros-atrapados-y-60-desaparecidos-dejan-riadas-en-bolivia.shtml\">Al menos seis muertos, 35 mineros atrapados y 60 desaparecidos dejan riadas en Bolivia</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 07:26</span>\n\t</div>\n</div>\n<p>Según datos de la Gobernación de La Paz, al menos unas 700 familias resultaron afectadas en el norte del departamento por las lluvias, deslizamientos, inundaciones y desbordamientos de ríos que también destruyeron cultivos, dañaron infraestructura vial y hasta el momento dejaron nueve fallecidos en esa región.</p>\n<p>Unos 69 municipios de La Paz se declararon en emergencia ante estos eventos y los más afectados por ahora son Sorata, Tipuani, Mapiri y Guanay.</p>\n<p>En octubre, Paz declaró la &#8220;emergencia nacional&#8221; para habilitar recursos &#8220;económicos y humanos&#8221; debido a la sequía y como prevención ante los primeros efectos y posibles riesgos de &#8220;heladas, granizadas, incendios forestales, inundaciones, riadas y desbordes asociados al fenómeno de El Niño 2026-2027&#8221;.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\" rel=\"nofollow\">Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>La publicación en el Diario Oficial de la <strong>ley miscelánea de reajuste</strong> al sector público marcó un <strong>punto de inflexión para las casas de apuestas online que funcionan de manera irregular en el país</strong>. Betano ya suspendió sus operaciones, mientras que, por su parte, el Gobierno evalúa un proyecto para establecer una marcha blanca para las plataformas.</p>\n<p>Con este hito, <strong>comenzará a regir la prohibición de su funcionamiento y publicidad en el país</strong>, abriendo un nuevo escenario para una industria que hasta ahora operaba bajo una zona gris de la legislación.</p>\n<p>Aunque el eje central de la normativa es el reajuste de las remuneraciones de los funcionarios públicos, <strong>su articulado también incorporó otras disposiciones</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml\">Tras su publicación en el Diario Oficial: ya es ilegal procesar pagos de apuestas en casinos online</a>\n\t\t<span style=\"display: none;\">Jueves 24 Diciembre, 2026 | 14:51</span>\n\t</div>\n</div>\n<p>Entre ellas, <strong>restricciones dirigidas a las plataformas de apuestas en línea</strong>, cuyo funcionamiento <strong>solo podrá desarrollarse bajo una autorización otorgada conforme a la legislación chilena</strong>.</p>\n<p>En concreto, el artículo 101 establece que los bancos, emisores y operadores de medios de pago que operan en Chile no podrán autorizar, procesar, transferir ni liquidar transacciones destinadas a financiar apuestas en plataformas de juego online.</p>\n<p>A ello se suma el <strong>artículo 100</strong>, que <strong>prohíbe toda forma de publicidad de estas plataformas en recintos deportivos de carácter público o fiscal</strong>, así como en la indumentaria y los implementos utilizados por los deportistas. Esta disposición <strong>comenzará a regir tres meses después de publicada la ley</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml\">Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"</a>\n\t\t<span style=\"display: none;\">Jueves 24 Diciembre, 2026 | 16:15</span>\n\t</div>\n</div>\n<p>Uno de los impulsores de estas indicaciones fue el senador de la Democracia Cristiana, Iván Flores, quien <strong>defendió la necesidad de avanzar en estas normativas</strong>. </p>\n<p>Y los primeros efectos comenzaron a evidenciarse. <span class=\"destacador\">Betano, una de las plataformas con mayor presencia en el mercado nacional, auspiciadora de clubes deportivos, influencers e incluso medios de comunicación, notificó la suspensión de sus operaciones en Chile</span>.</p>\n<p>No es el único movimiento. El <strong>procesador de pagos transfronterizos ProntoPaga también anunció, mediante un comunicado, que suspenderá sus servicios</strong> a todas las plataformas de juego en línea que operan en el país.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/futbol-chileno-da-portazo-a-milad-y-su-reforma-a-escritoriazos-clubes-se-negaron-a-modificar-medida.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/futbol-chileno-da-portazo-a-milad-y-su-reforma-a-escritoriazos-clubes-se-negaron-a-modificar-medida.shtml\">Fútbol chileno da ’portazo’ a Milad y su reforma a escritoriazos: clubes se negaron a modificar medida</a>\n\t\t<span style=\"display: none;\">Jueves 24 Diciembre, 2026 | 09:52</span>\n\t</div>\n</div>\n<p>Sin embargo, la entrada en vigencia de estas restricciones también ha abierto cuestionamientos sobre sus eventuales consecuencias.</p>\n<p>Hay quienes advierten que, lejos de terminar con las apuestas online, la prohibición podría empujar a los usuarios hacia un mercado clandestino. Esa es la postura del senador Rojo Edwards, quien sostiene que el camino debiera ser avanzar hacia una regulación de la industria.</p>\n<p>Una discusión que vuelve a poner en el centro el proyecto de ley que busca regular de manera permanente las plataformas de apuestas online y que actualmente se encuentra en la comisión de Economía del Senado.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/23/gobierno-insiste-en-regular-casas-de-apuestas-online-pese-a-que-el-congreso-voto-por-la-prohibicion.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/23/gobierno-insiste-en-regular-casas-de-apuestas-online-pese-a-que-el-congreso-voto-por-la-prohibicion.shtml\">Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 22:56</span>\n\t</div>\n</div>\n<p>Lo anterior, considerando que las disposiciones incorporadas en la ley de reajuste tienen vigencia durante 2027. Así lo planteó el senador de la UDI, Enrique Van Rysselberghe.</p>\n<p>Mientras se resuelve el debate dentro de la comisión de Economía, en el Ejecutivo se analiza otra alternativa: ingresar un nuevo proyecto de ley antes de marzo que contemple un período de transición de 12 meses (marcha blanca). </p>\n<p>El objetivo sería permitir, principalmente a los clubes deportivos, cumplir los contratos de auspicio que mantienen vigentes con las casas de apuestas.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\" rel=\"nofollow\">Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7065255",
-      "link": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml",
+      "id": "https://www.biobiochile.cl/?p=7066516",
+      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml"
         }
       ],
-      "published": "Thu, 24 Dec 2026 04:38:20 +0000",
+      "published": "Fri, 25 Dec 2026 04:33:28 +0000",
       "published_parsed": [
         2026,
         12,
-        24,
+        25,
         4,
-        38,
-        20,
-        3,
-        358,
+        33,
+        28,
+        4,
+        359,
         0
       ],
-      "summary": "<p>El Gobierno de Bolivia confirmó el reciente miércoles que en el norte del departamento de La Paz, como consecuencia de las lluvias causadas por el fenómeno de El Niño. Los trabajadores quedaron atrapados desde el lunes en la noche en una mina en la localidad de San Lorenzo de Luriacana, en el municipio de Sorata, &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\" rel=\"nofollow\">Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>La publicación en el Diario Oficial de la ley miscelánea de reajuste al sector público marcó un punto de inflexión para las casas de apuestas online que funcionan de manera irregular en el país. Betano ya suspendió sus operaciones, mientras que, por su parte, el Gobierno evalúa un proyecto para establecer una marcha blanca para &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\" rel=\"nofollow\">Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El Gobierno de Bolivia confirmó el reciente miércoles que en el norte del departamento de La Paz, como consecuencia de las lluvias causadas por el fenómeno de El Niño. Los trabajadores quedaron atrapados desde el lunes en la noche en una mina en la localidad de San Lorenzo de Luriacana, en el municipio de Sorata, &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/24/rescatan-con-vida-a-26-mineros-y-confirman-un-fallecido-tras-inundacion-de-yacimiento-en-bolivia.shtml\" rel=\"nofollow\">Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>La publicación en el Diario Oficial de la ley miscelánea de reajuste al sector público marcó un punto de inflexión para las casas de apuestas online que funcionan de manera irregular en el país. Betano ya suspendió sus operaciones, mientras que, por su parte, el Gobierno evalúa un proyecto para establecer una marcha blanca para &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\" rel=\"nofollow\">Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "América Latina",
+          "term": "Chile",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Armada de Bolivia",
+          "term": "apuestas online",
           "scheme": null,
           "label": null
         },
         {
-          "term": "búsqueda de desaparecidos",
+          "term": "betano",
           "scheme": null,
           "label": null
         },
         {
-          "term": "desborde de ríos",
+          "term": "casas de apuestas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Emergencia en Bolivia",
+          "term": "Comisión de Economía",
           "scheme": null,
           "label": null
         },
         {
-          "term": "fenómeno de El Niño",
+          "term": "Gobierno de Chile",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Inundaciones en Bolivia",
+          "term": "juegos de azar",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Inundaciones en Sorata",
+          "term": "Ley de reajuste",
           "scheme": null,
           "label": null
         },
         {
-          "term": "La Paz",
+          "term": "Marcha Blanca",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Lluvias en Bolivia",
+          "term": "Medios de Pago",
           "scheme": null,
           "label": null
         },
         {
-          "term": "mina inundada",
+          "term": "mercado clandestino",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Mineros atrapados",
+          "term": "prohibición de apuestas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "mineros bolivia",
+          "term": "Publicidad deportiva",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ministerio de Defensa",
+          "term": "regulación de apuestas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "rescate de mineros",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Rescate Minero",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Sorata",
+          "term": "Senado de Chile",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia",
+      "title": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Rescatan con vida a 26 mineros y confirman un fallecido tras inundación de yacimiento en Bolivia"
+        "value": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones"
       }
     }
   }
