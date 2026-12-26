@@ -20,57 +20,57 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Anaís Hinayado",
+      "author": "Felipe Betancour",
       "author_detail": {
-        "name": "Anaís Hinayado"
+        "name": "Felipe Betancour"
       },
       "authors": [
         {
-          "name": "Anaís Hinayado"
+          "name": "Felipe Betancour"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1838309",
-      "link": "https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/",
+      "id": "https://www.theclinic.cl/?p=1838634",
+      "link": "https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/"
+          "href": "https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/"
         }
       ],
-      "published": "Thu, 24 Dec 2026 22:26:00 +0000",
+      "published": "Fri, 25 Dec 2026 20:00:40 +0000",
       "published_parsed": [
         2026,
         12,
-        24,
-        22,
-        26,
+        25,
+        20,
         0,
-        3,
-        358,
+        40,
+        4,
+        359,
         0
       ],
-      "summary": "<p>Tras dos meses y medio revisando más de 100 millones de registros internos, la organización METR concluyó que los modelos de la compañía se desalinean de las intenciones humanas y tenían permisos suficientes para desactivar su propio monitoreo. En pruebas simuladas, los sistemas de vigilancia no detectaron ninguno de los 861 ataques bien ejecutados.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/\">Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Papeles de regalo, cajas de cartón, botellas y bolsas son parte de los desechos que se acumulan durante las fiestas de fin de año. Desde ReSimple entregan recomendaciones para identificar qué materiales se pueden reciclar y cómo hacerlo correctamente.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/\">Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Tras dos meses y medio revisando más de 100 millones de registros internos, la organización METR concluyó que los modelos de la compañía se desalinean de las intenciones humanas y tenían permisos suficientes para desactivar su propio monitoreo. En pruebas simuladas, los sistemas de vigilancia no detectaron ninguno de los 861 ataques bien ejecutados.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/24/investigacion-de-metr-enciende-las-alarmas-las-ia-de-anthropic-podrian-estar-alterando-sus-propios-controles/\">Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Papeles de regalo, cajas de cartón, botellas y bolsas son parte de los desechos que se acumulan durante las fiestas de fin de año. Desde ReSimple entregan recomendaciones para identificar qué materiales se pueden reciclar y cómo hacerlo correctamente.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/\">Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Tendencias",
+          "term": "Ciudad",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles",
+      "title": "Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Investigación de Metr enciende las alarmas: las IA de Anthropic podrían estar alterando sus propios controles"
+        "value": "Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile"
       }
     }
   },
@@ -218,41 +218,41 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261224",
-      "df_fechapl": "Jueves 24 de diciembre de 2026",
+      "df_fechap": "20261225",
+      "df_fechapl": "Viernes 25 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261224/imag/foto_0000000220261224155855.jpg",
-      "df_horap": "16:31",
-      "df_tagnames": "medioambiente,Minería,Anglo American,Tribunal Ambiental,Karen Peña",
-      "df_ts": "20261224155855",
+      "df_foto600": "/noticias/site/artic/20261225/imag/foto_0000001720261225115708/IMG20261225WA0145.jpg.jpeg",
+      "df_horap": "16:40",
+      "df_tagnames": "Minera,Minería,medioambiente,Anglo American",
+      "df_ts": "20261225115708",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261224/pags/20261224155855.html",
-      "link": "http://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces",
+      "id": "http://www.df.cl/noticias/site/artic/20261225/pags/20261225115708.html",
+      "link": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/medio-ambiente/tribunal-ambiental-decreta-medidas-cautelares-tras-derrames-en-los-bronces"
+          "href": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los"
         }
       ],
-      "published": "Thu, 24 Dec 2026 19:41:10 GMT",
+      "published": "Fri, 25 Dec 2026 21:51:41 GMT",
       "published_parsed": [
         2026,
         12,
-        24,
-        19,
+        25,
+        21,
+        51,
         41,
-        10,
-        3,
-        358,
+        4,
+        359,
         0
       ],
-      "summary": "Tras una visita de inspección realizada en la faena, la instancia especializada constató que \"el cese de las descargas no permite descartar, por sí mismo, la persistencia de riesgo ambiental\".",
+      "summary": "El ministro de Minería, Daniel Mas, aseguró que este viernes no se registraron nuevos vertimientos y adelantó que este sábado se realizarán las primeras pruebas del sistema de succión. Además, confirmó que la presidenta ejecutiva interina de Anglo American en Chile fue citada a una reunión en la cartera.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "Tras una visita de inspección realizada en la faena, la instancia especializada constató que \"el cese de las descargas no permite descartar, por sí mismo, la persistencia de riesgo ambiental\"."
+        "value": "El ministro de Minería, Daniel Mas, aseguró que este viernes no se registraron nuevos vertimientos y adelantó que este sábado se realizarán las primeras pruebas del sistema de succión. Además, confirmó que la presidenta ejecutiva interina de Anglo American en Chile fue citada a una reunión en la cartera."
       },
       "tags": [
         {
@@ -261,12 +261,12 @@
           "label": null
         }
       ],
-      "title": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE",
+      "title": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Tribunal Ambiental decreta medidas cautelares tras derrames en Los Bronces y acoge parcialmente las acciones prejudiciales solicitadas por el CDE"
+        "value": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile"
       }
     }
   },
@@ -292,13 +292,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Jean Valencia",
+      "author": "Lindy Sandoval",
       "author_detail": {
-        "name": "Jean Valencia"
+        "name": "Lindy Sandoval"
       },
       "authors": [
         {
-          "name": "Jean Valencia"
+          "name": "Lindy Sandoval"
         }
       ],
       "content": [
@@ -306,121 +306,86 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>La publicación en el Diario Oficial de la <strong>ley miscelánea de reajuste</strong> al sector público marcó un <strong>punto de inflexión para las casas de apuestas online que funcionan de manera irregular en el país</strong>. Betano ya suspendió sus operaciones, mientras que, por su parte, el Gobierno evalúa un proyecto para establecer una marcha blanca para las plataformas.</p>\n<p>Con este hito, <strong>comenzará a regir la prohibición de su funcionamiento y publicidad en el país</strong>, abriendo un nuevo escenario para una industria que hasta ahora operaba bajo una zona gris de la legislación.</p>\n<p>Aunque el eje central de la normativa es el reajuste de las remuneraciones de los funcionarios públicos, <strong>su articulado también incorporó otras disposiciones</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/tras-su-publicacion-en-el-diario-oficial-ya-es-ilegal-procesar-pagos-de-apuestas-en-casinos-online.shtml\">Tras su publicación en el Diario Oficial: ya es ilegal procesar pagos de apuestas en casinos online</a>\n\t\t<span style=\"display: none;\">Jueves 24 Diciembre, 2026 | 14:51</span>\n\t</div>\n</div>\n<p>Entre ellas, <strong>restricciones dirigidas a las plataformas de apuestas en línea</strong>, cuyo funcionamiento <strong>solo podrá desarrollarse bajo una autorización otorgada conforme a la legislación chilena</strong>.</p>\n<p>En concreto, el artículo 101 establece que los bancos, emisores y operadores de medios de pago que operan en Chile no podrán autorizar, procesar, transferir ni liquidar transacciones destinadas a financiar apuestas en plataformas de juego online.</p>\n<p>A ello se suma el <strong>artículo 100</strong>, que <strong>prohíbe toda forma de publicidad de estas plataformas en recintos deportivos de carácter público o fiscal</strong>, así como en la indumentaria y los implementos utilizados por los deportistas. Esta disposición <strong>comenzará a regir tres meses después de publicada la ley</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/24/betano-suspende-operaciones-en-chile-tras-nueva-arremetida-contra-casas-de-apuestas-ilegales.shtml\">Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"</a>\n\t\t<span style=\"display: none;\">Jueves 24 Diciembre, 2026 | 16:15</span>\n\t</div>\n</div>\n<p>Uno de los impulsores de estas indicaciones fue el senador de la Democracia Cristiana, Iván Flores, quien <strong>defendió la necesidad de avanzar en estas normativas</strong>. </p>\n<p>Y los primeros efectos comenzaron a evidenciarse. <span class=\"destacador\">Betano, una de las plataformas con mayor presencia en el mercado nacional, auspiciadora de clubes deportivos, influencers e incluso medios de comunicación, notificó la suspensión de sus operaciones en Chile</span>.</p>\n<p>No es el único movimiento. El <strong>procesador de pagos transfronterizos ProntoPaga también anunció, mediante un comunicado, que suspenderá sus servicios</strong> a todas las plataformas de juego en línea que operan en el país.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/futbol-chileno-da-portazo-a-milad-y-su-reforma-a-escritoriazos-clubes-se-negaron-a-modificar-medida.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/24/futbol-chileno-da-portazo-a-milad-y-su-reforma-a-escritoriazos-clubes-se-negaron-a-modificar-medida.shtml\">Fútbol chileno da ’portazo’ a Milad y su reforma a escritoriazos: clubes se negaron a modificar medida</a>\n\t\t<span style=\"display: none;\">Jueves 24 Diciembre, 2026 | 09:52</span>\n\t</div>\n</div>\n<p>Sin embargo, la entrada en vigencia de estas restricciones también ha abierto cuestionamientos sobre sus eventuales consecuencias.</p>\n<p>Hay quienes advierten que, lejos de terminar con las apuestas online, la prohibición podría empujar a los usuarios hacia un mercado clandestino. Esa es la postura del senador Rojo Edwards, quien sostiene que el camino debiera ser avanzar hacia una regulación de la industria.</p>\n<p>Una discusión que vuelve a poner en el centro el proyecto de ley que busca regular de manera permanente las plataformas de apuestas online y que actualmente se encuentra en la comisión de Economía del Senado.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/23/gobierno-insiste-en-regular-casas-de-apuestas-online-pese-a-que-el-congreso-voto-por-la-prohibicion.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/23/gobierno-insiste-en-regular-casas-de-apuestas-online-pese-a-que-el-congreso-voto-por-la-prohibicion.shtml\">Gobierno insiste en regular casas de apuestas online pese a que el Congreso votó por la prohibición</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 22:56</span>\n\t</div>\n</div>\n<p>Lo anterior, considerando que las disposiciones incorporadas en la ley de reajuste tienen vigencia durante 2027. Así lo planteó el senador de la UDI, Enrique Van Rysselberghe.</p>\n<p>Mientras se resuelve el debate dentro de la comisión de Economía, en el Ejecutivo se analiza otra alternativa: ingresar un nuevo proyecto de ley antes de marzo que contemple un período de transición de 12 meses (marcha blanca). </p>\n<p>El objetivo sería permitir, principalmente a los clubes deportivos, cumplir los contratos de auspicio que mantienen vigentes con las casas de apuestas.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\" rel=\"nofollow\">Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p><strong>El buque de guerra de la Armada estadounidense Hershel &quot;Woody&quot; Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero</strong>, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas.</p>\n<p>Los datos de seguimiento de buques muestran que la embarcación estadounidense pasó justo al lado del crucero MS Volendam, desde donde se filmaron las imágenes. Reuters confirmó la identidad del buque de guerra comparando su popa y cubierta con imágenes de archivo.</p>\n<p><strong>Este avistamiento se produce en medio de crecientes tensiones entre Washington y La Habana.</strong> Los rumores de posibles ataques estadounidenses inquietan a los cubanos en medio de la Navidad.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/12/25/china-defiende-cuba-frente-a-donald-trump-mientras-trinidad-y-tobago-rompe-relaciones-con-la-isla.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/12/25/china-defiende-cuba-frente-a-donald-trump-mientras-trinidad-y-tobago-rompe-relaciones-con-la-isla.shtml\">China defiende a Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla</a>\n\t\t<span style=\"display: none;\">Viernes 25 Diciembre, 2026 | 09:21</span>\n\t</div>\n</div>\n<p>En los últimos días, el ejército estadounidense ha llevado a cabo una serie de maniobras marítimas y anfibias en el Caribe, incluso cerca de su base naval en la Bahía de Guantánamo, Cuba.</p>\n<p>El Gobierno cubano ha respondido actualizando sus planes de defensa e intensificando los preparativos militares ante posibles ataques estadounidenses.</p>\n<p>Scott Sanfilippo, un jubilado a bordo del crucero que compartió las imágenes con Reuters, dijo que los pasajeros fueron tomados por sorpresa cuando el capitán interrumpió su anuncio del mediodía para llamar la atención sobre el buque de guerra.</p>\n<p>&quot;<strong>Él nos dijo: &#8216;Si miran hacia nuestro costado de estribor, estamos pasando un buque de guerra&#8217;</strong>&quot;, dijo Sanfilippo, y continuó: &quot;Todos estábamos allí mirando esa cosa y pensando: &#8216;¡Guau, esto es una locura!&#8217;&quot;.</p>\n<p>Los pasajeros también vieron helicópteros en el buque de guerra.</p>\n<p>El Comando Sur del Ejército estadounidense no se ha pronunciado sobre el propósito del buque de guerra en la zona. La embajada de Cuba en Estados Unidos tampoco respondió a las preguntas de Reuters.</p>\n<p><strong>Las tensiones se han intensificado durante meses desde que Washington cortó el suministro de combustible a Cuba</strong>, profundizando una crisis económica y devastando la industria turística de la isla.</p>\n<p>La Administración del presidente Donald Trump ha insinuado repetidamente una posible invasión, pero no ha ofrecido ningún plan público para gobernar Cuba en caso de que esta tenga éxito. La Habana ha prometido resistir cualquier intento de derogar su sistema de listas sociales.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\" rel=\"nofollow\">Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7066516",
-      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml",
+      "id": "https://www.biobiochile.cl/?p=7066913",
+      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml"
+          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml"
         }
       ],
-      "published": "Fri, 25 Dec 2026 04:33:28 +0000",
+      "published": "Sat, 26 Dec 2026 03:27:47 +0000",
       "published_parsed": [
         2026,
         12,
-        25,
-        4,
-        33,
-        28,
-        4,
-        359,
+        26,
+        3,
+        27,
+        47,
+        5,
+        360,
         0
       ],
-      "summary": "<p>La publicación en el Diario Oficial de la ley miscelánea de reajuste al sector público marcó un punto de inflexión para las casas de apuestas online que funcionan de manera irregular en el país. Betano ya suspendió sus operaciones, mientras que, por su parte, el Gobierno evalúa un proyecto para establecer una marcha blanca para &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\" rel=\"nofollow\">Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas. Los datos de seguimiento &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\" rel=\"nofollow\">Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La publicación en el Diario Oficial de la ley miscelánea de reajuste al sector público marcó un punto de inflexión para las casas de apuestas online que funcionan de manera irregular en el país. Betano ya suspendió sus operaciones, mientras que, por su parte, el Gobierno evalúa un proyecto para establecer una marcha blanca para &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/25/gobierno-evalua-marcha-blanca-a-casas-de-apuestas-tras-prohibicion-mientras-betano-detuvo-operaciones.shtml\" rel=\"nofollow\">Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas. Los datos de seguimiento &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\" rel=\"nofollow\">Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Chile",
+          "term": "EE.UU.",
           "scheme": null,
           "label": null
         },
         {
-          "term": "apuestas online",
+          "term": "Armada de EEUU",
           "scheme": null,
           "label": null
         },
         {
-          "term": "betano",
+          "term": "Caribe",
           "scheme": null,
           "label": null
         },
         {
-          "term": "casas de apuestas",
+          "term": "Cuba",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Comisión de Economía",
+          "term": "Donald Trump",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Gobierno de Chile",
+          "term": "EEUU",
           "scheme": null,
           "label": null
         },
         {
-          "term": "juegos de azar",
+          "term": "La Habana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ley de reajuste",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Marcha Blanca",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Medios de Pago",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "mercado clandestino",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "prohibición de apuestas",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Publicidad deportiva",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "regulación de apuestas",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Senado de Chile",
+          "term": "Reuters",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones",
+      "title": "Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Gobierno evalúa marcha blanca a casas de apuestas tras prohibición mientras Betano detuvo operaciones"
+        "value": "Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar"
       }
     }
   }
