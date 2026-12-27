@@ -20,57 +20,77 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Felipe Betancour",
+      "author": "Carolina Mardones L.",
       "author_detail": {
-        "name": "Felipe Betancour"
+        "name": "Carolina Mardones L."
       },
       "authors": [
         {
-          "name": "Felipe Betancour"
+          "name": "Carolina Mardones L."
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1838634",
-      "link": "https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/",
+      "id": "https://www.theclinic.cl/?p=1838673",
+      "link": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/"
+          "href": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/"
         }
       ],
-      "published": "Fri, 25 Dec 2026 20:00:40 +0000",
+      "published": "Sat, 26 Dec 2026 21:00:00 +0000",
       "published_parsed": [
         2026,
         12,
-        25,
-        20,
+        26,
+        21,
         0,
-        40,
-        4,
-        359,
+        0,
+        5,
+        360,
         0
       ],
-      "summary": "<p>Papeles de regalo, cajas de cartón, botellas y bolsas son parte de los desechos que se acumulan durante las fiestas de fin de año. Desde ReSimple entregan recomendaciones para identificar qué materiales se pueden reciclar y cómo hacerlo correctamente.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/\">Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Rodolfo Sapiains, académico de la Facultad de Ciencias Sociales de la U. de Chile e investigador del Centro de Ciencia del Clima y la Resiliencia (CR2), explica cómo la información que recibimos y la exposición que tengamos sobre la emergencia y contaminación del Río Mapocho, puede llegar a generar cuadros de ecoansiedad. Asimismo, entrega sugerencias para su manejo.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/\">Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Papeles de regalo, cajas de cartón, botellas y bolsas son parte de los desechos que se acumulan durante las fiestas de fin de año. Desde ReSimple entregan recomendaciones para identificar qué materiales se pueden reciclar y cómo hacerlo correctamente.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/25/como-reciclar-en-navidad-y-ano-nuevo-los-residuos-aumentan-un-30-durante-diciembre-en-chile/\">Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Rodolfo Sapiains, académico de la Facultad de Ciencias Sociales de la U. de Chile e investigador del Centro de Ciencia del Clima y la Resiliencia (CR2), explica cómo la información que recibimos y la exposición que tengamos sobre la emergencia y contaminación del Río Mapocho, puede llegar a generar cuadros de ecoansiedad. Asimismo, entrega sugerencias para su manejo.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/\">Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Ciudad",
+          "term": "Tendencias",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "contaminación",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "ecoansiedad",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "mapocho",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "rio mapocho",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile",
+      "title": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Cómo reciclar en Navidad y Año Nuevo: los residuos aumentan un 30% durante diciembre en Chile"
+        "value": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla"
       }
     }
   },
@@ -218,55 +238,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261225",
-      "df_fechapl": "Viernes 25 de diciembre de 2026",
+      "df_fechap": "20261226",
+      "df_fechapl": "Sábado 26 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261225/imag/foto_0000001720261225115708/IMG20261225WA0145.jpg.jpeg",
-      "df_horap": "16:40",
-      "df_tagnames": "Minera,Minería,medioambiente,Anglo American",
-      "df_ts": "20261225115708",
+      "df_foto600": "/noticias/site/artic/20261226/imag/foto_0000000220261226123845/IBARRAEMANUELSUPERINTENDENTEMEDIOAMBIENTEJC_202609.jpg",
+      "df_horap": "21:00",
+      "df_tagnames": "",
+      "df_ts": "20261226123845",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261225/pags/20261225115708.html",
-      "link": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
+      "id": "http://www.df.cl/noticias/site/artic/20261226/pags/20261226123845.html",
+      "link": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los"
+          "href": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar"
         }
       ],
-      "published": "Fri, 25 Dec 2026 21:51:41 GMT",
+      "published": "Sat, 26 Dec 2026 23:26:06 GMT",
       "published_parsed": [
         2026,
         12,
-        25,
-        21,
-        51,
-        41,
-        4,
-        359,
+        26,
+        23,
+        26,
+        6,
+        5,
+        360,
         0
       ],
-      "summary": "El ministro de Minería, Daniel Mas, aseguró que este viernes no se registraron nuevos vertimientos y adelantó que este sábado se realizarán las primeras pruebas del sistema de succión. Además, confirmó que la presidenta ejecutiva interina de Anglo American en Chile fue citada a una reunión en la cartera.",
+      "summary": "A un mes del primer derrame, el superintendente del Medio Ambiente aborda la emergencia en Los Bronces, a la que se refiere como “la más grande en la historia de la SMA”.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "El ministro de Minería, Daniel Mas, aseguró que este viernes no se registraron nuevos vertimientos y adelantó que este sábado se realizarán las primeras pruebas del sistema de succión. Además, confirmó que la presidenta ejecutiva interina de Anglo American en Chile fue citada a una reunión en la cartera."
+        "value": "A un mes del primer derrame, el superintendente del Medio Ambiente aborda la emergencia en Los Bronces, a la que se refiere como “la más grande en la historia de la SMA”."
       },
       "tags": [
         {
-          "term": "Empresas",
+          "term": "DF MAS",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
+      "title": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile"
+        "value": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”"
       }
     }
   },
@@ -306,86 +326,121 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p><strong>El buque de guerra de la Armada estadounidense Hershel &quot;Woody&quot; Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero</strong>, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas.</p>\n<p>Los datos de seguimiento de buques muestran que la embarcación estadounidense pasó justo al lado del crucero MS Volendam, desde donde se filmaron las imágenes. Reuters confirmó la identidad del buque de guerra comparando su popa y cubierta con imágenes de archivo.</p>\n<p><strong>Este avistamiento se produce en medio de crecientes tensiones entre Washington y La Habana.</strong> Los rumores de posibles ataques estadounidenses inquietan a los cubanos en medio de la Navidad.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/12/25/china-defiende-cuba-frente-a-donald-trump-mientras-trinidad-y-tobago-rompe-relaciones-con-la-isla.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/12/25/china-defiende-cuba-frente-a-donald-trump-mientras-trinidad-y-tobago-rompe-relaciones-con-la-isla.shtml\">China defiende a Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla</a>\n\t\t<span style=\"display: none;\">Viernes 25 Diciembre, 2026 | 09:21</span>\n\t</div>\n</div>\n<p>En los últimos días, el ejército estadounidense ha llevado a cabo una serie de maniobras marítimas y anfibias en el Caribe, incluso cerca de su base naval en la Bahía de Guantánamo, Cuba.</p>\n<p>El Gobierno cubano ha respondido actualizando sus planes de defensa e intensificando los preparativos militares ante posibles ataques estadounidenses.</p>\n<p>Scott Sanfilippo, un jubilado a bordo del crucero que compartió las imágenes con Reuters, dijo que los pasajeros fueron tomados por sorpresa cuando el capitán interrumpió su anuncio del mediodía para llamar la atención sobre el buque de guerra.</p>\n<p>&quot;<strong>Él nos dijo: &#8216;Si miran hacia nuestro costado de estribor, estamos pasando un buque de guerra&#8217;</strong>&quot;, dijo Sanfilippo, y continuó: &quot;Todos estábamos allí mirando esa cosa y pensando: &#8216;¡Guau, esto es una locura!&#8217;&quot;.</p>\n<p>Los pasajeros también vieron helicópteros en el buque de guerra.</p>\n<p>El Comando Sur del Ejército estadounidense no se ha pronunciado sobre el propósito del buque de guerra en la zona. La embajada de Cuba en Estados Unidos tampoco respondió a las preguntas de Reuters.</p>\n<p><strong>Las tensiones se han intensificado durante meses desde que Washington cortó el suministro de combustible a Cuba</strong>, profundizando una crisis económica y devastando la industria turística de la isla.</p>\n<p>La Administración del presidente Donald Trump ha insinuado repetidamente una posible invasión, pero no ha ofrecido ningún plan público para gobernar Cuba en caso de que esta tenga éxito. La Habana ha prometido resistir cualquier intento de derogar su sistema de listas sociales.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\" rel=\"nofollow\">Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El ministro del Trabajo, <strong>Diego Schalper</strong>, en exclusiva con La Radio, <strong>valoró la propuesta del Partido por la Democracia (PPD) contra la crisis de desempleo</strong>, aunque no se comprometió con plazos para implementarla.</p>\n<p>El PPD le entregó un plan de 17 medidas llamado &#8220;Chile Vuelve a Trabajar&#8221;. Entre estas, un subsidio a través del Sence para contratar a personas desempleadas, con mayores montos para mayores de 55 años, jóvenes y mujeres.</p>\n<p>El ministro señaló que la propuesta muestra un trabajo serio, con expertos y parlamentarios, asegurando que el Ministerio la estudia con la misma atención que las de otros partidos.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/los-factores-que-tienen-a-extranjeros-con-un-desempleo-menor-al-de-los-chilenos.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/los-factores-que-tienen-a-extranjeros-con-un-desempleo-menor-al-de-los-chilenos.shtml\">Los factores que tienen a extranjeros con un desempleo menor al de los chilenos</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 13:17</span>\n\t</div>\n</div>\n<p>Sobre la posibilidad de implementarla en lo que queda del año legislativo, Schalper planteó que dependerá de la voluntad de los distintos actores.</p>\n<p>&#8220;Bueno, <strong>eso va a depender de la voluntad de los distintos actores.</strong> Al menos lo que va a buscar el Ministerio es una agenda que efectivamente mire las distintas visiones que existen, pero obviamente que el norte que nos guía es qué es lo más eficaz para generar más y mejores empleos, que es lo que hemos venido defendiendo&#8221;, aseveró.</p>\n<p>Con el desempleo como preocupación, <strong>el desafío para el Gobierno será transformar estas conversaciones en un acuerdo amplio por el empleo</strong>, sin instaurar un nuevo flanco en torno a las 40 horas.</p>\n<blockquote><p>La información es de Emilio Schwarz.</p></blockquote>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\" rel=\"nofollow\">Schalper valora plan del PPD sobre empleo: &quot;Va a depender de la voluntad de los distintos actores&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7066913",
-      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml",
+      "id": "https://www.biobiochile.cl/?p=7067299",
+      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml"
+          "href": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml"
         }
       ],
-      "published": "Sat, 26 Dec 2026 03:27:47 +0000",
+      "published": "Sun, 27 Dec 2026 03:43:09 +0000",
       "published_parsed": [
         2026,
         12,
-        26,
-        3,
         27,
-        47,
-        5,
-        360,
+        3,
+        43,
+        9,
+        6,
+        361,
         0
       ],
-      "summary": "<p>El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas. Los datos de seguimiento &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\" rel=\"nofollow\">Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El ministro del Trabajo, Diego Schalper, en exclusiva con La Radio, valoró la propuesta del Partido por la Democracia (PPD) contra la crisis de desempleo, aunque no se comprometió con plazos para implementarla. El PPD le entregó un plan de 17 medidas llamado &#8220;Chile Vuelve a Trabajar&#8221;. Entre estas, un subsidio a través del Sence &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\" rel=\"nofollow\">Schalper valora plan del PPD sobre empleo: &quot;Va a depender de la voluntad de los distintos actores&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas. Los datos de seguimiento &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/26/buque-de-guerra-de-eeuu-es-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar.shtml\" rel=\"nofollow\">Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El ministro del Trabajo, Diego Schalper, en exclusiva con La Radio, valoró la propuesta del Partido por la Democracia (PPD) contra la crisis de desempleo, aunque no se comprometió con plazos para implementarla. El PPD le entregó un plan de 17 medidas llamado &#8220;Chile Vuelve a Trabajar&#8221;. Entre estas, un subsidio a través del Sence &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\" rel=\"nofollow\">Schalper valora plan del PPD sobre empleo: &quot;Va a depender de la voluntad de los distintos actores&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "EE.UU.",
+          "term": "Chile",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Armada de EEUU",
+          "term": "Chile Vuelve a Trabajar",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Caribe",
+          "term": "contratación laboral",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cuba",
+          "term": "Creación de Empleo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Donald Trump",
+          "term": "Desempleo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "EEUU",
+          "term": "Diego Schalper",
           "scheme": null,
           "label": null
         },
         {
-          "term": "La Habana",
+          "term": "Empleo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Reuters",
+          "term": "jóvenes desempleados",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Mercado Laboral",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Ministerio del Trabajo",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Mujeres Trabajadoras",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Partido Por la Democracia",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Políticas Laborales",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Sence",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Subsidio al Empleo",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar",
+      "title": "Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Buque de guerra de EEUU es visto frente a las costas de Cuba en medio del temor a un ataque militar"
+        "value": "Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\""
       }
     }
   }
