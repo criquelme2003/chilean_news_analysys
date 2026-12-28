@@ -30,67 +30,67 @@
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1838673",
-      "link": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/",
+      "id": "https://www.theclinic.cl/?p=1838797",
+      "link": "https://www.theclinic.cl/2026/12/27/me-van-a-agradecer-en-cinco-anos-la-respuesta-de-lincolao-a-los-criticos-de-su-gestion-y-el-acuerdo-con-openai/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/"
+          "href": "https://www.theclinic.cl/2026/12/27/me-van-a-agradecer-en-cinco-anos-la-respuesta-de-lincolao-a-los-criticos-de-su-gestion-y-el-acuerdo-con-openai/"
         }
       ],
-      "published": "Sat, 26 Dec 2026 21:00:00 +0000",
+      "published": "Sun, 27 Dec 2026 17:21:11 +0000",
       "published_parsed": [
         2026,
         12,
-        26,
+        27,
+        17,
         21,
-        0,
-        0,
-        5,
-        360,
+        11,
+        6,
+        361,
         0
       ],
-      "summary": "<p>Rodolfo Sapiains, académico de la Facultad de Ciencias Sociales de la U. de Chile e investigador del Centro de Ciencia del Clima y la Resiliencia (CR2), explica cómo la información que recibimos y la exposición que tengamos sobre la emergencia y contaminación del Río Mapocho, puede llegar a generar cuadros de ecoansiedad. Asimismo, entrega sugerencias para su manejo.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/\">Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>La titular de Ciencia respaldó el memorándum de cooperación con OpenAI como apuesta de modernización estatal. Con respecto a los detractores del acuerdo, asegura: “Voy a LinkedIn y busco lo que han hecho”.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/27/me-van-a-agradecer-en-cinco-anos-la-respuesta-de-lincolao-a-los-criticos-de-su-gestion-y-el-acuerdo-con-openai/\">“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Rodolfo Sapiains, académico de la Facultad de Ciencias Sociales de la U. de Chile e investigador del Centro de Ciencia del Clima y la Resiliencia (CR2), explica cómo la información que recibimos y la exposición que tengamos sobre la emergencia y contaminación del Río Mapocho, puede llegar a generar cuadros de ecoansiedad. Asimismo, entrega sugerencias para su manejo.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/26/experto-advierte-que-contaminacion-del-mapocho-puede-detonar-ecoansiedad-y-entrega-claves-para-enfrentarla/\">Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>La titular de Ciencia respaldó el memorándum de cooperación con OpenAI como apuesta de modernización estatal. Con respecto a los detractores del acuerdo, asegura: “Voy a LinkedIn y busco lo que han hecho”.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/27/me-van-a-agradecer-en-cinco-anos-la-respuesta-de-lincolao-a-los-criticos-de-su-gestion-y-el-acuerdo-con-openai/\">“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Tendencias",
+          "term": "Política",
           "scheme": null,
           "label": null
         },
         {
-          "term": "contaminación",
+          "term": "ciencias",
           "scheme": null,
           "label": null
         },
         {
-          "term": "ecoansiedad",
+          "term": "inteligencia artificial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "mapocho",
+          "term": "OpenIA",
           "scheme": null,
           "label": null
         },
         {
-          "term": "rio mapocho",
+          "term": "Ximena Lincolao",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
+      "title": "“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla"
+        "value": "“Me van a agradecer en cinco años”: la respuesta de Lincolao a los críticos de su gestión y el acuerdo con OpenAI"
       }
     }
   },
@@ -238,55 +238,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261226",
-      "df_fechapl": "Sábado 26 de diciembre de 2026",
+      "df_fechap": "20261227",
+      "df_fechapl": "Domingo 27 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261226/imag/foto_0000000220261226123845/IBARRAEMANUELSUPERINTENDENTEMEDIOAMBIENTEJC_202609.jpg",
-      "df_horap": "21:00",
-      "df_tagnames": "",
-      "df_ts": "20261226123845",
+      "df_foto600": "/noticias/site/artic/20261227/imag/foto_0000001220261227223306/HalXkyAX0AAwdsh.jpg",
+      "df_horap": "22:32",
+      "df_tagnames": "José Antonio Kast,Los Bronces,Anglo American",
+      "df_ts": "20261227223306",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261226/pags/20261226123845.html",
-      "link": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
+      "id": "http://www.df.cl/noticias/site/artic/20261227/pags/20261227223306.html",
+      "link": "http://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar"
+          "href": "http://www.df.cl/economia-y-politica/politica/los-bronces-kast-extiende-despliegue-ante-la-emergencia-y-gobierno"
         }
       ],
-      "published": "Sat, 26 Dec 2026 23:26:06 GMT",
+      "published": "Mon, 28 Dec 2026 01:45:32 GMT",
       "published_parsed": [
         2026,
         12,
-        26,
-        23,
-        26,
-        6,
-        5,
-        360,
+        28,
+        1,
+        45,
+        32,
+        0,
+        362,
         0
       ],
-      "summary": "A un mes del primer derrame, el superintendente del Medio Ambiente aborda la emergencia en Los Bronces, a la que se refiere como “la más grande en la historia de la SMA”.",
+      "summary": "El ministro de Minería, Daniel Mas, destacó que la probabilidad de racionamiento de agua ha bajado ante los menores niveles de manganeso en el río Mapocho.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "A un mes del primer derrame, el superintendente del Medio Ambiente aborda la emergencia en Los Bronces, a la que se refiere como “la más grande en la historia de la SMA”."
+        "value": "El ministro de Minería, Daniel Mas, destacó que la probabilidad de racionamiento de agua ha bajado ante los menores niveles de manganeso en el río Mapocho."
       },
       "tags": [
         {
-          "term": "DF MAS",
+          "term": "Economía y Política",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
+      "title": "Los Bronces: Kast extiende despliegue ante la emergencia y gobierno presiona a Anglo por compensaciones a los afectados",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”"
+        "value": "Los Bronces: Kast extiende despliegue ante la emergencia y gobierno presiona a Anglo por compensaciones a los afectados"
       }
     }
   },
@@ -312,13 +312,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Lindy Sandoval",
+      "author": "Constanza Bello Caipillán",
       "author_detail": {
-        "name": "Lindy Sandoval"
+        "name": "Constanza Bello Caipillán"
       },
       "authors": [
         {
-          "name": "Lindy Sandoval"
+          "name": "Constanza Bello Caipillán"
         }
       ],
       "content": [
@@ -326,121 +326,136 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El ministro del Trabajo, <strong>Diego Schalper</strong>, en exclusiva con La Radio, <strong>valoró la propuesta del Partido por la Democracia (PPD) contra la crisis de desempleo</strong>, aunque no se comprometió con plazos para implementarla.</p>\n<p>El PPD le entregó un plan de 17 medidas llamado &#8220;Chile Vuelve a Trabajar&#8221;. Entre estas, un subsidio a través del Sence para contratar a personas desempleadas, con mayores montos para mayores de 55 años, jóvenes y mujeres.</p>\n<p>El ministro señaló que la propuesta muestra un trabajo serio, con expertos y parlamentarios, asegurando que el Ministerio la estudia con la misma atención que las de otros partidos.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/los-factores-que-tienen-a-extranjeros-con-un-desempleo-menor-al-de-los-chilenos.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/23/los-factores-que-tienen-a-extranjeros-con-un-desempleo-menor-al-de-los-chilenos.shtml\">Los factores que tienen a extranjeros con un desempleo menor al de los chilenos</a>\n\t\t<span style=\"display: none;\">Miércoles 23 Diciembre, 2026 | 13:17</span>\n\t</div>\n</div>\n<p>Sobre la posibilidad de implementarla en lo que queda del año legislativo, Schalper planteó que dependerá de la voluntad de los distintos actores.</p>\n<p>&#8220;Bueno, <strong>eso va a depender de la voluntad de los distintos actores.</strong> Al menos lo que va a buscar el Ministerio es una agenda que efectivamente mire las distintas visiones que existen, pero obviamente que el norte que nos guía es qué es lo más eficaz para generar más y mejores empleos, que es lo que hemos venido defendiendo&#8221;, aseveró.</p>\n<p>Con el desempleo como preocupación, <strong>el desafío para el Gobierno será transformar estas conversaciones en un acuerdo amplio por el empleo</strong>, sin instaurar un nuevo flanco en torno a las 40 horas.</p>\n<blockquote><p>La información es de Emilio Schwarz.</p></blockquote>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\" rel=\"nofollow\">Schalper valora plan del PPD sobre empleo: &quot;Va a depender de la voluntad de los distintos actores&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>Durante seis años estuvo al aire la serie de Canal 13, <em>&#8216;Los 80&#8217;</em>, donde <strong>Daniel Muñoz</strong> interpretó a uno de los protagonistas, el mítico <strong>Juan Herrera</strong>. El personaje caló hondo y hasta el día de hoy es recordado por los televidentes.</p>\n<p>Incluso, durante la pandemia, la producción fue una de las que resurgió a través del streaming, por lo que en varias ocasiones el público ha pedido hacer una nueva temporada.</p>\n<p>Sin embargo, ese sueño lo echó por tierra el actor de 60 años, quien reveló que no volvería a interpretar a Juan Herrera. De hecho, se lo propusieron y se negó. </p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/27/cambio-los-15-segundos-por-mensajes-de-carino-el-homenaje-que-emociono-a-paty-cofre.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/27/cambio-los-15-segundos-por-mensajes-de-carino-el-homenaje-que-emociono-a-paty-cofre.shtml\">Cambió los \"15 segundos\" por mensajes de cariño: el homenaje que emocionó a Paty Cofré</a>\n\t\t<span style=\"display: none;\">Domingo 27 Diciembre, 2026 | 23:02</span>\n\t</div>\n</div>\n<p>En su participación en el podcast <a href=\"https://www.youtube.com/watch?v=XUBTkCW1nrU&#038;t=2319s\" rel=\"noopener\" target=\"_blank\"><em>&#8216;Superclásicos&#8217;</em></a> el artista excusó que el personaje pertenece únicamente al contexto que le da la serie, por lo que volver a interpretarlo, según sus palabras, <strong>&#8220;sería fatal&#8221;</strong>.</p>\n<p>&#8220;Juan Herrera. De hecho, me ofrecieron retomar la serie… Es que Juan Herrera es un personaje que está dentro de un contexto que es la serie de <em>&#8216;Los 80&#8217;</em>″, partió contando tras ser consultado sobre &#8220;¿Cuál es el personaje que no volverías a interpretar ni aunque te triplicaran los honorarios?&#8221;. </p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/27/katyna-huberman-desmenuza-la-semana-clave-de-la-baronesa-estamos-agradecidos-de-tener-pega.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/27/katyna-huberman-desmenuza-la-semana-clave-de-la-baronesa-estamos-agradecidos-de-tener-pega.shtml\">Katyna Huberman desmenuza la semana clave de ’La Baronesa’: \"Estamos agradecidos de tener pega\"</a>\n\t\t<span style=\"display: none;\">Domingo 27 Diciembre, 2026 | 07:20</span>\n\t</div>\n</div>\n<p>&#8220;<strong>Me han ofrecido hacer comerciales</strong>, me han ofrecido hacer <em>&#8216;Los 90&#8217;</em> con la familia, y en el caso mío y de Tamara (Acosta) <strong>dijimos que no</strong>”, dijo sobre su compañera de reparto que interpretó a su esposa, Ana López.</p>\n<p>Al respecto argumentó Daniel Muñoz: &#8220;Porque es tan definido y sacarlo de ese contexto, es, como… no sé. Y <strong>lo más probable es que no funcionaría bien. Así que yo creo que Juan Herrera tiene su momento, su espacio, y sacarlo de ahí yo creo que sería fata</strong>l&#8221;, concluyó al respecto.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml\" rel=\"nofollow\">Daniel Muñoz reveló por qué no volvería a interpretar a &quot;Juan Herrera&quot; de ’Los 80’: &quot;Sería fatal&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7067299",
-      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml",
+      "id": "https://www.biobiochile.cl/?p=7067724",
+      "link": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml"
+          "href": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml"
         }
       ],
-      "published": "Sun, 27 Dec 2026 03:43:09 +0000",
+      "published": "Mon, 28 Dec 2026 03:47:01 +0000",
       "published_parsed": [
         2026,
         12,
-        27,
+        28,
         3,
-        43,
-        9,
-        6,
-        361,
+        47,
+        1,
+        0,
+        362,
         0
       ],
-      "summary": "<p>El ministro del Trabajo, Diego Schalper, en exclusiva con La Radio, valoró la propuesta del Partido por la Democracia (PPD) contra la crisis de desempleo, aunque no se comprometió con plazos para implementarla. El PPD le entregó un plan de 17 medidas llamado &#8220;Chile Vuelve a Trabajar&#8221;. Entre estas, un subsidio a través del Sence &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\" rel=\"nofollow\">Schalper valora plan del PPD sobre empleo: &quot;Va a depender de la voluntad de los distintos actores&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>Durante seis años estuvo al aire la serie de Canal 13, &#8216;Los 80&#8217;, donde Daniel Muñoz interpretó a uno de los protagonistas, el mítico Juan Herrera. El personaje caló hondo y hasta el día de hoy es recordado por los televidentes. Incluso, durante la pandemia, la producción fue una de las que resurgió a través &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Daniel Muñoz reveló por qué no volvería a interpretar a \"Juan Herrera\" de ’Los 80’: \"Sería fatal\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml\" rel=\"nofollow\">Daniel Muñoz reveló por qué no volvería a interpretar a &quot;Juan Herrera&quot; de ’Los 80’: &quot;Sería fatal&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El ministro del Trabajo, Diego Schalper, en exclusiva con La Radio, valoró la propuesta del Partido por la Democracia (PPD) contra la crisis de desempleo, aunque no se comprometió con plazos para implementarla. El PPD le entregó un plan de 17 medidas llamado &#8220;Chile Vuelve a Trabajar&#8221;. Entre estas, un subsidio a través del Sence &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/schalper-valora-plan-del-ppd-sobre-empleo-va-a-depender-de-la-voluntad-de-los-distintos-actores.shtml\" rel=\"nofollow\">Schalper valora plan del PPD sobre empleo: &quot;Va a depender de la voluntad de los distintos actores&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>Durante seis años estuvo al aire la serie de Canal 13, &#8216;Los 80&#8217;, donde Daniel Muñoz interpretó a uno de los protagonistas, el mítico Juan Herrera. El personaje caló hondo y hasta el día de hoy es recordado por los televidentes. Incluso, durante la pandemia, la producción fue una de las que resurgió a través &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Daniel Muñoz reveló por qué no volvería a interpretar a \"Juan Herrera\" de ’Los 80’: \"Sería fatal\"\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/28/daniel-munoz-revelo-por-que-no-volveria-a-interpretar-a-juan-herrera-de-los-80-seria-fatal.shtml\" rel=\"nofollow\">Daniel Muñoz reveló por qué no volvería a interpretar a &quot;Juan Herrera&quot; de ’Los 80’: &quot;Sería fatal&quot;</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Chile",
+          "term": "TV",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Chile Vuelve a Trabajar",
+          "term": "Ana López",
           "scheme": null,
           "label": null
         },
         {
-          "term": "contratación laboral",
+          "term": "Canal 13",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Creación de Empleo",
+          "term": "Daniel Muñoz",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Desempleo",
+          "term": "Espectáculos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Diego Schalper",
+          "term": "Juan Herrera",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Empleo",
+          "term": "Los 80",
           "scheme": null,
           "label": null
         },
         {
-          "term": "jóvenes desempleados",
+          "term": "Los 90",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Mercado Laboral",
+          "term": "Nueva Temporada",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ministerio del Trabajo",
+          "term": "Personajes televisivos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Mujeres Trabajadoras",
+          "term": "Podcast chileno",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Partido Por la Democracia",
+          "term": "Reparto de Los 80",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Políticas Laborales",
+          "term": "seleccion-tendencias",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Sence",
+          "term": "series chilenas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Subsidio al Empleo",
+          "term": "streaming",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "superclásicos",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Tamara Acosta",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "televisión chilena",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\"",
+      "title": "Daniel Muñoz reveló por qué no volvería a interpretar a \"Juan Herrera\" de ’Los 80’: \"Sería fatal\"",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Schalper valora plan del PPD sobre empleo: \"Va a depender de la voluntad de los distintos actores\""
+        "value": "Daniel Muñoz reveló por qué no volvería a interpretar a \"Juan Herrera\" de ’Los 80’: \"Sería fatal\""
       }
     }
   }
