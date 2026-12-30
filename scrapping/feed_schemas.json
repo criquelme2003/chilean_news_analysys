@@ -20,72 +20,82 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Marcelo Silva",
+      "author": "Sofía Pelfort",
       "author_detail": {
-        "name": "Marcelo Silva"
+        "name": "Sofía Pelfort"
       },
       "authors": [
         {
-          "name": "Marcelo Silva"
+          "name": "Sofía Pelfort"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1839318",
-      "link": "https://www.theclinic.cl/2026/12/28/entendemos-la-emergencia-ambiental-pero-no-toleramos-el-vandalismo-santiago-se-querella-por-destrozos-a-modulo-de-seguridad-y-rayados-a-la-fuente-alemana/",
+      "id": "https://www.theclinic.cl/?p=1839529",
+      "link": "https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/28/entendemos-la-emergencia-ambiental-pero-no-toleramos-el-vandalismo-santiago-se-querella-por-destrozos-a-modulo-de-seguridad-y-rayados-a-la-fuente-alemana/"
+          "href": "https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/"
         }
       ],
-      "published": "Tue, 29 Dec 2026 01:32:07 +0000",
+      "published": "Wed, 30 Dec 2026 02:00:00 +0000",
       "published_parsed": [
         2026,
         12,
-        29,
-        1,
-        32,
-        7,
-        1,
-        363,
+        30,
+        2,
+        0,
+        0,
+        2,
+        364,
         0
       ],
-      "summary": "<p>En el marco de la \"Marcha Nacional por el Agua y los Ríos\", la Municipalidad liderada por Mario Desbordes denunció que encapuchados incendiaron una caseta ubicada en el Mercado Central, además de dañar el monumento ubicado en el Parque Forestal. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/28/entendemos-la-emergencia-ambiental-pero-no-toleramos-el-vandalismo-santiago-se-querella-por-destrozos-a-modulo-de-seguridad-y-rayados-a-la-fuente-alemana/\">&#8220;Entendemos la emergencia ambiental (&#8230;) pero no toleramos el vandalismo&#8221;: Santiago se querella por destrozos a módulo de seguridad y rayados a la Fuente Alemana</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Futuro Madera, que reúne a gremios de la cadena forestal, sostuvo que la actividad acumula una contracción de 20% en cuatro años y que más de 200 aserraderos han cerrado desde 2021. La agrupación pidió una ley permanente de fomento forestal, más apoyo a la reforestación y cambios para impulsar empleo, biomasa y construcción en madera.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/\">Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>En el marco de la \"Marcha Nacional por el Agua y los Ríos\", la Municipalidad liderada por Mario Desbordes denunció que encapuchados incendiaron una caseta ubicada en el Mercado Central, además de dañar el monumento ubicado en el Parque Forestal. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/28/entendemos-la-emergencia-ambiental-pero-no-toleramos-el-vandalismo-santiago-se-querella-por-destrozos-a-modulo-de-seguridad-y-rayados-a-la-fuente-alemana/\">&#8220;Entendemos la emergencia ambiental (&#8230;) pero no toleramos el vandalismo&#8221;: Santiago se querella por destrozos a módulo de seguridad y rayados a la Fuente Alemana</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Futuro Madera, que reúne a gremios de la cadena forestal, sostuvo que la actividad acumula una contracción de 20% en cuatro años y que más de 200 aserraderos han cerrado desde 2021. La agrupación pidió una ley permanente de fomento forestal, más apoyo a la reforestación y cambios para impulsar empleo, biomasa y construcción en madera.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/\">Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Ciudad",
+          "term": "Negocios",
           "scheme": null,
           "label": null
         },
         {
-          "term": "contaminación",
+          "term": "Corma",
           "scheme": null,
           "label": null
         },
         {
-          "term": "marcha",
+          "term": "Daniela Espinoza",
           "scheme": null,
           "label": null
         },
         {
-          "term": "municipalidad de santiago",
+          "term": "Futuro Madera",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Instituto Nacional de Estadísticas (INE)",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Víctor Sandoval",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "“Entendemos la emergencia ambiental (…) pero no toleramos el vandalismo”: Santiago se querella por destrozos a módulo de seguridad y rayados a la Fuente Alemana",
+      "title": "Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "“Entendemos la emergencia ambiental (…) pero no toleramos el vandalismo”: Santiago se querella por destrozos a módulo de seguridad y rayados a la Fuente Alemana"
+        "value": "Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años"
       }
     }
   },
@@ -111,13 +121,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Natalia Hess",
+      "author": "Patricia Schüller Gamboa",
       "author_detail": {
-        "name": "Natalia Hess"
+        "name": "Patricia Schüller Gamboa"
       },
       "authors": [
         {
-          "name": "Natalia Hess"
+          "name": "Patricia Schüller Gamboa"
         }
       ],
       "content": [
@@ -125,37 +135,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>La Región de Valparaíso se prepara para despedir el 2026 y recibir el nuevo año con distintas actividades para disfrutar junto al mar. Desde espectáculos de fuegos artificiales y ensayos de lanzamiento hasta cenas buffet y celebraciones en restaurantes, existen alternativas para distintos gustos.&nbsp;</p>\n\n\n\n<p>Si buscas <strong><a href=\"https://www.lanacion.cl/que-hacer-en-la-region-de-valparaiso-la-guia-completa-de-los-panoramas-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Valparaíso</a></strong> durante Año Nuevo, aquí te presentamos cuatro panoramas para disfrutar la llegada del 2027.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-la-region-de-valparaiso-la-guia-completa-de-los-panoramas-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Valparaíso:</a> conoce los espectáculos de fuegos artificiales para recibir el 2027</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Año Nuevo en Viña del Mar 2027</strong></h3>\n\n\n\n<p><strong>Dirección: Borde costero de Viña del Mar, Región de Valparaíso.</strong></p>\n\n\n\n<p>La celebración contempla una presentación de 20 minutos, con siete puntos de lanzamiento distribuidos entre el borde costero y un sector terrestre.</p>\n\n\n\n<p>De acuerdo con la información municipal, seis puntos estarán ubicados en el mar: Recreo, Caleta Abarca, avenida Perú, Muelle Vergara, Playa Los Marineros y Reñaca. A estos se suma un punto terrestre en Punta Osas, junto a Playa del Deporte, en el sector de Las Salinas.</p>\n\n\n\n<p>Esta edición contará con pirotecnia de bajo impacto sonoro y características ecofriendly. Además, el municipio entregó recomendaciones para disfrutar del espectáculo de manera segura, entre ellas evitar llevar mascotas, no utilizar fuegos artificiales particulares y retirar los residuos.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DhdDyXrm2xg/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DhdDyXrm2xg/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida de Municipio de Viña del Mar (@municipiovina)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Ensayo de fuegos artificiales en Valparaíso</strong></h3>\n\n\n\n<p><strong>Dirección: Muelle Barón, Valparaíso, Región de Valparaíso.</strong></p>\n\n\n\n<p>Como antesala a las celebraciones de Año Nuevo 2027, Valparaíso realizará un ensayo de lanzamiento de fuegos artificiales el lunes 28 de diciembre. La actividad permitirá anticipar parte del espectáculo que iluminará la bahía durante la noche del 31 de diciembre.</p>\n\n\n\n<p>El lanzamiento está programado para las 21:00 horas y tendrá como punto de partida el Muelle Barón. Esta actividad se suma a los panoramas previos a las celebraciones de fin de año para quienes buscan <strong><a href=\"https://www.lanacion.cl/que-hacer-en-la-region-de-valparaiso-la-guia-completa-de-los-panoramas-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Valparaíso.</a></strong></p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DhQSv7suN89/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DhQSv7suN89/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Municipalidad de Valparaíso (@municipiovalpo)</a></p></div></blockquote>\n\n\n\n\n<h2 class=\"wp-block-heading\"><strong><a href=\"https://www.lanacion.cl/que-hacer-en-la-region-de-valparaiso-la-guia-completa-de-los-panoramas-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">Qué hacer en Valparaíso:</a> descubre restaurantes y tenedores libres para celebrar Año Nuevo</strong></h2>\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Tenedor libre Perla del Mar</strong></h3>\n\n\n\n<p><strong>Dirección: Avenida Plaza Francisco Vergara 191, Viña del Mar.</strong></p>\n\n\n\n<p>El Tenedor Libre Perla del Mar ofrecerá una celebración de Año Nuevo que combinará gastronomía y música. La actividad comenzará a las 19:30 horas y se extenderá hasta las 02:00 de la madrugada.</p>\n\n\n\n<p>La propuesta contempla una amplia variedad de preparaciones, entre ellas carnes, pavo, pastas, cerdo, pollo, pescados y mariscos. Además, contará con un DJ que estará a cargo de la música durante la jornada.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DhJfcvNI10Z/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DhJfcvNI10Z/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Tenedor libre perla del mar (@tenedorlibreperladelmar)</a></p></div></blockquote>\n\n\n\n\n<h3 class=\"wp-block-heading\"><strong>Santerra Buffet&nbsp;</strong></h3>\n\n\n\n<p><strong>Dirección: Av. San Martín 199, Viña del Mar, Valparaíso.</strong></p>\n\n\n\n<p>Santerra Restaurante Buffet, ubicado en el Casino Enjoy Viña del Mar, prepara una celebración de Año Nuevo para recibir el 2027 frente al mar. La propuesta incluye una experiencia gastronómica con buffet premium ilimitado y vista directa al espectáculo de fuegos artificiales.</p>\n\n\n\n<p>Entre las preparaciones disponibles se encuentran pinzas de jaiba, ostras, ostiones, sushi, filete, cordero, ceviche de salmón y tiradito de atún. Además, la cena contempla barra libre durante toda la velada.</p>\n\n\n\n<p>La celebración también contará con un espectáculo de baile en vivo, DJ y mucho más. Así, Santerra se suma a las alternativas para quienes buscan <strong><a href=\"https://www.lanacion.cl/que-hacer-en-la-region-de-valparaiso-la-guia-completa-de-los-panoramas-de-la-zona/\" rel=\"noreferrer noopener\" target=\"_blank\">qué hacer en Valparaíso</a> </strong>y sus alrededores para despedir el 2026 con gastronomía, música y una vista privilegiada del Año Nuevo en el Mar.</p>\n\n\n\n<blockquote class=\"instagram-media\"><div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/reel/DgOEQ3nS-fg/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div> <div style=\"display: flex;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div></div></div><div style=\"padding: 19% 0;\"></div> <div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div><div style=\"padding-top: 8px;\"> <div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div></div><div style=\"padding: 12.5% 0;\"></div> <div style=\"display: flex; margin-bottom: 14px;\"><div> <div></div> <div></div> <div></div></div><div style=\"margin-left: 8px;\"> <div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div> <div></div></div><div style=\"margin-left: auto;\"> <div></div> <div></div> <div></div></div></div> <div style=\"display: flex; margin-bottom: 24px;\"> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div> <div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div></div></a><p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/reel/DgOEQ3nS-fg/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por Santerra Buffet Viña del Mar (@santerra_buffet)</a></p></div></blockquote>\n\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-valparaiso-panoramas-y-celebraciones-para-recibir-el-ano-nuevo-2027/\" rel=\"nofollow\">Qué hacer en Valparaíso: panoramas y celebraciones para recibir el Año Nuevo 2027 </a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>El <strong>neurocientífico Andrés Couve, primer ministro de Ciencia, Tecnología, Conocimiento e Innovación de Chile (2018-2022),</strong> <strong>criticó la forma en que hoy se discute la Inteligencia Artificial (IA) y pidió centrar el debate en su regulación.</strong></p>\n\n\n\n<p>El exministro dictó la conferencia principal del encuentro en que la Universidad Finis Terrae presentó su nueva política de investigación, creación artística e innovación.</p>\n\n\n\n<p><strong>“Yo estoy un poco enojado con cómo estamos tratando el tema de la Inteligencia Artificial</strong>, como si fuera algo que nunca hubiésemos encontrado. <strong>Yo le tengo más miedo a un cuchillo que a la Inteligencia Artificial”, </strong>afirmó.</p>\n\n\n\n<p>Couve explicó que lo creado a partir de la ciencia siempre puede ser beneficioso o perjudicial para la sociedad. Para ilustrarlo, citó al <strong>Nobel de Física Richard Feynman</strong>, quien comparaba los productos de la ciencia con una llave que abre las puertas del cielo y también las del infierno.</p>\n\n\n\n<p><strong>“El problema no es la llave, el problema no es la Inteligencia Artificial, el problema no es el cuchillo, es cómo lo usamos.</strong> Por eso es tan importante hablar no de frenar o no el desarrollo de la Inteligencia Artificial. Sino de cómo lo vamos a regular”, sostuvo.</p>\n\n\n\n<p>El exministro recordó que los luditas quemaban las fábricas por temor a que las máquinas desplazaran el trabajo humano. “Estamos en otro ciclo. La diferencia es que este ciclo nos toca a nosotros”, dijo.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Actualización de su política de investigación</h2>\n\n\n\n<p>La Universidad Finis Terrae presentó en la jornada la actualización de su Política de Investigación, Creación Artística, Innovación y Transferencia, que rige para todas sus facultades, escuelas, centros e institutos. <strong>El documento organiza los apoyos en tres modelos. Finis+Ciencia para la investigación, finisCREA para la creación artística y FINIS Hub para la innovación y la transferencia. La política también promueve el uso responsable de la inteligencia artificial y los datos.</strong></p>\n\n\n\n<p>“Cada área tendrá sus propios criterios de evaluación. Las obras artísticas, por ejemplo, se valorarán según su disciplina, sin quedar sujetas a indicadores bibliométricos ni de patentes”, señaló <strong>Víctor Polanco, vicerrector de Investigación, Creación Artística e Innovación.</strong></p>\n\n\n\n<p>La Vicerrectoría anunció además el Fondo de Investigación para Proyectos Asociativos (FIPA), que entregará hasta $15 millones por proyecto durante un máximo de 12 meses. Cada equipo deberá tener al menos tres investigadores con grado de doctor, participación de dos o más unidades académicas y un colaborador externo.</p>\n\n\n\n<p>Couve calificó la política de “ambiciosa” e “innovadora”. Agregó que es “muy necesaria para abordar los desafíos complejos de nuestra era”.</p>\n\n\n\n<p>“El llamado que se hace en este encuentro no es solamente a que cada uno sea excelente, sino a que busquemos la manera en que esa excelencia sea común”, manifestó el <strong>rector Juan Eduardo Vargas.</strong></p>\n<p>The post <a href=\"https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/\" rel=\"nofollow\">Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=424262",
-      "link": "https://www.lanacion.cl/que-hacer-en-valparaiso-panoramas-y-celebraciones-para-recibir-el-ano-nuevo-2027/",
+      "id": "https://www.lanacion.cl/?p=424315",
+      "link": "https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/que-hacer-en-valparaiso-panoramas-y-celebraciones-para-recibir-el-ano-nuevo-2027/"
+          "href": "https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/"
         }
       ],
-      "published": "Mon, 28 Dec 2026 21:26:11 +0000",
+      "published": "Wed, 30 Dec 2026 03:20:00 +0000",
       "published_parsed": [
         2026,
         12,
-        28,
-        21,
-        26,
-        11,
+        30,
+        3,
+        20,
         0,
-        362,
+        2,
+        364,
         0
       ],
-      "summary": "<p>La Región de Valparaíso se prepara para despedir el 2026 y recibir el nuevo año con distintas actividades para disfrutar junto al mar. Desde espectáculos de fuegos artificiales y ensayos de lanzamiento hasta cenas buffet y celebraciones en restaurantes, existen alternativas para distintos gustos.&#160; Si buscas qué hacer en Valparaíso durante Año Nuevo, aquí te [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-valparaiso-panoramas-y-celebraciones-para-recibir-el-ano-nuevo-2027/\" rel=\"nofollow\">Qué hacer en Valparaíso: panoramas y celebraciones para recibir el Año Nuevo 2027 </a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>El neurocientífico Andrés Couve, primer ministro de Ciencia, Tecnología, Conocimiento e Innovación de Chile (2018-2022), criticó la forma en que hoy se discute la Inteligencia Artificial (IA) y pidió centrar el debate en su regulación. El exministro dictó la conferencia principal del encuentro en que la Universidad Finis Terrae presentó su nueva política de investigación, [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/\" rel=\"nofollow\">Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>La Región de Valparaíso se prepara para despedir el 2026 y recibir el nuevo año con distintas actividades para disfrutar junto al mar. Desde espectáculos de fuegos artificiales y ensayos de lanzamiento hasta cenas buffet y celebraciones en restaurantes, existen alternativas para distintos gustos.&#160; Si buscas qué hacer en Valparaíso durante Año Nuevo, aquí te [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/que-hacer-en-valparaiso-panoramas-y-celebraciones-para-recibir-el-ano-nuevo-2027/\" rel=\"nofollow\">Qué hacer en Valparaíso: panoramas y celebraciones para recibir el Año Nuevo 2027 </a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>El neurocientífico Andrés Couve, primer ministro de Ciencia, Tecnología, Conocimiento e Innovación de Chile (2018-2022), criticó la forma en que hoy se discute la Inteligencia Artificial (IA) y pidió centrar el debate en su regulación. El exministro dictó la conferencia principal del encuentro en que la Universidad Finis Terrae presentó su nueva política de investigación, [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/\" rel=\"nofollow\">Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
@@ -164,77 +174,52 @@
           "label": null
         },
         {
-          "term": "Panoramas",
+          "term": "Nacional",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Viajes",
+          "term": "Tendencia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Año Nuevo 2027",
+          "term": "Andrés Couve",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Año Nuevo en Valparaíso",
+          "term": "ciencia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Año nuevo en Viña del Mar",
+          "term": "cuchillo",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Panoramas en Viña del Mar",
+          "term": "IA",
           "scheme": null,
           "label": null
         },
         {
-          "term": "panoramas y celebraciones para recibir el Año Nuevo 2027",
+          "term": "ministro",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Qué hacer en Valparaíso",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Qué hacer en Viña del Mar",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "restaurantes y tenedores libres para celebrar Año Nuevo",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Tenedores libres en Viña del Mar",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Valparaíso",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Viña del Mar",
+          "term": "primer",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Qué hacer en Valparaíso: panoramas y celebraciones para recibir el Año Nuevo 2027",
+      "title": "Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Qué hacer en Valparaíso: panoramas y celebraciones para recibir el Año Nuevo 2027"
+        "value": "Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”"
       }
     }
   },
@@ -263,41 +248,41 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261228",
-      "df_fechapl": "Lunes 28 de diciembre de 2026",
+      "df_fechap": "20261229",
+      "df_fechapl": "Martes 29 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261228/imag/foto_0000002120261228180348/DanielMasDuncanWanblad.jpg",
-      "df_horap": "21:20",
-      "df_tagnames": "Anglo American,cobre,medioambiente",
-      "df_ts": "20261228180348",
+      "df_foto600": "/noticias/site/artic/20261229/imag/foto_0000001820261229131049/ROCCATAGLIATAANDRESENAPVO_202008304.jpg",
+      "df_horap": "20:58",
+      "df_tagnames": "Energía,ENAP,Karen Peña",
+      "df_ts": "20261229131049",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261228/pags/20261228180348.html",
-      "link": "http://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-persisten-las-filtraciones-de-acido-al-estero",
+      "id": "http://www.df.cl/noticias/site/artic/20261229/pags/20261229131049.html",
+      "link": "http://www.df.cl/empresas/energia/andres-roccatagliata-vuelve-a-enap-se-convertira-en-el-nuevo-presidente-de",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-persisten-las-filtraciones-de-acido-al-estero"
+          "href": "http://www.df.cl/empresas/energia/andres-roccatagliata-vuelve-a-enap-se-convertira-en-el-nuevo-presidente-de"
         }
       ],
-      "published": "Tue, 29 Dec 2026 00:25:09 GMT",
+      "published": "Tue, 29 Dec 2026 23:58:46 GMT",
       "published_parsed": [
         2026,
         12,
         29,
-        0,
-        25,
-        9,
+        23,
+        58,
+        46,
         1,
         363,
         0
       ],
-      "summary": "El gobierno se reunió con alcaldes para identificar a los agricultores afectados. Mientras, la minera continúa abordando la emergencia, que ya se extiende por más de un mes.",
+      "summary": "Según informó este martes el gobierno, el decreto de nombramiento del directivo será enviado a la Contraloría General para la respectiva toma de razón.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "El gobierno se reunió con alcaldes para identificar a los agricultores afectados. Mientras, la minera continúa abordando la emergencia, que ya se extiende por más de un mes."
+        "value": "Según informó este martes el gobierno, el decreto de nombramiento del directivo será enviado a la Contraloría General para la respectiva toma de razón."
       },
       "tags": [
         {
@@ -306,12 +291,12 @@
           "label": null
         }
       ],
-      "title": "Anglo se compromete a agilizar fondos para afectados y reconoce que persisten filtraciones de ácido al cauce",
+      "title": "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Anglo se compromete a agilizar fondos para afectados y reconoce que persisten filtraciones de ácido al cauce"
+        "value": "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga"
       }
     }
   },
@@ -337,13 +322,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Antonio Gonzalez",
+      "author": "Jean Valencia",
       "author_detail": {
-        "name": "Antonio Gonzalez"
+        "name": "Jean Valencia"
       },
       "authors": [
         {
-          "name": "Antonio Gonzalez"
+          "name": "Jean Valencia"
         }
       ],
       "content": [
@@ -351,131 +336,146 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Una mujer de 31 años recibió el impacto de un perdigón en el cuello durante la protesta contra Anglo American desarrollada la tarde del reciente lunes 28 de diciembre en la capital. De acuerdo con los antecedentes, el hecho ocurrió alrededor de las 21:30 horas en cercanías del cerro Santa Lucía. La víctima corresponde a <strong>María Fernanda León Silva</strong>, integrante de la Fundación Ecolety de San Bernardo y parte de la Red Chilena contra la Violencia hacia las Mujeres.</p>\n<p>Tras el suceso, cercanos trasladaron a la mujer hasta la ex Posta Central para recibir atención médica de urgencia. En este contexto, la afectada ingresó a pabellón quirúrgico alrededor de las 23:30 horas de la noche.</p>\n<p>A través de su cuenta oficial de Instagram, la Red Chilena contra la Violencia hacia las Mujeres difundió información sobre el ataque. La organización indicó que &#8220;en la manifestación contra la emergencia ambiental desatada por Anglo American, María Fernanda León Silva, <strong>recibió disparos de perdigones en el cuello</strong>. Se encontraba en el sector del cerro Santa Lucía, en calle Monjitas&#8221;.</p>\n<p>En la misma publicación, la agrupación solicitó la colaboración de la ciudadanía para recopilar pruebas de lo acontecido. &#8220;Se necesitan registros en video o fotos de esos momentos, ocurridos en la tarde de hoy lunes 28 de diciembre&#8221;, se lee.</p>\n<blockquote class=\"instagram-media\">\n<div style=\"padding: 16px;\"> <a href=\"https://www.instagram.com/p/DhhADIAiG6F/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"line-height: 0; padding: 0 0; text-align: center; text-decoration: none; width: 100%;\" target=\"_blank\"> </p>\n<div style=\"display: flex;\">\n<div style=\"background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;\"></div>\n<div style=\"display: flex;\">\n<div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;\"></div>\n<div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;\"></div>\n</div>\n</div>\n<div style=\"padding: 19% 0;\"></div>\n<div style=\"display: block; height: 50px; margin: 0 auto 12px; width: 50px;\"></div>\n<div style=\"padding-top: 8px;\">\n<div style=\"color: #3897f0; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: 550; line-height: 18px;\">Ver esta publicación en Instagram</div>\n</div>\n<div style=\"padding: 12.5% 0;\"></div>\n<div style=\"display: flex; margin-bottom: 14px;\">\n<div>\n<div></div>\n<div></div>\n<div></div>\n</div>\n<div style=\"margin-left: 8px;\">\n<div style=\"background-color: #F4F4F4; border-radius: 50%; height: 20px; width: 20px;\"></div>\n<div></div>\n</div>\n<div style=\"margin-left: auto;\">\n<div></div>\n<div></div>\n<div></div>\n</div>\n</div>\n<div style=\"display: flex; margin-bottom: 24px;\">\n<div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 224px;\"></div>\n<div style=\"background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 144px;\"></div>\n</div>\n<p></a></p>\n<p style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; line-height: 17px; margin-bottom: 0; margin-top: 8px; overflow: hidden; padding: 8px 0 7px; text-align: center; white-space: nowrap;\"><a href=\"https://www.instagram.com/p/DhhADIAiG6F/?utm_source=ig_embed&amp;utm_campaign=loading\" rel=\"noopener\" style=\"color: #c9c8cd; font-family: Arial,sans-serif; font-size: 14px; font-style: normal; font-weight: normal; line-height: 17px; text-decoration: none;\" target=\"_blank\">Una publicación compartida por RedChilenaContraViolenciaHaciaMujeres (@mujeres.red)</a></p>\n</div>\n</blockquote>\n<p></p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/videos-manifestantes-llegan-a-plaza-baquedano-por-crisis-del-rio-mapocho-y-ataque-de-eeuu-a-cuba.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/videos-manifestantes-llegan-a-plaza-baquedano-por-crisis-del-rio-mapocho-y-ataque-de-eeuu-a-cuba.shtml\">VIDEOS | Manifestantes llegan a Plaza Baquedano por crisis del río Mapocho y ataque de EEUU a Cuba</a>\n\t\t<span style=\"display: none;\">Lunes 28 Diciembre, 2026 | 19:19</span>\n\t</div>\n</div>\n<h2>Red Chilena contra la Violencia hacia las Mujeres acudió a la ex Posta Central</h2>\n<p><strong>Javiera Giacaman</strong>, vocera de la Red Chilena contra la Violencia hacia las Mujeres, acudió al recinto asistencial y condenó el operativo policial. &#8220;Esta noche queremos denunciar la gravedad de los hechos de lo que está ocurriendo, en especial ante la <strong>desmedida violencia con la que está actuando Carabineros contra la sociedad que está en su legítimo derecho de protestar ante esta situación grave</strong>, también de lo que está ocurriendo con Anglo American y con los desagües&#8221;, dijo.</p>\n<blockquote><p>La vocera afirmó que María Fernanda &#8220;está en este momento en cirugía de forma grave, que corre riesgo su vida, y que también tiene preocupada a todas sus compañeras&#8221;.</p></blockquote>\n<p>Frente a lo sucedido, la dirigente exigió responsabilidades políticas. &#8220;Nos preocupa en este momento lo que está ocurriendo con la fuerza policial, de qué manera en el momento en que las personas ejercen su derecho de manifestarse, terminan siendo atacadas con perdigones&#8221;, sostuvo.</p>\n<p>Consultada sobre los pasos a seguir por parte de la agrupación frente a este episodio, la vocera adelantó que continuarán en las calles. &#8220;Vamos a seguirnos manifestando, vamos a visibilizar&#8221;, afirmó.</p>\n<h2>Madre cuestiona operativo policial en protesta contra Anglo American</h2>\n<p>En tanto, <strong>Leticia Silva Valdés</strong>, madre de María Fernanda León Silva, relató el momento en que ocurrió el ataque durante la movilización. La mujer aseguró que entre las 19:00 y 19:30 horas, &#8220;Carabineros, la policía de Chile, <strong>hizo una encerrona brutal</strong> en la esquina entre Miraflores y Moneda y las calles aledañas, <strong>disparando perdigones, lacrimógenas, disparando con mucha fuerza el agua</strong>&#8220;.</p>\n<p>Según la versión de Silva Valdés, en el lugar participaban familias completas en una protesta pacífica por el derecho al agua. La madre indicó que &#8220;éramos muchas las personas, había mamás, había niñeces, había adultas mayores&#8221;, y agregó que &#8220;mi hija es alta, <strong>podía haberle llegado el perdigón a cualquier persona en la cara o podía haber pasado algo peor</strong>&#8220;.</p>\n<p>Del mismo modo, la mujer explicó que ambas escapaban del gas lacrimógeno en direcciones distintas cuando se separaron. &#8220;A mí me llaman por teléfono que mi hija estaba herida en una cuadra más arriba de donde estábamos nosotras, porque estábamos juntas&#8221;, recordó.</p>\n<p>La madre agregó que &#8220;nosotros la trajimos en un auto, en un taxi para acá&#8221;, ya que tuvieron que &#8220;tirarnos a los capó de los autos para poder conseguir que alguien nos trajera para acá&#8221;.</p>\n<h2>Mujer recibe perdigón en el cuello en manifestación contra Anglo American</h2>\n<p>De acuerdo con el informe entregado a la familia en la ex Posta Central, el <strong>proyectil se alojó en el cuerpo de la joven y generó complicaciones vasculares</strong>. &#8220;Le provocó un coágulo porque dañó una arteria y ahora la cirugía es con un cirujano vascular, que le van a sacar el coágulo que tiene para después entrar a ver su pulmón&#8221;, dijo la madre de la mujer herida.</p>\n<p>Sobre la condición de la víctima previa a su ingreso a pabellón, Silva Valdés precisó que se encontraba consciente, pero con mucho dolor.</p>\n<p>En su testimonio, la madre destacó la trayectoria profesional de la joven de 31 años en el ámbito musical. &#8220;Es una trombonista profesional de la Universidad Católica, es una tremenda músico&#8221;, indicó la mujer visiblemente afectada por la situación.</p>\n<p>Finalmente, <strong>Leticia Silva Valdés anunció que iniciarán acciones legales para esclarecer los hechos</strong> y responsabilizar a los autores del disparo durante la protesta contra Anglo American. &#8220;Lo único que quiero es que haya justicia, vamos a demandar, vamos a hacer todo lo posible para que esto se haga posible, porque esto no solamente le puede pasar a una persona, nos puede pasar a todas&#8221;, concluyó.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml\" rel=\"nofollow\">Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El <span class=\"destacador\">presidente de Estados Unidos (EEUU), Donald Trump, afirmó este martes que su secretario de Estado, Marco Rubio, mantenía &#8220;conversaciones extremadamente buenas&#8221; con representantes de Cuba</span>, después del ataque de Washington contra la isla. </p>\n<p><strong>Rubio &#8220;está manteniendo conversaciones muy positivas. Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas</strong>. <span class=\"destacador\">Queremos ver una Cuba libre</span>&#8220;, dijo Trump durante una cena de trabajo con líderes latinoamericanos que forman parte de la coalición Escudo de las Américas.</p>\n<p>&#8220;El secretario Rubio ha sido enviado para transmitir nuestras condiciones y ha estado hablando con ellos a diario, a todas horas&#8221;, agregó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/trump-afirma-que-se-reserva-todas-las-opciones-contra-cuba-y-dice-que-ha-comunicado-sus-condiciones.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/trump-afirma-que-se-reserva-todas-las-opciones-contra-cuba-y-dice-que-ha-comunicado-sus-condiciones.shtml\">Trump afirma que se reserva todas las opciones contra Cuba y dice que ha comunicado sus condiciones</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 22:12</span>\n\t</div>\n</div>\n<p>Trump comentó que Estados Unidos se reserva &#8220;todas las opciones&#8221; para defender sus intereses en el marco de su nueva &#8220;doctrina Monroe&#8221;, durante una reunión con los líderes latinoamericanos y caribeños en Florida.</p>\n<p>“Ha (Rubio) estado hablando con ellos a diario, cada hora&#8221;, sostuvo Trump sobre los contactos de Rubio con La Habana, antes de asegurar que su Gobierno hará &#8220;lo que sea necesario&#8221; con respecto a Cuba.  </p>\n<p>En la reunión del Escudo de las Américas participan siete jefes de gobiernos latinoamericanos, vicepresidentes, cancilleres y embajadores.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/marco-rubio-hablo-con-nieto-de-raul-castro-tras-el-ataque-de-eeuu-contra-cuba-segun-nyt.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/marco-rubio-hablo-con-nieto-de-raul-castro-tras-el-ataque-de-eeuu-contra-cuba-segun-nyt.shtml\">Marco Rubio habló con nieto de Raúl Castro tras el ataque de EEUU contra Cuba, según NYT</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 18:53</span>\n\t</div>\n</div>\n<p>El mandatario republicano aprovechó el encuentro para resaltar que Estados Unidos hará &#8220;lo que sea necesario&#8221; para defender al país. &#8220;La paciencia de Estados Unidos con la dictadura cubana no es ilimitada&#8221;, agregó. </p>\n<p>El jefe de Estado defendió ante los asistentes el ataque militar estadounidense contra instalaciones en La Habana, que describió como un golpe contra arsenales de armas del Gobierno cubano.</p>\n<p>Según Trump, las fuerzas estadounidenses <strong>destruyeron drones y misiles durante la operación</strong> y <strong>no causaron ninguna muerte</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/denuncian-detenciones-y-cercos-contra-opositores-en-cuba-tras-ataque-de-eeuu.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/denuncian-detenciones-y-cercos-contra-opositores-en-cuba-tras-ataque-de-eeuu.shtml\">Denuncian detenciones y cercos contra opositores en Cuba tras ataque de EEUU</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 20:48</span>\n\t</div>\n</div>\n<h2>EEUU &#8220;nunca pedirá permiso para defenderse&#8221;</h2>\n<p>Trump aseguró que el Gobierno cubano estaba desarrollando drones de ataque, misiles y submarinos explosivos con tecnologías similares a las utilizadas en la guerra de Ucrania, y sostuvo que ese armamento podía terminar en manos de organizaciones del narcotráfico de otros países de la región.</p>\n<p>En ese contexto, Trump aseguró que Estados Unidos &#8220;nunca pedirá permiso para defenderse&#8221; ni se disculpará por utilizar la fuerza para proteger a sus ciudadanos.</p>\n<p>&#8220;Utilizaremos todos los medios necesarios para impulsar nuestra nueva y reforzada Doctrina Monroe&#8221;, añadió el mandatario de EEUU.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">President Trump Participates in a Meeting with Leaders of the Shield of the Americas https://t.co/qq9ETiu7I2</p>\n<p>&mdash; The White House (@WhiteHouse) <a href=\"https://x.com/WhiteHouse/status/2138059319652257895?ref_src=twsrc%5Etfw\">December 29, 2026</a></p></blockquote>\n<p></p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/eeuu-defiende-ataque-a-cuba-ante-la-onu-y-china-acusa-a-washington-de-actuar-bajo-la-ley-de-la-selva.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/eeuu-defiende-ataque-a-cuba-ante-la-onu-y-china-acusa-a-washington-de-actuar-bajo-la-ley-de-la-selva.shtml\">EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\"</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 16:58</span>\n\t</div>\n</div>\n<p>La <strong>reunión del Escudo de las Américas, celebrada en la residencia de Trump en Mar-a-Lago, contó con la presencia de los presidentes de Argentina, Javier Milei, sentado a la izquierda del presidente estadounidense, y El Salvador, Nayib Bukele, a su derecha</strong>; además de los gobernantes de Bolivia, Rodrigo Paz; República Dominicana, Luis Abinader; Guyana, Mohamed Irfaan Ali, y Panamá, José Raúl Mulino, y la primera ministra de Trinidad y Tobago, Kamla Persad-Bissessar, además del vicepresidente colombiano, José Manuel Restrepo.</p>\n<p>Trump presentó la cooperación militar contra los cárteles del narcotráfico como uno de los pilares de la iniciativa y comparó a esas organizaciones con el Estado Islámico y Al Qaeda.</p>\n<p>El anfitrión también reivindicó la operación estadounidense en Venezuela del pasado 3 de enero y aseguró que Washington ha asumido el control del negocio petrolero del país, al que describió como un éxito para la seguridad energética regional.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/eeuu-revoca-la-ciudadania-al-exembajador-manuel-rocha-condenado-por-espiar-para-cuba.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/eeuu-revoca-la-ciudadania-al-exembajador-manuel-rocha-condenado-por-espiar-para-cuba.shtml\">EEUU revoca la ciudadanía al exembajador Manuel Rocha, condenado por espiar para Cuba</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 19:14</span>\n\t</div>\n</div>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\" rel=\"nofollow\">&quot;Queremos ver una Cuba libre&quot;: Trump dice que EEUU mantiene &quot;conversaciones muy positivas&quot; con la isla</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7069084",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml",
+      "id": "https://www.biobiochile.cl/?p=7070422",
+      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml"
+          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml"
         }
       ],
-      "published": "Tue, 29 Dec 2026 03:42:59 +0000",
+      "published": "Wed, 30 Dec 2026 04:12:15 +0000",
       "published_parsed": [
         2026,
         12,
-        29,
-        3,
-        42,
-        59,
-        1,
-        363,
+        30,
+        4,
+        12,
+        15,
+        2,
+        364,
         0
       ],
-      "summary": "<p>Una mujer de 31 años recibió el impacto de un perdigón en el cuello durante la protesta contra Anglo American desarrollada la tarde del reciente lunes 28 de diciembre en la capital. De acuerdo con los antecedentes, el hecho ocurrió alrededor de las 21:30 horas en cercanías del cerro Santa Lucía. La víctima corresponde a &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml\" rel=\"nofollow\">Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El , después del ataque de Washington contra la isla. Rubio &#8220;está manteniendo conversaciones muy positivas. Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas. &#8220;, dijo Trump durante una cena de trabajo con líderes latinoamericanos que forman parte de la coalición Escudo de las Américas. &#8220;El secretario Rubio ha sido enviado para transmitir &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\" rel=\"nofollow\">&quot;Queremos ver una Cuba libre&quot;: Trump dice que EEUU mantiene &quot;conversaciones muy positivas&quot; con la isla</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Una mujer de 31 años recibió el impacto de un perdigón en el cuello durante la protesta contra Anglo American desarrollada la tarde del reciente lunes 28 de diciembre en la capital. De acuerdo con los antecedentes, el hecho ocurrió alrededor de las 21:30 horas en cercanías del cerro Santa Lucía. La víctima corresponde a &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/perdigon-en-el-cuello-mujer-es-ingresada-a-cirugia-en-posta-central-tras-marcha-contra-anglo-american.shtml\" rel=\"nofollow\">Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El , después del ataque de Washington contra la isla. Rubio &#8220;está manteniendo conversaciones muy positivas. Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas. &#8220;, dijo Trump durante una cena de trabajo con líderes latinoamericanos que forman parte de la coalición Escudo de las Américas. &#8220;El secretario Rubio ha sido enviado para transmitir &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\" rel=\"nofollow\">&quot;Queremos ver una Cuba libre&quot;: Trump dice que EEUU mantiene &quot;conversaciones muy positivas&quot; con la isla</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Región Metropolitana",
+          "term": "América Latina",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Acciones Legales",
+          "term": "EE.UU.",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Anglo American",
+          "term": "Videos Prensa",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Carabineros de Chile",
+          "term": "Ataque militar",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cerro Santa Lucía",
+          "term": "carteles del narcotráfico",
           "scheme": null,
           "label": null
         },
         {
-          "term": "derecho a manifestarse",
+          "term": "conversaciones diplomáticas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "emergencia ambiental",
+          "term": "Cooperación Militar",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fundación Ecolety",
+          "term": "Cuba",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Manifestación ambiental",
+          "term": "dictadura cubana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "marcha anglo american",
+          "term": "doctrina Monroe",
           "scheme": null,
           "label": null
         },
         {
-          "term": "María Fernanda León Silva",
+          "term": "Donald Trump",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Perdigón en el cuello: mujer es ingresada a cirugía en Posta Central tras marcha contra Anglo American",
+          "term": "EEUU",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Perdigones en protestas",
+          "term": "Escudo de las Américas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Posta Central",
+          "term": "Estados Unidos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Protesta en Santiago",
+          "term": "La Habana",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Protesta por el agua",
+          "term": "mar a lago",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Violencia Policial",
+          "term": "Marco Rubio",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Política Internacional",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Relaciones Cuba Estados Unidos",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Trump",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American",
+      "title": "\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Mujer es ingresada a cirugía tras recibir perdigón en el cuello durante protesta contra Anglo American"
+        "value": "\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla"
       }
     }
   }
