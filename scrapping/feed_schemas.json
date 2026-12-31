@@ -20,82 +20,67 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Sofía Pelfort",
+      "author": "Marcelo Silva",
       "author_detail": {
-        "name": "Sofía Pelfort"
+        "name": "Marcelo Silva"
       },
       "authors": [
         {
-          "name": "Sofía Pelfort"
+          "name": "Marcelo Silva"
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1839529",
-      "link": "https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/",
+      "id": "https://www.theclinic.cl/?p=1840483",
+      "link": "https://www.theclinic.cl/2026/12/30/trabajador-muere-por-inhalacion-de-monoxido-de-carbono-en-el-subterraneo-de-edificio-en-nunoa-fiscalia-y-pdi-indagan-origen-de-la-intoxicacion/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/"
+          "href": "https://www.theclinic.cl/2026/12/30/trabajador-muere-por-inhalacion-de-monoxido-de-carbono-en-el-subterraneo-de-edificio-en-nunoa-fiscalia-y-pdi-indagan-origen-de-la-intoxicacion/"
         }
       ],
-      "published": "Wed, 30 Dec 2026 02:00:00 +0000",
+      "published": "Thu, 31 Dec 2026 01:13:02 +0000",
       "published_parsed": [
         2026,
         12,
-        30,
+        31,
+        1,
+        13,
         2,
-        0,
-        0,
-        2,
-        364,
+        3,
+        365,
         0
       ],
-      "summary": "<p>Futuro Madera, que reúne a gremios de la cadena forestal, sostuvo que la actividad acumula una contracción de 20% en cuatro años y que más de 200 aserraderos han cerrado desde 2021. La agrupación pidió una ley permanente de fomento forestal, más apoyo a la reforestación y cambios para impulsar empleo, biomasa y construcción en madera.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/\">Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Mediciones realizadas por personal especializados del Cuerpo de Bomberos de Ñuñoa arrojó alta presencia de monóxido de carbono y niveles de explosividad al interior del lugar donde estaban. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/30/trabajador-muere-por-inhalacion-de-monoxido-de-carbono-en-el-subterraneo-de-edificio-en-nunoa-fiscalia-y-pdi-indagan-origen-de-la-intoxicacion/\">Trabajador muere por inhalación de monóxido de carbono en el subterráneo de edificio en Ñuñoa: Fiscalía y PDI indagan origen de la intoxicación</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Futuro Madera, que reúne a gremios de la cadena forestal, sostuvo que la actividad acumula una contracción de 20% en cuatro años y que más de 200 aserraderos han cerrado desde 2021. La agrupación pidió una ley permanente de fomento forestal, más apoyo a la reforestación y cambios para impulsar empleo, biomasa y construcción en madera.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/29/gremios-forestales-lamentan-el-cierre-de-mas-de-un-centener-de-aserraderos-y-contraccion-de-20-del-pib-sectorial-en-los-ultimos-cuatro-anos/\">Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Mediciones realizadas por personal especializados del Cuerpo de Bomberos de Ñuñoa arrojó alta presencia de monóxido de carbono y niveles de explosividad al interior del lugar donde estaban. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/30/trabajador-muere-por-inhalacion-de-monoxido-de-carbono-en-el-subterraneo-de-edificio-en-nunoa-fiscalia-y-pdi-indagan-origen-de-la-intoxicacion/\">Trabajador muere por inhalación de monóxido de carbono en el subterráneo de edificio en Ñuñoa: Fiscalía y PDI indagan origen de la intoxicación</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Negocios",
+          "term": "Ciudad",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Corma",
+          "term": "ñuñoa",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Daniela Espinoza",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Futuro Madera",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Instituto Nacional de Estadísticas (INE)",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Víctor Sandoval",
+          "term": "emergencia",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años",
+      "title": "Trabajador muere por inhalación de monóxido de carbono en el subterráneo de edificio en Ñuñoa: Fiscalía y PDI indagan origen de la intoxicación",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Gremios forestales lamentan el cierre de más de un centener de aserraderos y contracción de 20% del PIB sectorial en los últimos cuatro años"
+        "value": "Trabajador muere por inhalación de monóxido de carbono en el subterráneo de edificio en Ñuñoa: Fiscalía y PDI indagan origen de la intoxicación"
       }
     }
   },
@@ -135,37 +120,37 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El <strong>neurocientífico Andrés Couve, primer ministro de Ciencia, Tecnología, Conocimiento e Innovación de Chile (2018-2022),</strong> <strong>criticó la forma en que hoy se discute la Inteligencia Artificial (IA) y pidió centrar el debate en su regulación.</strong></p>\n\n\n\n<p>El exministro dictó la conferencia principal del encuentro en que la Universidad Finis Terrae presentó su nueva política de investigación, creación artística e innovación.</p>\n\n\n\n<p><strong>“Yo estoy un poco enojado con cómo estamos tratando el tema de la Inteligencia Artificial</strong>, como si fuera algo que nunca hubiésemos encontrado. <strong>Yo le tengo más miedo a un cuchillo que a la Inteligencia Artificial”, </strong>afirmó.</p>\n\n\n\n<p>Couve explicó que lo creado a partir de la ciencia siempre puede ser beneficioso o perjudicial para la sociedad. Para ilustrarlo, citó al <strong>Nobel de Física Richard Feynman</strong>, quien comparaba los productos de la ciencia con una llave que abre las puertas del cielo y también las del infierno.</p>\n\n\n\n<p><strong>“El problema no es la llave, el problema no es la Inteligencia Artificial, el problema no es el cuchillo, es cómo lo usamos.</strong> Por eso es tan importante hablar no de frenar o no el desarrollo de la Inteligencia Artificial. Sino de cómo lo vamos a regular”, sostuvo.</p>\n\n\n\n<p>El exministro recordó que los luditas quemaban las fábricas por temor a que las máquinas desplazaran el trabajo humano. “Estamos en otro ciclo. La diferencia es que este ciclo nos toca a nosotros”, dijo.</p>\n\n\n\n<h2 class=\"wp-block-heading\">Actualización de su política de investigación</h2>\n\n\n\n<p>La Universidad Finis Terrae presentó en la jornada la actualización de su Política de Investigación, Creación Artística, Innovación y Transferencia, que rige para todas sus facultades, escuelas, centros e institutos. <strong>El documento organiza los apoyos en tres modelos. Finis+Ciencia para la investigación, finisCREA para la creación artística y FINIS Hub para la innovación y la transferencia. La política también promueve el uso responsable de la inteligencia artificial y los datos.</strong></p>\n\n\n\n<p>“Cada área tendrá sus propios criterios de evaluación. Las obras artísticas, por ejemplo, se valorarán según su disciplina, sin quedar sujetas a indicadores bibliométricos ni de patentes”, señaló <strong>Víctor Polanco, vicerrector de Investigación, Creación Artística e Innovación.</strong></p>\n\n\n\n<p>La Vicerrectoría anunció además el Fondo de Investigación para Proyectos Asociativos (FIPA), que entregará hasta $15 millones por proyecto durante un máximo de 12 meses. Cada equipo deberá tener al menos tres investigadores con grado de doctor, participación de dos o más unidades académicas y un colaborador externo.</p>\n\n\n\n<p>Couve calificó la política de “ambiciosa” e “innovadora”. Agregó que es “muy necesaria para abordar los desafíos complejos de nuestra era”.</p>\n\n\n\n<p>“El llamado que se hace en este encuentro no es solamente a que cada uno sea excelente, sino a que busquemos la manera en que esa excelencia sea común”, manifestó el <strong>rector Juan Eduardo Vargas.</strong></p>\n<p>The post <a href=\"https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/\" rel=\"nofollow\">Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+          "value": "<p>La <strong>Contraloría General de la República ordenó a la Presidencia iniciar un sumario administrativo por las irregularidades detectadas en el cóctel que el Presidente José Antonio Kast realizó en La Moneda el pasado 11 de marzo</strong> al asumir el mando, con más de mil invitados y barra libre.<br /><br />La decisión se produjo tras una denuncia presentada por el <strong>diputado Daniel Manouchehri (PS), quien solicitó fiscalizar la contratación del servicio de banquetería.<br /></strong><br />Ocho días después del cóctel, el diputado Manouchehri ofició a Contraloría.<br /><br />En el oficio N° 163 del 19 de marzo, el parlamentario señaló que <strong>no encontró la orden de compra de la banquetería en Mercado Público. Pidió abrir un sumario si se detectaban irregularidades.<br /></strong><br />Recién el 13 de abril, 25 días después de la denuncia de Manouchehri ante Contraloría, Presidencia informó formalmente que Kast <strong>había pagado la banquetería de su bolsillo.<br /><br /></strong>En su respuesta, el director administrativo de Presidencia, Julio Feres, sostuvo que por ese motivo no correspondía aplicar la Ley de Compras Públicas.<br /><br />Pero la <strong>contralora general, Dorothy Pérez</strong>, rechazó ese argumento.<br /><br />En el dictamen N.º D545/2026, del 30 de diciembre, explicó que <strong>el cóctel era un acto oficial celebrado en un inmueble fiscal y que la Ley de Presupuestos contemplaba fondos para financiarlo.<br /></strong><br />Así, el organismo fiscalizador concluyó que <strong>Presidencia incumplió la Ley de Compras Públicas y restringió la fiscalización del organismo.<br /></strong><br />El pago con recursos privados no eximía a La Moneda de respetar los principios de probidad y transparencia.<br /><br />El dictamen ordena a Presidencia abrir un sumario para determinar eventuales responsabilidades administrativas.<br /><br />La Moneda tiene cinco días hábiles desde la notificación para enviar al organismo la resolución que da inicio al sumario.<br /><br />En ese marco, Manouchehri señaló que <strong>&#8220;ojalá que la misma agilidad que el Presidente tuvo para organizar una fiesta con sus amigos la hubiese demostrado en el manejo de la emergencia en la cuenca del río Mapocho por los derrames de Los Bronces&#8221;.<br /><br /></strong>El legislador por la Región de Coquimbo remarcó que &#8220;Kast prometió una auditoría total al Estado y termina el año con un sumario en La Moneda por su propia fiesta. Nos criticaron por fiscalizar ese cóctel. Hoy la Contraloría nos da la razón. Era un acto oficial y se saltaron la Ley de Compras Públicas&#8221;.<br /><br />&#8220;Presidente Kast, ¿cuándo decidió pagar esos 80 millones de su bolsillo? ¿Era la idea desde el principio o fue la salida que encontraron después de nuestra denuncia?&#8221;, se preguntó el parlamentario de la oposición.</p>\n<p>The post <a href=\"https://www.lanacion.cl/contraloria-ordena-sumario-en-presidencia-por-coctel-del-cambio-de-mando/\" rel=\"nofollow\">Contraloría ordena sumario en Presidencia por cóctel del cambio de mando</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.lanacion.cl/?p=424315",
-      "link": "https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/",
+      "id": "https://www.lanacion.cl/?p=424515",
+      "link": "https://www.lanacion.cl/contraloria-ordena-sumario-en-presidencia-por-coctel-del-cambio-de-mando/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/"
+          "href": "https://www.lanacion.cl/contraloria-ordena-sumario-en-presidencia-por-coctel-del-cambio-de-mando/"
         }
       ],
-      "published": "Wed, 30 Dec 2026 03:20:00 +0000",
+      "published": "Wed, 30 Dec 2026 21:36:10 +0000",
       "published_parsed": [
         2026,
         12,
         30,
-        3,
-        20,
-        0,
+        21,
+        36,
+        10,
         2,
         364,
         0
       ],
-      "summary": "<p>El neurocientífico Andrés Couve, primer ministro de Ciencia, Tecnología, Conocimiento e Innovación de Chile (2018-2022), criticó la forma en que hoy se discute la Inteligencia Artificial (IA) y pidió centrar el debate en su regulación. El exministro dictó la conferencia principal del encuentro en que la Universidad Finis Terrae presentó su nueva política de investigación, [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/\" rel=\"nofollow\">Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
+      "summary": "<p>La Contraloría General de la República ordenó a la Presidencia iniciar un sumario administrativo por las irregularidades detectadas en el cóctel que el Presidente José Antonio Kast realizó en La Moneda el pasado 11 de marzo al asumir el mando, con más de mil invitados y barra libre. La decisión se produjo tras una denuncia [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/contraloria-ordena-sumario-en-presidencia-por-coctel-del-cambio-de-mando/\" rel=\"nofollow\">Contraloría ordena sumario en Presidencia por cóctel del cambio de mando</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El neurocientífico Andrés Couve, primer ministro de Ciencia, Tecnología, Conocimiento e Innovación de Chile (2018-2022), criticó la forma en que hoy se discute la Inteligencia Artificial (IA) y pidió centrar el debate en su regulación. El exministro dictó la conferencia principal del encuentro en que la Universidad Finis Terrae presentó su nueva política de investigación, [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/andres-couve-primer-ministro-de-ciencia-de-chile-le-tengo-mas-miedo-a-un-cuchillo-que-a-la-inteligencia-artificial/\" rel=\"nofollow\">Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
+        "value": "<p>La Contraloría General de la República ordenó a la Presidencia iniciar un sumario administrativo por las irregularidades detectadas en el cóctel que el Presidente José Antonio Kast realizó en La Moneda el pasado 11 de marzo al asumir el mando, con más de mil invitados y barra libre. La decisión se produjo tras una denuncia [&#8230;]</p>\n<p>The post <a href=\"https://www.lanacion.cl/contraloria-ordena-sumario-en-presidencia-por-coctel-del-cambio-de-mando/\" rel=\"nofollow\">Contraloría ordena sumario en Presidencia por cóctel del cambio de mando</a> appeared first on <a href=\"https://www.lanacion.cl\" rel=\"nofollow\">La Nación</a>.</p>"
       },
       "tags": [
         {
@@ -179,47 +164,42 @@
           "label": null
         },
         {
-          "term": "Tendencia",
+          "term": "Política",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Andrés Couve",
+          "term": "Cóctel",
           "scheme": null,
           "label": null
         },
         {
-          "term": "ciencia",
+          "term": "Contraloría",
           "scheme": null,
           "label": null
         },
         {
-          "term": "cuchillo",
+          "term": "mando",
           "scheme": null,
           "label": null
         },
         {
-          "term": "IA",
+          "term": "Presidencia",
           "scheme": null,
           "label": null
         },
         {
-          "term": "ministro",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "primer",
+          "term": "sumario",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”",
+      "title": "Contraloría ordena sumario en Presidencia por cóctel del cambio de mando",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Andrés Couve, primer ministro de Ciencia de Chile: “Le tengo más miedo a un cuchillo que a la Inteligencia Artificial”"
+        "value": "Contraloría ordena sumario en Presidencia por cóctel del cambio de mando"
       }
     }
   },
@@ -248,55 +228,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261229",
-      "df_fechapl": "Martes 29 de diciembre de 2026",
+      "df_fechap": "20261230",
+      "df_fechapl": "Miércoles 30 de diciembre de 2026",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261229/imag/foto_0000001820261229131049/ROCCATAGLIATAANDRESENAPVO_202008304.jpg",
-      "df_horap": "20:58",
-      "df_tagnames": "Energía,ENAP,Karen Peña",
-      "df_ts": "20261229131049",
+      "df_foto600": "/noticias/site/artic/20261230/imag/foto_0000000720261230134326/ergas.jpg",
+      "df_horap": "21:40",
+      "df_tagnames": "Trump,Embajadores,La Moneda,Chile,Estados Unidos,Rodolfo Carrasco",
+      "df_ts": "20261230134326",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261229/pags/20261229131049.html",
-      "link": "http://www.df.cl/empresas/energia/andres-roccatagliata-vuelve-a-enap-se-convertira-en-el-nuevo-presidente-de",
+      "id": "http://www.df.cl/noticias/site/artic/20261230/pags/20261230134326.html",
+      "link": "http://www.df.cl/economia-y-politica/gobierno/la-moneda-le-quita-el-piso-al-embajador-ergas-tras-adulacion-a-trump",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/empresas/energia/andres-roccatagliata-vuelve-a-enap-se-convertira-en-el-nuevo-presidente-de"
+          "href": "http://www.df.cl/economia-y-politica/gobierno/la-moneda-le-quita-el-piso-al-embajador-ergas-tras-adulacion-a-trump"
         }
       ],
-      "published": "Tue, 29 Dec 2026 23:58:46 GMT",
+      "published": "Thu, 31 Dec 2026 00:44:22 GMT",
       "published_parsed": [
         2026,
         12,
-        29,
-        23,
-        58,
-        46,
-        1,
-        363,
+        31,
+        0,
+        44,
+        22,
+        3,
+        365,
         0
       ],
-      "summary": "Según informó este martes el gobierno, el decreto de nombramiento del directivo será enviado a la Contraloría General para la respectiva toma de razón.",
+      "summary": "El Ejecutivo defendió la decisión de no firmar el texto por razones de política exterior, mientras que el documento difundido por la Casa Blanca la atribuyó a “restricciones de tiempo”.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "Según informó este martes el gobierno, el decreto de nombramiento del directivo será enviado a la Contraloría General para la respectiva toma de razón."
+        "value": "El Ejecutivo defendió la decisión de no firmar el texto por razones de política exterior, mientras que el documento difundido por la Casa Blanca la atribuyó a “restricciones de tiempo”."
       },
       "tags": [
         {
-          "term": "Empresas",
+          "term": "Economía y Política",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga",
+      "title": "Los coletazos de la cita con Trump: Cancillería reprende a Ergas y Washington discrepa de La Moneda por declaración sobre Cuba",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga"
+        "value": "Los coletazos de la cita con Trump: Cancillería reprende a Ergas y Washington discrepa de La Moneda por declaración sobre Cuba"
       }
     }
   },
@@ -336,41 +316,46 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>El <span class=\"destacador\">presidente de Estados Unidos (EEUU), Donald Trump, afirmó este martes que su secretario de Estado, Marco Rubio, mantenía &#8220;conversaciones extremadamente buenas&#8221; con representantes de Cuba</span>, después del ataque de Washington contra la isla. </p>\n<p><strong>Rubio &#8220;está manteniendo conversaciones muy positivas. Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas</strong>. <span class=\"destacador\">Queremos ver una Cuba libre</span>&#8220;, dijo Trump durante una cena de trabajo con líderes latinoamericanos que forman parte de la coalición Escudo de las Américas.</p>\n<p>&#8220;El secretario Rubio ha sido enviado para transmitir nuestras condiciones y ha estado hablando con ellos a diario, a todas horas&#8221;, agregó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/trump-afirma-que-se-reserva-todas-las-opciones-contra-cuba-y-dice-que-ha-comunicado-sus-condiciones.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/trump-afirma-que-se-reserva-todas-las-opciones-contra-cuba-y-dice-que-ha-comunicado-sus-condiciones.shtml\">Trump afirma que se reserva todas las opciones contra Cuba y dice que ha comunicado sus condiciones</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 22:12</span>\n\t</div>\n</div>\n<p>Trump comentó que Estados Unidos se reserva &#8220;todas las opciones&#8221; para defender sus intereses en el marco de su nueva &#8220;doctrina Monroe&#8221;, durante una reunión con los líderes latinoamericanos y caribeños en Florida.</p>\n<p>“Ha (Rubio) estado hablando con ellos a diario, cada hora&#8221;, sostuvo Trump sobre los contactos de Rubio con La Habana, antes de asegurar que su Gobierno hará &#8220;lo que sea necesario&#8221; con respecto a Cuba.  </p>\n<p>En la reunión del Escudo de las Américas participan siete jefes de gobiernos latinoamericanos, vicepresidentes, cancilleres y embajadores.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/marco-rubio-hablo-con-nieto-de-raul-castro-tras-el-ataque-de-eeuu-contra-cuba-segun-nyt.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/marco-rubio-hablo-con-nieto-de-raul-castro-tras-el-ataque-de-eeuu-contra-cuba-segun-nyt.shtml\">Marco Rubio habló con nieto de Raúl Castro tras el ataque de EEUU contra Cuba, según NYT</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 18:53</span>\n\t</div>\n</div>\n<p>El mandatario republicano aprovechó el encuentro para resaltar que Estados Unidos hará &#8220;lo que sea necesario&#8221; para defender al país. &#8220;La paciencia de Estados Unidos con la dictadura cubana no es ilimitada&#8221;, agregó. </p>\n<p>El jefe de Estado defendió ante los asistentes el ataque militar estadounidense contra instalaciones en La Habana, que describió como un golpe contra arsenales de armas del Gobierno cubano.</p>\n<p>Según Trump, las fuerzas estadounidenses <strong>destruyeron drones y misiles durante la operación</strong> y <strong>no causaron ninguna muerte</strong>.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/denuncian-detenciones-y-cercos-contra-opositores-en-cuba-tras-ataque-de-eeuu.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/denuncian-detenciones-y-cercos-contra-opositores-en-cuba-tras-ataque-de-eeuu.shtml\">Denuncian detenciones y cercos contra opositores en Cuba tras ataque de EEUU</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 20:48</span>\n\t</div>\n</div>\n<h2>EEUU &#8220;nunca pedirá permiso para defenderse&#8221;</h2>\n<p>Trump aseguró que el Gobierno cubano estaba desarrollando drones de ataque, misiles y submarinos explosivos con tecnologías similares a las utilizadas en la guerra de Ucrania, y sostuvo que ese armamento podía terminar en manos de organizaciones del narcotráfico de otros países de la región.</p>\n<p>En ese contexto, Trump aseguró que Estados Unidos &#8220;nunca pedirá permiso para defenderse&#8221; ni se disculpará por utilizar la fuerza para proteger a sus ciudadanos.</p>\n<p>&#8220;Utilizaremos todos los medios necesarios para impulsar nuestra nueva y reforzada Doctrina Monroe&#8221;, añadió el mandatario de EEUU.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"en\">President Trump Participates in a Meeting with Leaders of the Shield of the Americas https://t.co/qq9ETiu7I2</p>\n<p>&mdash; The White House (@WhiteHouse) <a href=\"https://x.com/WhiteHouse/status/2138059319652257895?ref_src=twsrc%5Etfw\">December 29, 2026</a></p></blockquote>\n<p></p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/eeuu-defiende-ataque-a-cuba-ante-la-onu-y-china-acusa-a-washington-de-actuar-bajo-la-ley-de-la-selva.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/29/eeuu-defiende-ataque-a-cuba-ante-la-onu-y-china-acusa-a-washington-de-actuar-bajo-la-ley-de-la-selva.shtml\">EEUU defiende ataque a Cuba ante la ONU y China acusa a Washington de actuar bajo \"la ley de la selva\"</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 16:58</span>\n\t</div>\n</div>\n<p>La <strong>reunión del Escudo de las Américas, celebrada en la residencia de Trump en Mar-a-Lago, contó con la presencia de los presidentes de Argentina, Javier Milei, sentado a la izquierda del presidente estadounidense, y El Salvador, Nayib Bukele, a su derecha</strong>; además de los gobernantes de Bolivia, Rodrigo Paz; República Dominicana, Luis Abinader; Guyana, Mohamed Irfaan Ali, y Panamá, José Raúl Mulino, y la primera ministra de Trinidad y Tobago, Kamla Persad-Bissessar, además del vicepresidente colombiano, José Manuel Restrepo.</p>\n<p>Trump presentó la cooperación militar contra los cárteles del narcotráfico como uno de los pilares de la iniciativa y comparó a esas organizaciones con el Estado Islámico y Al Qaeda.</p>\n<p>El anfitrión también reivindicó la operación estadounidense en Venezuela del pasado 3 de enero y aseguró que Washington ha asumido el control del negocio petrolero del país, al que describió como un éxito para la seguridad energética regional.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/eeuu-revoca-la-ciudadania-al-exembajador-manuel-rocha-condenado-por-espiar-para-cuba.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/29/eeuu-revoca-la-ciudadania-al-exembajador-manuel-rocha-condenado-por-espiar-para-cuba.shtml\">EEUU revoca la ciudadanía al exembajador Manuel Rocha, condenado por espiar para Cuba</a>\n\t\t<span style=\"display: none;\">Martes 29 Diciembre, 2026 | 19:14</span>\n\t</div>\n</div>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\" rel=\"nofollow\">&quot;Queremos ver una Cuba libre&quot;: Trump dice que EEUU mantiene &quot;conversaciones muy positivas&quot; con la isla</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>El <span class=\"destacador\">presidente de Estados Unidos (EEUU), Donald Trump, firmó este miércoles una proclamación que establece un arancel del 15% a las importaciones de cobre refinado a partir del 1 de enero de 2027</span>, un gravamen que planea <strong>elevar al 30% luego del transcurso de un año</strong>, y que la Casa Blanca justifica por motivos de seguridad nacional.</p>\n<p>La medida, recogida en una <a href=\"https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/\" rel=\"noopener\" target=\"_blank\">proclamación presidencial publicada por la Casa Blanca</a>, se aplicará a los productos de cobre refinado incluidos en un anexo del documento y <strong>se sumará a otros aranceles, tasas y gravámenes que ya correspondan a esas importaciones</strong>.</p>\n<p><strong>El impuesto estará vigente durante todo 2027</strong>, salvo que el Gobierno decida modificarlo o retirarlo, mientras que el tipo del <strong>30% comenzará a aplicarse el 1 de enero de 2028</strong>.</p>\n<p>Trump argumenta que, <strong>pese a las medidas comerciales adoptadas anteriormente, persiste la amenaza para la seguridad nacional derivada de la dependencia estadounidense de las importaciones</strong> y de la insuficiente capacidad de refinado dentro del país.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/14/ante-los-lideres-del-g20-trump-atribuye-a-los-aranceles-un-auge-economico-historico-en-eeuu.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/14/ante-los-lideres-del-g20-trump-atribuye-a-los-aranceles-un-auge-economico-historico-en-eeuu.shtml\">Ante los líderes del G20, Trump atribuye a los aranceles un \"auge económico histórico\" en EEUU</a>\n\t\t<span style=\"display: none;\">Lunes 14 Diciembre, 2026 | 14:01</span>\n\t</div>\n</div>\n<p>Según la evaluación de la Secretaría de Comercio, la producción nacional <strong>necesita aumentar más rápidamente para satisfacer la demanda y reducir esa dependencia</strong>.</p>\n<p>La proclamación también autoriza al representante comercial de Estados Unidos y al secretario de Comercio, Howard Lutnick, a <strong>negociar acuerdos con sus socios comerciales para ajustar las importaciones de productos de cobre</strong>.</p>\n<p>Asimismo, contempla la posibilidad de <strong>modificar o suspender los gravámenes para determinados productos procedentes de países</strong> con los que Washington alcance acuerdos comerciales antes de enero de 2028.</p>\n<p>La decisión se enmarca en la investigación sobre las importaciones de cobre iniciada por el Gobierno estadounidense en febrero de 2025 bajo la Sección 232 de la Ley de Expansión Comercial de 1962, que permite imponer restricciones comerciales cuando se considera que las importaciones amenazan la seguridad nacional.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/se-modera-la-contraccion-minera-produccion-de-cobre-sube-por-tercer-mes-consecutivo.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/30/se-modera-la-contraccion-minera-produccion-de-cobre-sube-por-tercer-mes-consecutivo.shtml\">Se modera la contracción minera: producción de cobre sube por tercer mes consecutivo</a>\n\t\t<span style=\"display: none;\">Miércoles 30 Diciembre, 2026 | 14:44</span>\n\t</div>\n</div>\n<p>En julio de ese año, Trump ya había declarado que las importaciones de cobre suponían un riesgo para la industria estratégica estadounidense y estableció un régimen arancelario que posteriormente modificó.</p>\n<p>Vale mencionar que <strong>este movimiento resulta especialmente relevante para Chile, principal productor mundial de cobre</strong>, debido a la importancia que tiene el precio internacional del metal para los ingresos por exportaciones, la recaudación fiscal y las perspectivas de crecimiento de la economía nacional.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml\" rel=\"nofollow\">Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7070422",
-      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml",
+      "id": "https://www.biobiochile.cl/?p=7071923",
+      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml"
+          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml"
         }
       ],
-      "published": "Wed, 30 Dec 2026 04:12:15 +0000",
+      "published": "Thu, 31 Dec 2026 04:06:20 +0000",
       "published_parsed": [
         2026,
         12,
-        30,
+        31,
         4,
-        12,
-        15,
-        2,
-        364,
+        6,
+        20,
+        3,
+        365,
         0
       ],
-      "summary": "<p>El , después del ataque de Washington contra la isla. Rubio &#8220;está manteniendo conversaciones muy positivas. Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas. &#8220;, dijo Trump durante una cena de trabajo con líderes latinoamericanos que forman parte de la coalición Escudo de las Américas. &#8220;El secretario Rubio ha sido enviado para transmitir &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\" rel=\"nofollow\">&quot;Queremos ver una Cuba libre&quot;: Trump dice que EEUU mantiene &quot;conversaciones muy positivas&quot; con la isla</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>El , un gravamen que planea elevar al 30% luego del transcurso de un año, y que la Casa Blanca justifica por motivos de seguridad nacional. La medida, recogida en una proclamación presidencial publicada por la Casa Blanca, se aplicará a los productos de cobre refinado incluidos en un anexo del documento y se sumará &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml\" rel=\"nofollow\">Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>El , después del ataque de Washington contra la isla. Rubio &#8220;está manteniendo conversaciones muy positivas. Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas. &#8220;, dijo Trump durante una cena de trabajo con líderes latinoamericanos que forman parte de la coalición Escudo de las Américas. &#8220;El secretario Rubio ha sido enviado para transmitir &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/queremos-ver-una-cuba-libre-trump-dice-que-eeuu-mantiene-conversaciones-muy-positivas-con-la-isla.shtml\" rel=\"nofollow\">&quot;Queremos ver una Cuba libre&quot;: Trump dice que EEUU mantiene &quot;conversaciones muy positivas&quot; con la isla</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>El , un gravamen que planea elevar al 30% luego del transcurso de un año, y que la Casa Blanca justifica por motivos de seguridad nacional. La medida, recogida en una proclamación presidencial publicada por la Casa Blanca, se aplicará a los productos de cobre refinado incluidos en un anexo del documento y se sumará &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/31/trump-fija-arancel-del-15-al-cobre-refinado-importado-desde-enero-de-2027-y-enciende-alertas-en-chile.shtml\" rel=\"nofollow\">Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "América Latina",
+          "term": "Actualidad Económica",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Chile",
           "scheme": null,
           "label": null
         },
@@ -380,42 +365,32 @@
           "label": null
         },
         {
-          "term": "Videos Prensa",
+          "term": "arancel",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Ataque militar",
+          "term": "aranceles al cobre",
           "scheme": null,
           "label": null
         },
         {
-          "term": "carteles del narcotráfico",
+          "term": "Casa Blanca",
           "scheme": null,
           "label": null
         },
         {
-          "term": "conversaciones diplomáticas",
+          "term": "Cobre",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cooperación Militar",
+          "term": "cobre refinado",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Cuba",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "dictadura cubana",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "doctrina Monroe",
+          "term": "Comercio Internacional",
           "scheme": null,
           "label": null
         },
@@ -425,12 +400,7 @@
           "label": null
         },
         {
-          "term": "EEUU",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Escudo de las Américas",
+          "term": "economía chilena",
           "scheme": null,
           "label": null
         },
@@ -440,42 +410,52 @@
           "label": null
         },
         {
-          "term": "La Habana",
+          "term": "Exportaciones chilenas",
           "scheme": null,
           "label": null
         },
         {
-          "term": "mar a lago",
+          "term": "Industria Minera",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Marco Rubio",
+          "term": "mercado del cobre",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Política Internacional",
+          "term": "minería del cobre",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Relaciones Cuba Estados Unidos",
+          "term": "política comercial",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Trump",
+          "term": "Precio internacional del cobre",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "relaciones comerciales",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Seguridad Nacional",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla",
+      "title": "Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "\"Queremos ver una Cuba libre\": Trump dice que EEUU mantiene \"conversaciones muy positivas\" con la isla"
+        "value": "Trump fija arancel del 15% al cobre refinado importado desde enero de 2027 y enciende alertas en Chile"
       }
     }
   }
