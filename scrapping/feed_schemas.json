@@ -20,57 +20,72 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Marcelo Silva",
+      "author": "Carolina Mardones L.",
       "author_detail": {
-        "name": "Marcelo Silva"
+        "name": "Carolina Mardones L."
       },
       "authors": [
         {
-          "name": "Marcelo Silva"
+          "name": "Carolina Mardones L."
         }
       ],
       "guidislink": false,
-      "id": "https://www.theclinic.cl/?p=1841010",
-      "link": "https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/",
+      "id": "https://www.theclinic.cl/?p=1841091",
+      "link": "https://www.theclinic.cl/2027/01/01/a-los-40-anos-vozinha-el-arquero-de-colo-colo-fue-elegido-futbolista-del-ano-2026-por-the-guardian/",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/"
+          "href": "https://www.theclinic.cl/2027/01/01/a-los-40-anos-vozinha-el-arquero-de-colo-colo-fue-elegido-futbolista-del-ano-2026-por-the-guardian/"
         }
       ],
-      "published": "Thu, 31 Dec 2026 21:35:27 +0000",
+      "published": "Fri, 01 Jan 2027 20:36:20 +0000",
       "published_parsed": [
-        2026,
-        12,
-        31,
-        21,
-        35,
-        27,
-        3,
-        365,
+        2027,
+        1,
+        1,
+        20,
+        36,
+        20,
+        4,
+        1,
         0
       ],
-      "summary": "<p>Ya son al menos 66 las autoridades, entre delegados, seremis y ministros, que dejaron su cargo este 2026, el primer año de José Antonio Kast en La Moneda. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/\">Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
+      "summary": "<p>Desde el vestuario albo en Santiago, el portero recuerda la crianza junto a sus abuelos, la visita de su madre a Chile y los motivos por los que rechaza marcas de alcohol o apuestas, mientras evalúa su futuro entre la Copa Libertadores y un eventual regreso a su país.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2027/01/01/a-los-40-anos-vozinha-el-arquero-de-colo-colo-fue-elegido-futbolista-del-ano-2026-por-the-guardian/\">A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Ya son al menos 66 las autoridades, entre delegados, seremis y ministros, que dejaron su cargo este 2026, el primer año de José Antonio Kast en La Moneda. </p>\n<p>The post <a href=\"https://www.theclinic.cl/2026/12/31/nueva-renuncia-en-el-gobierno-delegado-provincial-de-chacabuco-cristobal-saavedra-deja-el-cargo/\">Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
+        "value": "<p>Desde el vestuario albo en Santiago, el portero recuerda la crianza junto a sus abuelos, la visita de su madre a Chile y los motivos por los que rechaza marcas de alcohol o apuestas, mientras evalúa su futuro entre la Copa Libertadores y un eventual regreso a su país.</p>\n<p>The post <a href=\"https://www.theclinic.cl/2027/01/01/a-los-40-anos-vozinha-el-arquero-de-colo-colo-fue-elegido-futbolista-del-ano-2026-por-the-guardian/\">A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian</a> appeared first on <a href=\"https://www.theclinic.cl\">The Clinic</a>.</p>"
       },
       "tags": [
         {
-          "term": "Política",
+          "term": "Deportes",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Colo Colo",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "The Guardian",
+          "scheme": null,
+          "label": null
+        },
+        {
+          "term": "Vozinha",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo",
+      "title": "A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Nueva renuncia en el Gobierno: Delegado provincial de Chacabuco, Cristóbal Saavedra, deja el cargo"
+        "value": "A los 40 años: Vozinha, el arquero de Colo-Colo, fue elegido Futbolista del Año 2026 por The Guardian"
       }
     }
   },
@@ -218,55 +233,55 @@
       "title_detail"
     ],
     "ejemplo": {
-      "df_fechap": "20261231",
-      "df_fechapl": "Jueves 31 de diciembre de 2026",
+      "df_fechap": "20270101",
+      "df_fechapl": "Viernes 1 de enero de 2027",
       "df_fid": "fid_noticia",
-      "df_foto600": "/noticias/site/artic/20261231/imag/foto_0000001920261231162721/Screenshot20261231210910.png",
-      "df_horap": "21:10",
-      "df_tagnames": "José Antonio Kast,gobierno,Presidente,empleo,empleadores,empresas,Rodolfo Carrasco",
-      "df_ts": "20261231162721",
+      "df_foto600": "/noticias/site/artic/20270101/imag/foto_0000000320270101205548/20270101T235619Z_1843481295_RC2ZJPAZY0B3_RTRMADP_3.jpg",
+      "df_horap": "20:52",
+      "df_tagnames": "Estados Unidos,guerra,Israel,Sandra Burgos",
+      "df_ts": "20270101205548",
       "guidislink": false,
-      "id": "http://www.df.cl/noticias/site/artic/20261231/pags/20261231162721.html",
-      "link": "http://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-refuerza-llamado-al-sector-privado-a",
+      "id": "http://www.df.cl/noticias/site/artic/20270101/pags/20270101205548.html",
+      "link": "http://www.df.cl/internacional/politica/eeuu-e-israel-lanzan-nuevos-ataques-aereos-contra-iran-tras-meses-de-tregua",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "http://www.df.cl/economia-y-politica/actualidad/kast-en-mensaje-de-fin-de-ano-refuerza-llamado-al-sector-privado-a"
+          "href": "http://www.df.cl/internacional/politica/eeuu-e-israel-lanzan-nuevos-ataques-aereos-contra-iran-tras-meses-de-tregua"
         }
       ],
-      "published": "Fri, 01 Jan 2027 00:08:51 GMT",
+      "published": "Sat, 02 Jan 2027 01:15:32 GMT",
       "published_parsed": [
         2027,
         1,
+        2,
         1,
-        0,
-        8,
-        51,
-        4,
-        1,
+        15,
+        32,
+        5,
+        2,
         0
       ],
-      "summary": "El mandatario sostuvo que las reformas aprobadas en 2026 “son los fundamentos de los cambios que comenzarán a sentirse pronto”. &#160; &#160;",
+      "summary": "\"Esta noche, Estados Unidos ha atacado la República Islámica de Irán con misiles, aviones y drones, en una operación como pocas se han visto en la era militar moderna\", anunció el presidente de Estados Unidos, Donald Trump, en una publicación en redes sociales.",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "El mandatario sostuvo que las reformas aprobadas en 2026 “son los fundamentos de los cambios que comenzarán a sentirse pronto”. &#160; &#160;"
+        "value": "\"Esta noche, Estados Unidos ha atacado la República Islámica de Irán con misiles, aviones y drones, en una operación como pocas se han visto en la era militar moderna\", anunció el presidente de Estados Unidos, Donald Trump, en una publicación en redes sociales."
       },
       "tags": [
         {
-          "term": "Economía y Política",
+          "term": "Internacional",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo",
+      "title": "EEUU e Israel reanudan los ataques contra Irán y reavivan el riesgo sobre la energía",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Kast en mensaje de fin de año refuerza llamado al sector privado a contratar en 2027 para enfrentar desempleo"
+        "value": "EEUU e Israel reanudan los ataques contra Irán y reavivan el riesgo sobre la energía"
       }
     }
   },
@@ -292,13 +307,13 @@
       "title_detail"
     ],
     "ejemplo": {
-      "author": "Antonio Gonzalez",
+      "author": "Lindy Sandoval",
       "author_detail": {
-        "name": "Antonio Gonzalez"
+        "name": "Lindy Sandoval"
       },
       "authors": [
         {
-          "name": "Antonio Gonzalez"
+          "name": "Lindy Sandoval"
         }
       ],
       "content": [
@@ -306,131 +321,126 @@
           "type": "text/html",
           "language": null,
           "base": "",
-          "value": "<p>Los rumores sobre el futuro de Alexis Sánchez estallaron en este inicio de 2027. Con la llegada del Año Nuevo, el periodista especializado en mercado de pases <strong>César Luis Merlo</strong> publicó en su cuenta de X que la llegada del tocopillano a la Universidad del Chile es un hecho.</p>\n<p>&#8220;[CONFIRMADO] Alexis Sánchez es nuevo refuerzo de la U de Chile. El acuerdo con el futbolista ya es total y solo falta que firme su contrato. #TratoHecho&#8221;, detalló el comunicador.</p>\n<blockquote class=\"twitter-tweet\">\n<p dir=\"ltr\" lang=\"es\"><img alt=\"🚨\" class=\"wp-smiley\" src=\"https://s.w.org/images/core/emoji/14.0.0/72x72/1f6a8.png\" style=\"height: 1em;\" />[CONFIRMADO] Alexis Sánchez es nuevo refuerzo de la U de Chile.<br />\n*&#x20e3;El acuerdo con el futbolista ya es total y solo falta que firme su contrato. #TratoHecho https://t.co/xmboIRlK2r</p>\n<p>&mdash; César Luis Merlo (@CLMerlo) <a href=\"https://x.com/CLMerlo/status/2138836189209899370?ref_src=twsrc%5Etfw\">January 1, 2027</a></p></blockquote>\n<p></p>\n<p>Recordemos que en la última jornada de 2026 se difundió un antecedente decisivo en torno a su vínculo contractual. Aunque el jugador debía presentarse en enero en el Montreal para comenzar la temporada, reportes desde Canadá sostienen que el goleador histórico de la selección chilena no regresará a ese país.</p>\n<p>El periodista <strong>Maxime Truman</strong>, encargado de cubrir al club canadiense, señaló que &#8220;Alexis Sánchez y el Montreal acordaron de mutuo acuerdo rescindir el contrato que tenían para la temporada corta. Sánchez, por tanto, no volverá en enero&#8221;.</p>\n<p>El mismo reportero añadió sobre la planificación deportiva del elenco norteamericano. &#8220;El Montreal tiene previsto poner un equipo competitivo sobre el terreno en 2027. El equipo tendrá un nuevo jugador designado, quizá incluso dos. La salida de Sánchez era necesaria para permitir que Juan Guerra dirija un equipo alineado con su visión deportiva&#8221;, reportó.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/31/llamado-clave-de-diaz-y-98-cerrado-las-claves-de-la-negociacion-de-alexis-sanchez-con-la-u.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/31/llamado-clave-de-diaz-y-98-cerrado-las-claves-de-la-negociacion-de-alexis-sanchez-con-la-u.shtml\">Llamado de Marcelo Díaz y 98% cerrado: las claves de la negociación de Alexis Sánchez con La U</a>\n\t\t<span style=\"display: none;\">Jueves 31 Diciembre, 2026 | 15:31</span>\n\t</div>\n</div>\n<h2>Las intensas gestiones de La U por Alexis Sánchez</h2>\n<p>En paralelo a los reportes sobre la rescisión con el CF Montreal, surgieron antecedentes sobre las gestiones de Universidad de Chile para cerrar el fichaje. El periodista Francisco Caneo, de Radio Cooperativa, entregó detalles de los contactos orientados a sumar al delantero al Centro Deportivo Azul.</p>\n<p>Según Caneo, tras conocerse un acercamiento del entrenador Fernando Gago para exponer el proyecto deportivo 2027, Marcelo Díaz también se comunicó con Sánchez.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml\" rel=\"nofollow\">Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar &quot;total acuerdo&quot; con el club</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+          "value": "<p>La Organización de Energía Atómica de Irán (OEAI) informó este sábado de que <strong>la instalación nuclear de Fordo fue blanco de los nuevos ataques de Estados Unidos e Israel contra la República Islámica</strong>, pero aseguró que no existe riesgo de contaminación radioactiva para la población de la zona.</p>\n<p>&#8220;En el marco de los ataques perpetrados en la madrugada de este sábado por el enemigo estadounidense-sionista contra distintas zonas del país, la instalación nuclear de Fordo fue objeto de un ataque”, indicó el organismo en un comunicado recogido por la agencia Tasnim.</p>\n<p>La OEAI indicó que &#8220;de acuerdo con las evaluaciones realizadas por el Centro Nacional de Seguridad Nuclear y gracias a las medidas de seguridad adoptadas previamente, <strong>no existe ningún riesgo de contaminación radioactiva para la población de los alrededores de la instalación</strong>&#8220;.</p>\n<p>La organización no precisó el alcance de los daños causados por el bombardeo.</p>\n<div class=\"lee-tambien-bbcl\">\n\t<div class=\"lee-tambien-titulo\">Lee también...</div>\n\t<div class=\"lee-tambien-caja\">\n\t\t<a href=\"https://www.biobiochile.cl/noticias/internacional/mediooriente/2027/01/01/eeuu-lanza-por-primera-vez-la-madre-de-todas-las-bombas-contra-iran-segun-cnn.shtml\">\n\t\t\t<div class=\"lee-tambien-img lazy\"></div>\n\t\t</a>\n\t\t<a class=\"lee-tambien-titular\" href=\"https://www.biobiochile.cl/noticias/internacional/mediooriente/2027/01/01/eeuu-lanza-por-primera-vez-la-madre-de-todas-las-bombas-contra-iran-segun-cnn.shtml\">EEUU lanza por primera vez la \"madre de todas las bombas\" contra Irán, según CNN</a>\n\t\t<span style=\"display: none;\">Viernes 01 Enero, 2027 | 22:09</span>\n\t</div>\n</div>\n<p>Situada a unos 90 kilómetros al suroeste de Teherán, cerca de la ciudad de Qom, Fordo es una de las principales plantas de enriquecimiento de uranio de Irán y está construida a unos 80 metros de profundidad en el interior de una montaña.</p>\n<p>La instalación, donde Irán enriquecía uranio hasta el 60% de pureza, ya fue bombardeada por Estados Unidos el 22 de junio de 2025 con bombas antibúnker, durante la guerra de los doce días de Israel contra Irán.</p>\n<p>En aquella operación, Washington atacó también las instalaciones nucleares de Natanz e Isfahán en el centro del país persa, mientras que un día después Israel bombardeó las vías de acceso a Fordo.</p>\n<p>Tras el inicio de la actual guerra, el pasado 28 de febrero, Estados Unidos e Israel volvieron a atacar en marzo el complejo de enriquecimiento de uranio de Natanz, así como la planta de agua pesada de Jondab (centro-oeste) y la de producción de concentrado de uranio de Ardakan (centro).</p>\n<p>De hecho, al anunciar los ataques de esta madrugada contra decenas de ciudades iraníes, incluida Teherán, el Ejército israelí afirmó que la nueva operación militar conjunta con Estados Unidos, está dirigida a debilitar las capacidades militares de Irán y frenar la reconstrucción de su programa nuclear.</p>\n<p>En respuesta, la Guardia Revolucionaria y el Ejército iraní anunciaron el lanzamiento de ataques con misiles y drones contra objetivos israelíes y estadounidenses en Oriente Medio.</p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml\" rel=\"nofollow\">EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
         }
       ],
       "guidislink": false,
-      "id": "https://www.biobiochile.cl/?p=7073192",
-      "link": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml",
+      "id": "https://www.biobiochile.cl/?p=7073625",
+      "link": "https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml",
       "links": [
         {
           "rel": "alternate",
           "type": "text/html",
-          "href": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml"
+          "href": "https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml"
         }
       ],
-      "published": "Fri, 01 Jan 2027 04:02:56 +0000",
+      "published": "Sat, 02 Jan 2027 04:35:05 +0000",
       "published_parsed": [
         2027,
         1,
-        1,
-        4,
         2,
-        56,
         4,
-        1,
+        35,
+        5,
+        5,
+        2,
         0
       ],
-      "summary": "<p>Los rumores sobre el futuro de Alexis Sánchez estallaron en este inicio de 2027. Con la llegada del Año Nuevo, el periodista especializado en mercado de pases César Luis Merlo publicó en su cuenta de X que la llegada del tocopillano a la Universidad del Chile es un hecho. &#8220;[CONFIRMADO] Alexis Sánchez es nuevo refuerzo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar \"total acuerdo\" con el club\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml\" rel=\"nofollow\">Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar &quot;total acuerdo&quot; con el club</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
+      "summary": "<p>La Organización de Energía Atómica de Irán (OEAI) informó este sábado de que la instalación nuclear de Fordo fue blanco de los nuevos ataques de Estados Unidos e Israel contra la República Islámica, pero aseguró que no existe riesgo de contaminación radioactiva para la población de la zona. &#8220;En el marco de los ataques perpetrados &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml\" rel=\"nofollow\">EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>",
       "summary_detail": {
         "type": "text/html",
         "language": null,
         "base": "",
-        "value": "<p>Los rumores sobre el futuro de Alexis Sánchez estallaron en este inicio de 2027. Con la llegada del Año Nuevo, el periodista especializado en mercado de pases César Luis Merlo publicó en su cuenta de X que la llegada del tocopillano a la Universidad del Chile es un hecho. &#8220;[CONFIRMADO] Alexis Sánchez es nuevo refuerzo &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar \"total acuerdo\" con el club\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2027/01/01/aseguran-que-alexis-sanchez-es-nuevo-refuerzo-de-la-u-tras-alcanzar-total-acuerdo-con-el-club.shtml\" rel=\"nofollow\">Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar &quot;total acuerdo&quot; con el club</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
+        "value": "<p>La Organización de Energía Atómica de Irán (OEAI) informó este sábado de que la instalación nuclear de Fordo fue blanco de los nuevos ataques de Estados Unidos e Israel contra la República Islámica, pero aseguró que no existe riesgo de contaminación radioactiva para la población de la zona. &#8220;En el marco de los ataques perpetrados &#8230; <a class=\"more-link\" href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml\">Continua leyendo<span class=\"screen-reader-text\"> \"EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación\"</span></a></p>\n<p>The post <a href=\"https://www.biobiochile.cl/noticias/internacional/eeuu/2027/01/02/eeuu-e-israel-vuelven-a-bombardear-planta-nuclear-de-fordo-iran-descarta-riesgo-de-contaminacion.shtml\" rel=\"nofollow\">EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación</a> appeared first on <a href=\"https://www.biobiochile.cl\" rel=\"nofollow\">BioBioChile</a>.</p>"
       },
       "tags": [
         {
-          "term": "Futbol Nacional",
+          "term": "EE.UU.",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Alexis Sánchez",
+          "term": "Medio Oriente",
           "scheme": null,
           "label": null
         },
         {
-          "term": "alexis sánchez u",
+          "term": "ataques a Irán",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Centro Deportivo Azul",
+          "term": "Centro Nacional de Seguridad Nuclear",
           "scheme": null,
           "label": null
         },
         {
-          "term": "César Luis Merlo",
+          "term": "Contaminación radioactiva",
           "scheme": null,
           "label": null
         },
         {
-          "term": "CF Montréal",
+          "term": "Energía Atómica",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Deportes",
+          "term": "enriquecimiento de uranio",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fernando Gago",
+          "term": "Estados Unidos",
           "scheme": null,
           "label": null
         },
         {
-          "term": "fichajes",
+          "term": "Fordó",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Fútbol Chileno",
+          "term": "guerra en Oriente Medio",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Marcelo Díaz",
+          "term": "instalación nuclear",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Mercado de pases",
+          "term": "Irán",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Refuerzo de Universidad de Chile",
+          "term": "Israel",
           "scheme": null,
           "label": null
         },
         {
-          "term": "rescisión de contrato",
+          "term": "Planta de enriquecimiento",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Santiago",
+          "term": "Programa nuclear iraní",
           "scheme": null,
           "label": null
         },
         {
-          "term": "Selección Chilena",
-          "scheme": null,
-          "label": null
-        },
-        {
-          "term": "Universidad de Chile",
+          "term": "Seguridad Nuclear",
           "scheme": null,
           "label": null
         }
       ],
-      "title": "Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar \"total acuerdo\" con el club",
+      "title": "EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación",
       "title_detail": {
         "type": "text/plain",
         "language": null,
         "base": "",
-        "value": "Aseguran que Alexis Sánchez es nuevo refuerzo de La U tras alcanzar \"total acuerdo\" con el club"
+        "value": "EEUU e Israel vuelven a bombardear planta nuclear de Fordo: Irán descarta riesgo de contaminación"
       }
     }
   }
